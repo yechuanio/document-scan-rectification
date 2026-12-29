@@ -1,0 +1,265 @@
+{
+ "pipeline": {
+  "normal": {
+   "n": 18,
+   "detected": 18,
+   "detect_rate": 100.0,
+   "accepted": 18,
+   "corner_success_rate": 100.0,
+   "usable": 18,
+   "usable_rate": 100.0,
+   "mean_err_pct_avg": 0.0583,
+   "max_err_pct_avg": 0.0942,
+   "max_err_pct_worst": 0.1793,
+   "ssim_avg": 0.9221,
+   "aspect_err_avg": 2.32,
+   "time_mean_ms": 161.8,
+   "time_median_ms": 161.54,
+   "time_max_ms": 199.84
+  },
+  "shadow": {
+   "n": 16,
+   "detected": 16,
+   "detect_rate": 100.0,
+   "accepted": 16,
+   "corner_success_rate": 100.0,
+   "usable": 16,
+   "usable_rate": 100.0,
+   "mean_err_pct_avg": 0.057,
+   "max_err_pct_avg": 0.0977,
+   "max_err_pct_worst": 0.1557,
+   "ssim_avg": 0.9195,
+   "aspect_err_avg": 1.96,
+   "time_mean_ms": 156.49,
+   "time_median_ms": 155.84,
+   "time_max_ms": 194.2
+  },
+  "clutter": {
+   "n": 16,
+   "detected": 16,
+   "detect_rate": 100.0,
+   "accepted": 16,
+   "corner_success_rate": 100.0,
+   "usable": 16,
+   "usable_rate": 100.0,
+   "mean_err_pct_avg": 0.0689,
+   "max_err_pct_avg": 0.1081,
+   "max_err_pct_worst": 0.1566,
+   "ssim_avg": 0.9156,
+   "aspect_err_avg": 3.014,
+   "time_mean_ms": 140.28,
+   "time_median_ms": 147.69,
+   "time_max_ms": 165.8
+  },
+  "all": {
+   "n": 50,
+   "detected": 50,
+   "detect_rate": 100.0,
+   "accepted": 50,
+   "corner_success_rate": 100.0,
+   "usable": 50,
+   "usable_rate": 100.0,
+   "mean_err_pct_avg": 0.0612,
+   "max_err_pct_avg": 0.0998,
+   "max_err_pct_worst": 0.1793,
+   "ssim_avg": 0.9192,
+   "aspect_err_avg": 2.427,
+   "time_mean_ms": 153.21,
+   "time_median_ms": 155.38,
+   "time_max_ms": 199.84
+  }
+ },
+ "usability_criterion": {
+  "ssim_threshold": 0.5,
+  "aspect_err_tol_pct": 10.0,
+  "corner_tol": "mean<=1%diag & max<=2%diag"
+ },
+ "detection_ablation": {
+  "gray_canny": {
+   "normal": {
+    "detected": 18,
+    "ok": 18,
+    "n": 18
+   },
+   "shadow": {
+    "detected": 15,
+    "ok": 15,
+    "n": 16
+   },
+   "clutter": {
+    "detected": 12,
+    "ok": 12,
+    "n": 16
+   },
+   "all": {
+    "n": 50,
+    "detected": 45,
+    "ok": 45
+   }
+  },
+  "gray_canny_low": {
+   "normal": {
+    "detected": 18,
+    "ok": 18,
+    "n": 18
+   },
+   "shadow": {
+    "detected": 16,
+    "ok": 16,
+    "n": 16
+   },
+   "clutter": {
+    "detected": 16,
+    "ok": 15,
+    "n": 16
+   },
+   "all": {
+    "n": 50,
+    "detected": 50,
+    "ok": 49
+   }
+  },
+  "color:sat": {
+   "normal": {
+    "detected": 13,
+    "ok": 13,
+    "n": 18
+   },
+   "shadow": {
+    "detected": 12,
+    "ok": 12,
+    "n": 16
+   },
+   "clutter": {
+    "detected": 9,
+    "ok": 9,
+    "n": 16
+   },
+   "all": {
+    "n": 50,
+    "detected": 34,
+    "ok": 34
+   }
+  },
+  "color:clahe": {
+   "normal": {
+    "detected": 18,
+    "ok": 18,
+    "n": 18
+   },
+   "shadow": {
+    "detected": 16,
+    "ok": 15,
+    "n": 16
+   },
+   "clutter": {
+    "detected": 16,
+    "ok": 16,
+    "n": 16
+   },
+   "all": {
+    "n": 50,
+    "detected": 50,
+    "ok": 49
+   }
+  },
+  "bright_mask": {
+   "normal": {
+    "detected": 0,
+    "ok": 0,
+    "n": 18
+   },
+   "shadow": {
+    "detected": 0,
+    "ok": 0,
+    "n": 16
+   },
+   "clutter": {
+    "detected": 0,
+    "ok": 0,
+    "n": 16
+   },
+   "all": {
+    "n": 50,
+    "detected": 0,
+    "ok": 0
+   }
+  },
+  "multi": {
+   "normal": {
+    "n": 18,
+    "detected": 18,
+    "ok": 18
+   },
+   "shadow": {
+    "n": 16,
+    "detected": 16,
+    "ok": 16
+   },
+   "clutter": {
+    "n": 16,
+    "detected": 16,
+    "ok": 16
+   },
+   "all": {
+    "n": 50,
+    "detected": 50,
+    "ok": 50
+   }
+  }
+ },
+ "timing_720p": {
+  "mean_ms": 93.58,
+  "median_ms": 93.88,
+  "max_ms": 116.7,
+  "success": 50
+ },
+ "ocr": {
+  "raw_photo": {
+   "normal": 96.88,
+   "shadow": 98.28,
+   "clutter": 97.72,
+   "all": 97.59
+  },
+  "warped_gray": {
+   "normal": 98.78,
+   "shadow": 98.82,
+   "clutter": 98.58,
+   "all": 98.73
+  },
+  "otsu_raw": {
+   "normal": 91.66,
+   "shadow": 57.85,
+   "clutter": 83.11,
+   "all": 78.23
+  },
+  "binary_adaptive": {
+   "normal": 93.29,
+   "shadow": 90.06,
+   "clutter": 86.84,
+   "all": 90.22
+  },
+  "otsu_norm": {
+   "normal": 91.99,
+   "shadow": 85.21,
+   "clutter": 82.58,
+   "all": 86.86
+  },
+  "norm_gray": {
+   "normal": 98.22,
+   "shadow": 97.57,
+   "clutter": 98.59,
+   "all": 98.13
+  }
+ },
+ "ocr_note": "OCR 引擎：RapidOCR (PP-OCRv3, onnxruntime)；字符准确率 = 1 - CER（去空白、转小写后的编辑距离 / 真值字符数）；table 版式不计入 OCR 统计",
+ "sensitivity_binary": {
+  "C10_b31": 92.95,
+  "C15_b31": 91.48,
+  "C20_b31": 88.14,
+  "C25_b31": 89.19,
+  "C15_b21": 88.17,
+  "C15_b41": 90.91,
+  "C15_b51": 91.16
+ }
+}

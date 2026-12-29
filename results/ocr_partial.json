@@ -1,0 +1,1232 @@
+[
+ {
+  "id": "normal_01",
+  "scene": "normal",
+  "layout": "en_paper",
+  "gt_len": 1218,
+  "acc": {
+   "raw_photo": 99.9,
+   "warped_gray": 99.62,
+   "otsu_raw": 98.56,
+   "binary_adaptive": 87.45,
+   "otsu_norm": 91.57,
+   "norm_gray": 99.9
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 4,
+   "otsu_raw": 15,
+   "binary_adaptive": 131,
+   "otsu_norm": 88,
+   "norm_gray": 1
+  },
+  "pred_head": {
+   "raw_photo": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation,Central South University\nAbstract.Theoutput sizeisdetermined bythemaximum length ofopposite sides toa\nvoid stretching.Therectified image is normalized bytheestimated background so tha\nt shadows become almost invisible.The Canny detector produces thin and connected\nedges through non maximum suppression andhysteresis thresho",
+   "warped_gray": "ShadowRemoval and AdaptiveBinarizationforDocuments\nSchool ofAutomation,Central SouthUniversity\nAbstract.Theoutput size isdeterminedbythemaximumlengthof opposite sidestoa\nvoid stretching.The rectified image is normalized by the estimated background so tha\nt shadows becomealmost invisible.The Cannydetectorproduces thin and connected\nedges through non maximum suppression and hysteresis thresholding.\n",
+   "otsu_raw": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation. Central South University\nAbstract. The output size is determined by the maximum length of opposite sides to a\nvoid stretching. Tbe rectified image is norrnalized by the estimated background so tha\nt shadows become almost invisible. The Canny detector produces thin and connected\nedges through non maxinum suppression and hy",
+   "binary_adaptive": "Shadow Removal and Adaptive Binarization for Documents\nSehool of Automation, Central South University\nAbstract The output size is detemined by the maximum length of opposite sides to a\nvoid stretching. The rectified image is normalized by the estimated background so tha\nt shadows become almost invisible. The Canny detector produces thin and connected\nI. Introduction\nQuantitative comparisons demons",
+   "otsu_norm": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation. Central South University\nAbstract. Tbe output size is determined by the maximum length of opposite sides to a\nt shadows become almost invisible. The Canny detector produces thin apd connected\nedges through non maximum suppression and hysteresis thresholding.\n1. Iatroduction\nQuantitative comparisops demoastrate that the co",
+   "norm_gray": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central SouthUniversity\nAbstract.Theoutput size isdeterminedby themaximumlengthofopposite sides toa\nvoid stretching.The rectified image is normalized by the estimated background so tha\nt shadows becomealmost invisible.The Canny detector produces thin and connected\nedges through non maximum suppression and hysteresis thres"
+  }
+ },
+ {
+  "id": "normal_02",
+  "scene": "normal",
+  "layout": "zh_paper",
+  "gt_len": 413,
+  "acc": {
+   "raw_photo": 99.74,
+   "warped_gray": 98.97,
+   "otsu_raw": 93.54,
+   "binary_adaptive": 94.32,
+   "otsu_norm": 92.76,
+   "norm_gray": 98.45
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 4,
+   "otsu_raw": 25,
+   "binary_adaptive": 22,
+   "otsu_norm": 28,
+   "norm_gray": 6
+  },
+  "pred_head": {
+   "raw_photo": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402陈晨赵阳\n摘要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像透视变换边缘检测自适应阈值\n1引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。当自动检测失败时，系统回退到人工选点模式，由用户依次\n点击四个角点。几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n2方法原理\n自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化的文\n档。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类\n型。透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一\n确定。单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释",
+   "warped_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402陈晨赵阳\n摘要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。当自动检测失败时，系统回退到人工选点模式，由用户依次\n点击四个角点。几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n2方法原理\n自适应阅值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的文\n档。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类\n型。透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一\n确定。单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释",
+   "otsu_raw": "基于边缘检测的文档图像分割方法研究\n中南大学1动化学院智能2402陈晟越阳\n摘要：轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n·在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳延性。\n关键词：文档图像透视变换边缘捡测自适应阐值\n1引言\n商斯滤波可以在保留主要结构的同时抑制高频噪，为后续梯度计算提供\n稳定的输入。当自动检测失败时，系统回退到人工选点模式，由用户依次\n点击四个角点。几何校验能够有效期除不符合文档形状先验的候选轮廓。\n2方法原理\n自适应阅值根据像素邻域的统计量确定阀值，适合处理周部究度变化的文\n档。图像几何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类\n型。透规变换描述了两个平面之间的投影映射关系，可判对对应点唯一\n确定单应短阵共有八个自由度，通常将最后-一个元素归-化为常数。\n本文方法完全基于传统图像处理技术，不依赖训练数据。各步骤均可解释",
+   "binary_adaptive": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402陈展赵阳\n摘要：轮廓提取之后，需要利用多边形逆近将密集的边界点简化为少量顶点\n，在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳庭性。\n关键词：文档图像透视变换边缘捡测自适应阅值\n1引信\n商斯滤波可以在保留主要结构的同时抑制高频噪市，为后续梯度计算提供\n稳定的输入：当自动检测失败时，系统回退到人工选点模式，由用户依次\n点击四个角点。几何校验能够有效剔除不符合文挡形状先验的族选轮廊。\n2方法原理\n自适应阅值根据像素邻域的统计量确定阈值，适合处理局部度变化的文\n档。图像几何变换可以分为平移、旋转、缩放、伤射变换和透现变换等类\n型。透规变换描述了两个平面之间的投影映射关系，可斑四对对应点唯一\n确定，单应短阵共有八个自由度，通常将最后一个元素归一化为常数。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释",
+   "otsu_norm": "基于边缘检测的文档图像分割方法研究\n中南大学1动化学院智能2402陈晟越即\n摘要：轮廊提取之后，需要利用多边形逼近将密集的边葬点简化为少量顶点\n。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响挚法的稳庭性，\n关键词：文档图像透视变换边缘捡测自适应阅值\n1引言\n商斯滤波可以在保留主要结构的同时抑制高频噪，为后续梯度计算提供\n稳定的输入。当自动检测失败时，系统回退到人工选点模式，由用户依次\n点击四个角点。几何校验能够有效期除不符合文档形状先验的娱选轮廓。\n2方法原理\n自适应阅值根据像素邻的统计量确定衛值，适合处理局部亮度变化的文\n档。图像几何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类\n型。透规变换描述了两个平面之间的投影映射关系，可由则对对应点唯~\n确定单应短阵共有八个自由度，随常将最后一个元素归一化为带数。\n本文方法完全基于传统图像处理技术。不依赖训练数据，各步骤均可解释",
+   "norm_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402陈晨赵阳\n摘要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引信言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。当自动检测失败时，系统回退到人工选点模式，由用户依次\n点击四个角点。几何校验能够有效剔除不符合文档形状先验的候选轮廊。\n2方法原理\n自适应阅值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的文\n档。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类\n型。透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一\n确定。单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解"
+  }
+ },
+ {
+  "id": "normal_03",
+  "scene": "normal",
+  "layout": "zh_paper",
+  "gt_len": 407,
+  "acc": {
+   "raw_photo": 99.48,
+   "warped_gray": 98.95,
+   "otsu_raw": 90.03,
+   "binary_adaptive": 91.34,
+   "otsu_norm": 92.91,
+   "norm_gray": 98.95
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 4,
+   "otsu_raw": 38,
+   "binary_adaptive": 33,
+   "otsu_norm": 27,
+   "norm_gray": 4
+  },
+  "pred_head": {
+   "raw_photo": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像 透视变换边缘检测自适应阈值\n1引言\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廓。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值\n2方法原理\n几何校验能够有效剔除不符合文档形状先验的候选轮廓。图像几何变换可\n以分为平移、旋转、缩放、仿射变换和透视变换等类型。在实际应用中，\n拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。测试集覆盖正常\n光照、弱光阴影和杂乱背景三类典型拍摄场景。\nCanny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。",
+   "warped_gray": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廊。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值\n2方法原理\n几何校验能够有效剔除不符合文档形状先验的候选轮廓。图像几何变换可\n以分为平移、旋转、缩放、仿射变换和透视变换等类型。在实际应用中，\n拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。测试集覆盖正常\n光照、弱光阴影和杂乱背景三类典型拍摄场景。\nCanny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。",
+   "otsu_raw": "传统图像处理在文档矫正中的应用\n海大学动北学院智能40李突制刘龙\n摘要：当自动捡测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。将源图除以背景传计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像透视变换边缘检测自适应阅值\n1  引言\n算法首光对输入图像进行灰度化和商斯平滑，然后提取边缘并寻我轮察。\n二值化店的图橡闻用于光学字符识别，从而把纸质文档转换为可检索的文\n本。为了保持文档的原始宽商比，目标图橡的宽取至下两边长度的最大值\n2方法原理\n几何校验能够有效剔除不符合文档形状先验的候选轮魔。图橡几柯变换可\n以分为平移、旋转、缩放、仿射变换和透视变换等类型。在实际应用中。\n拍摄角度，纸张摆放和桌面巅色都会影够算法的定性。激试集覆盖正带\n光照、弱光阴影和杂乱背景类典型拍摄场景。\nCanny算子通过非锻大值抑制和双阅值连接，得到单缘素宽且连续的边缘。",
+   "binary_adaptive": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李突初刘姨龙\n摘要：当自动捡测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像透视变换边缘检测自适应值\n1 引言\n算法首先对输入图豫进行灰度化和商斯乎滑，然后提取边缘并寻我轮率。\n二值化后的图像再用于光学字符识别，从而把纸质文档转换为可检索的文\n本，为了探持文档的原始宽高比，目标图像的宽取上下两边长度的最大值\n2方法原理\n几何校验能够有效剔除不荐合文档形状先验的候选轮，图像几柯变换可\n以分为平乎移、旋转、缩放、射变换和透视变换等类型，在实际应用中：\n拍摄角接、纸张摆放和桌面颜色都会影够算法的悠定性，树试集瘦盖正带\n光照，弱光阴影和杂乱背录三类典型拍摄场景，\nCanmny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。",
+   "otsu_norm": "传统图像处理在文档矫正中的应用\n南大学自动化学院智能240李爽划刘陕龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像透视变换边缘检测自适应斓值\n1引言\n算法首先对输入图橡进行灰度化和商斯平滑，然后提取边缘托寻我轮察。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检素的文\n本。为了保持文档的原始宽高比，目标图豫的宽取上下两边长度的最大值\n2方法原理\n几何校验能够有效期除不符合文档形状先验的候选轮魔。图橡儿柯变换可\n以分为乎移、旋转、缩放、仿射变换和透视变换等类型。在实际应用中，\n拍摄角度、纸张摆放和桌面颜色都会影算法的定性。激试集覆盖正带\n光照、弱光阴影和杂乱背景类典型拍摄场景。\nCanmny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。",
+   "norm_gray": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廊。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值\n2方法原理\n几何校验能够有效剔除不符合文档形状先验的候选轮廓。图像几何变换可\n以分为平移、旋转、缩放、仿射变换和透视变换等类型。在实际应用中，\n拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。测试集覆盖正常\n光照、弱光阴影和杂乱背景三类典型拍摄场景。\nCanny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。"
+  }
+ },
+ {
+  "id": "normal_04",
+  "scene": "normal",
+  "layout": "en_paper",
+  "gt_len": 1230,
+  "acc": {
+   "raw_photo": 99.72,
+   "warped_gray": 99.53,
+   "otsu_raw": 97.17,
+   "binary_adaptive": 97.64,
+   "otsu_norm": 96.6,
+   "norm_gray": 93.21
+  },
+  "dist": {
+   "raw_photo": 3,
+   "warped_gray": 5,
+   "otsu_raw": 30,
+   "binary_adaptive": 25,
+   "otsu_norm": 36,
+   "norm_gray": 72
+  },
+  "pred_head": {
+   "raw_photo": "Document Image Rectification via Perspective Transform\nSchool of Automation, Central South University\nAbstract.Uneven lighting can be modeled as theproductofa smoothillumination fiel\nd and the surface reflectance.The output size is determinedby the maximum length o\nfopposite sidestoavoidstretching.When automaticdetection fails,thesystemfallsb\nack tomanual selection of four cormer points.\n1.Introdu",
+   "warped_gray": "DocumentImageRectification via PerspectiveTransform\nSchool of Automation, Central South University\nAbstract.Uneven lighting canbemodeled as theproduct ofa smooth illuminationfiel\nd andthe surfacereflectance.Theoutput sizeis determinedbythemaximum lengtho\nfopposite sides to avoid stretching.When automaticdetection fails, the systemfalls b\nacktomanual selectionoffourcomerpoints.\n1.Introduction\nEvalu",
+   "otsu_raw": "Document Image Rectification via Perspective Transform\nSebool of Automation, Central South University\nAbstract. Uneven lighting can be modeled as the product of a smooth ilhumination fiel\nd and the surface reflectance. The output size is determined by the maximum length o\nf opposite sides to avoid stretching. When automatic detection fails, the system falls b\nack to manual selection of four corer ",
+   "binary_adaptive": "Document Inage Rectification via Perspective Transform\nScbool of Automation, Central South University\nAbstract. tUneven lighting can be modeled as the product of a smooth ilumination fiel\nd and the surface relectance. The output size is determined by tbe maximum length o\nf opposite sides to avoid stretching. When automatic detection fails, the system falls b\nack to manual selection of four comer p",
+   "otsu_norm": "Document Image Rectification via Perspective Transform\nSebool of Automation, Central South t'niversity\nAbsiract. Uneven lighting can be modeled as the product of a smooth ilhumination fiel\nd und the surface reflectance. The output size is determined by the maxinmum length o\nf opposite sides lo avoid stretching, When automatic detection fails, the system falls b\nack to manual selection of four corm",
+   "norm_gray": "DocumentImageRectificationviaPerspectiveTransform\nSchool of Automation, Central South University\nAbstract.Uneven lighting can bemodeled as theproductofa smooth illumination fiel\nd and the surface reflectance.The output size is determined by the maximum length o\nfopposite sides to avoidstretching.When automatic detectionfails,thesystem fallsb\nack tomanual selectionoffourcomerpoints.\n1.Introduction\n"
+  }
+ },
+ {
+  "id": "normal_06",
+  "scene": "normal",
+  "layout": "zh_paper",
+  "gt_len": 412,
+  "acc": {
+   "raw_photo": 88.6,
+   "warped_gray": 99.22,
+   "otsu_raw": 87.82,
+   "binary_adaptive": 86.27,
+   "otsu_norm": 89.64,
+   "norm_gray": 99.48
+  },
+  "dist": {
+   "raw_photo": 44,
+   "warped_gray": 3,
+   "otsu_raw": 47,
+   "binary_adaptive": 53,
+   "otsu_norm": 40,
+   "norm_gray": 2
+  },
+  "pred_head": {
+   "raw_photo": "基于透视变换的票据图像矫正\n摘要：自适应阅值根据像素邻域的统计量确定阅值，适合处理局部亮度变化\n中南大学自动化学院 智能2402 陈晨赵阳\n的文档。对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的\n鲁棒性。\n关键词：文档图像透视变换边缘检测自适应阅值\n当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点\n。二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n2方法原理\n在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。本文\n方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。轮\n廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。通过\n消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像\n素。",
+   "warped_gray": "基于透视变换的票据图像矫正\n中南大学自动化学院智能2402陈晨赵阳\n摘要：自适应阅值根据像素邻域的统计量确定阈值，适合处理局部亮度变化\n的文档。对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的\n鲁棒性。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点\n。二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n2方法原理\n在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。本文\n方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。轮\n廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。通过\n消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像\n",
+   "otsu_raw": "基于透视变换的票据图像矫正\n中南大学自动化学院能二402阅晟越间\n摘要：自适应阁体根据像兼邻域的统计量确定阅值。适合处理局部亮度变化\n的文档，对于背景杂乱的场毋，颜色迹进增强与儿俩校验能够瑚是提高检测的\n静释性。\n关键词：档图像透现变换边缘检测自适庭闻值\n1 引离\n消自动检测失败时，系统回邀到人工选点模式，出用户依次点四个角点\n，二值化赔的图像可用于光学字符识别，从而把纸质文档转换为可检素的\n文本，测试集瘦盖正常光照、弱光阴影和杂乱背景兰类典型拍摄场景。\n2方法原理\n在弱光环境下，胸像喙禹增加，梯度幅值降低，边缘可能出现断裂。本文\n方法完全基于传统图豫处理技术，不依赖训练数据，各步骤均可解释。轮\n痴提取之后，需要利朋多边形逼近将密集的边界点简化为少量项点。通过\n消融实验可以分别评估去期影与自适应二值化对识别精度的乘献。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像",
+   "binary_adaptive": "基于透视变换的票据图像矫正\n中南大学自动化学院世能2402随越阳\n摘要：自适应阅值根据像素邻域时统计量确定阅值，适合处理周部亮度变化\n的文橙，对于背景杂乱的场，颜色避逆增强与几何校验能够明显提栓测的\n关键询：文档图像透现变换边缘检树自适阅值\n当自动检测失时，系统回退到人工选点模式，由用户依次点出四个角点\n·二值化后的图像可于光学字符识别，从面把纸质文档转换为可校索的\n文本，测试架瘦蓝正带光照、弱光阴影和杂乱背景三类典型拍摄场景，\n2方法原理\n在弱光环境下，图像噪声增加，梯度瞄谊降低，边缘可能出现断毅。本文\n方法究全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。轮\n窕提取之后，需婴利用多边形逼近将密集的边界点简化为少量顶点避过\n消融实验可以分别评估去影与直适应二值化对识别精度的责献。\n实验在普通笔记本电购上完成，输入图像统一缩放至长边一千二百八十像",
+   "otsu_norm": "基于透视变换的票据图像矫正\n中南大学自动化学院智能二402晟越阳\n摘要：自适应阅值根据像素邻的统计量确定闷值。适合处理周部亮度变化\n的文档，对于背条杂乱的场毋，颇色迹避增强与几何校验能够明显提高检测的\n格释性。\n关键询：文档图像透规变换边缘检竭窗适应值\n1 引离\n消自动检测失败时，系统回邀到人工选点模式，由用户依次点街四个角点\n。二值化唇的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本，测试集瘦盖正常光照、弱光阴影和杂乱背景兰类典型拍摄场景。\n2方法原理\n在弱光环境下，阅像曦再增加，梯度幅值降低，边缘可能出现断裂。本文\n方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。轮\n痴提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。过\n消融实验可以分别评估去期影与自适应二值化对识别精度的乘献。\n实验在通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像",
+   "norm_gray": "基于透视变换的票据图像矫正\n中南大学自动化学院智能2402陈晨赵阳\n摘要：自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化\n的文档。对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的\n鲁棒性。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点\n。二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n2方法原理\n在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。本文\n方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。轮\n廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。通过\n消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像\n"
+  }
+ },
+ {
+  "id": "normal_07",
+  "scene": "normal",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 99.24,
+   "warped_gray": 99.24,
+   "otsu_raw": 87.88,
+   "binary_adaptive": 92.42,
+   "otsu_norm": 90.15,
+   "norm_gray": 98.48
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 1,
+   "otsu_raw": 16,
+   "binary_adaptive": 10,
+   "otsu_norm": 13,
+   "norm_gray": 2
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明 王雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明王雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n慈证明玉雪同学系中南大学自动化学院人工智能专业本科生\n于2026年1月至2026年2月在我单位参圳生产实习，\n实习期间，该同学工作认真负责，能够按时究成等项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明。\n中南技学南动化学院\n2026年12月20群",
+   "binary_adaptive": "实习证明\n兹证明王零同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习.\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神.\n特此证明。\n中南友学科动化学院\n2026年12月20日",
+   "otsu_norm": "实习证明\n慈证明正雪同学系中南大学自动化学院人工智能专业本科生\n于2026年1月至2026年2月在我单位参期生产实习.\n实习期间，该同学工作认真负责，能够按时完成将项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明。\n中南技学自动化学院\n2026年12月20日",
+   "norm_gray": "实习证明\n兹证明王雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "normal_08",
+  "scene": "normal",
+  "layout": "en_paper",
+  "gt_len": 1229,
+  "acc": {
+   "raw_photo": 100.0,
+   "warped_gray": 100.0,
+   "otsu_raw": 99.15,
+   "binary_adaptive": 99.25,
+   "otsu_norm": 99.15,
+   "norm_gray": 100.0
+  },
+  "dist": {
+   "raw_photo": 0,
+   "warped_gray": 0,
+   "otsu_raw": 9,
+   "binary_adaptive": 8,
+   "otsu_norm": 9,
+   "norm_gray": 0
+  },
+  "pred_head": {
+   "raw_photo": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. Evaluation metrics include corner success rate,rectification usability,chara\ncter accuracy and processing time. The system outputs a rectified front view, a binary\nimage and the coordinates of four corners. Document images captured by mobile pho\nnes often suffer from perspective distortion",
+   "warped_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool of Automation, Central South University\nAbstract.Evaluation metrics include corner success rate, rectification usability,chara\ncter accuracy and processing time.The system outputs a rectified front view, a binary\nimage and the coordinates of four corners.Document images captured by mobile pho\nnes often suffer from perspective distortion and une",
+   "otsu_raw": "A Classical Pipeline for Mobile Document Enhancement\nScbool of Automation, Central South Lniversity\nAbstract. Evaluation metrics include corner success rate. rectification usability,chara\ncter accuracy and processing time. The system outputs a rectified front view. a binary\nimage and the coordinates of four corners. Document images captured by mobile pho\nnes often suffer from perspective distortio",
+   "binary_adaptive": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. Evaluation metrics include corner success rate,rectification usability,chara\ncter accuracy and processing time. The system outputs a rectified front view, a binary\nimage and the coordinates of four comers. Document images captured by mobile pho\nnes often suffer from perspective distortion ",
+   "otsu_norm": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South Universitry\nAbstract. Evaluation metrics include corner success rate, rectification usability,chara\ncter accuracy and processing time. The systen outputs a rectified front view, a binary\nimage and the coordinates of four comers. Document images captured by mobile pho\nnes often suffer from perspective distortio",
+   "norm_gray": "AClassical Pipelinefor Mobile Document Enhancement\nSchool of Automation, Central SouthUniversity\nAbstract.Evaluationmetrics includecorner success rate,rectification usability,chara\ncter accuracy and processing time. The system outputs a rectified front view, a binary\nimage and the coordinates offour corners.Document images captured by mobile pho\nnes often sufferfromperspectivedistortionanduneven i"
+  }
+ },
+ {
+  "id": "normal_09",
+  "scene": "normal",
+  "layout": "en_paper",
+  "gt_len": 1206,
+  "acc": {
+   "raw_photo": 99.81,
+   "warped_gray": 99.9,
+   "otsu_raw": 92.29,
+   "binary_adaptive": 98.84,
+   "otsu_norm": 92.57,
+   "norm_gray": 99.81
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 1,
+   "otsu_raw": 80,
+   "binary_adaptive": 12,
+   "otsu_norm": 77,
+   "norm_gray": 2
+  },
+  "pred_head": {
+   "raw_photo": "AClassical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract.The rectified image is normalized by the estimated background so that shad\nowsbecome almost invisible.The binarized image is passed to an optical characterre\ncognition enginefor text extraction.Morphological closing with a largekernelestimat\nes the background illumination of the paper.\n1.Int",
+   "warped_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool ofAutomation,Central SouthUniversity\nAbstract.The rectified image is normalizedbytheestimated background so that shad\nows become almost invisible.The binarized image is passed to an optical character re\ncognition enginefortextextraction.Morphological closingwith a largekernel estimat\nes thebackground illumination ofthepaper.\n1.Introduction\nA Ga",
+   "otsu_raw": "A Classicsl Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. The rectified image is normalized by the estimated background so that shad\nows become slmost invisible. The binarized image is passed to an optical character re\ncognition engine for text extraction. Morphological closing with a large kernel estimat\nes the background illumination of the pap",
+   "binary_adaptive": "A Classical Pipeline for Nfobile Document Enhancerment\nSchool of Automation, Central South University\nAbstract. The rectified image is normalized by the estimated background so that shad\nows become almost invisible. The binarized image is passed to an optical character re\ncognition engine for text extraction. Morphological closing with a large kermel estimat\nes the background illumination of the p",
+   "otsu_norm": "A Classical Pipeline for Mobile Documeat Enhancement\nSchool of Auromation, Central South University\nAbstract. The rectified image is normalized by the estimated background so that shad\nows become almost invisible. The binarized image is passed to an optical character re\ncognition engine for text extraction. Morphological closing with a large kernel estimat\nes the background illumination of the pap",
+   "norm_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool of Automation, Central SouthUniversity\nAbstract.Therectified image is normalizedbytheestimatedbackground sothat shad\nowsbecomealmostinvisible.Thebinarizedimageispassedtoanopticalcharacterre\ncognition enginefortextextraction.Morphological closingwith a largekernel estimat\nesthebackground illuminationof thepaper.\n1.Introduction\nA Gaussianfilter s"
+  }
+ },
+ {
+  "id": "normal_11",
+  "scene": "normal",
+  "layout": "note",
+  "gt_len": 462,
+  "acc": {
+   "raw_photo": 90.63,
+   "warped_gray": 97.22,
+   "otsu_raw": 90.38,
+   "binary_adaptive": 90.38,
+   "otsu_norm": 91.39,
+   "norm_gray": 96.71
+  },
+  "dist": {
+   "raw_photo": 37,
+   "warped_gray": 11,
+   "otsu_raw": 38,
+   "binary_adaptive": 38,
+   "otsu_norm": 34,
+   "norm_gray": 13
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n日期：2026年11月18日\n学号：8207241825\n姓名：李奕初\n一、边缘检测的基本步骤\n1.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角\n点。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n[x', y, w]T = H * [x, y, 1]T\n5.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n6.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n（2）Canny算子通过非",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角\n点。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy /Gx)\n二、透视变换\n4．通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n[x', y, w]T = H * [x, y, 1]T\n5．单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n6.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n(2）Canny算子通过非",
+   "otsu_raw": "课堂笔记\n姓名：李爽初\n学号：8207241825\n日期:2026 年 11 月18日\n一，边继检测的基本步骤\n1．在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2．当自动捡测失败时．系统回退到人工选点模式，由用户依次点击四个角\n点。\n3．文档图像在拍摄过程中容易受到透视畸变。倾解和光照不均等因素的影\n响。\nG(x. y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二，透视变换\n4．通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n[x.y, w]T + H * [≤, y, 1]\"T\n5．单应矩阵共有八个自由度，通常将最后-个元素归一化为常数。\n6．轮廊提取之后。需要利用多边形逼近将密集的边界点简化为少量顶点。\n三、 课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n(2）Canny算",
+   "binary_adaptive": "课堂笔记\n姓名，李爽初\n学号：8207241825\n日期：2026年11月18日\n一，边缘检测的基本步骤\n1，在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.当自动捡测失败时，系统回退到人工选点模式，由用户依次点击四个角\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因的影\nG(x, y) - sqrt(Gx*2 + Gy^2)\ntheta - arctan(Gy / Gx)\n二、 透视变换\n4．通过消融实验可以分别评估去明影与自适应二值化对识别精度的贡献。\n[x', y, w]\"T - H * [, y, 1]\"T\n5.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数，\n6。轮麻提取之后。需要利用多边形返近将密集的边界点简化为少项点。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的响\n（2）Canny算子通过非极大值抑制和",
+   "otsu_norm": "课堂笔记\n姓名：李爽初\n学号：8207241825\n日期：2026 年 11 月18 日\n一，边继检测的基本步巢\n1．在弱光环境下，图像噪严增加、梯度韬值降低，边缘可能出现断裂。\n2．当自动捡测失败时．系统回退到人工选点模式，由用户依次点击四个角\n点。\n3.文档图像在拍摄过程中容易受到透视畸变、懒斜和光照不均等因素的影\n响。\nG(x. y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二，透视变换\n4．通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n[x,y, w]T + H * [x, y, 1]\"T\n5.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n6．轮廓提取之后。需要利用多边形逼近将密集的边界点简化为少量顶点。\n三、 课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n(2）Canny",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角\n点。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n[x, y, w]T =H * [x, y, 1]T\n5.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n6．轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n(2）Canny算子通过非极大"
+  }
+ },
+ {
+  "id": "normal_12",
+  "scene": "normal",
+  "layout": "note",
+  "gt_len": 480,
+  "acc": {
+   "raw_photo": 90.8,
+   "warped_gray": 97.09,
+   "otsu_raw": 92.25,
+   "binary_adaptive": 93.7,
+   "otsu_norm": 92.74,
+   "norm_gray": 97.09
+  },
+  "dist": {
+   "raw_photo": 38,
+   "warped_gray": 12,
+   "otsu_raw": 32,
+   "binary_adaptive": 26,
+   "otsu_norm": 30,
+   "norm_gray": 12
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n日期：2026年11月18日\n学号：8207241825\n姓名：李奕初\n一、边缘检测的基本步骤\n1.形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n2.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n3.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。\n[x', y', w]T - H * [x, y, 1]T\n5.Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n6.将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三、课后思考\n（1）为了保持文档的原始宽高比，目标图像的宽取上下两边长度的",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n2.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n3.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\nG(x, y) = sqrt(Gx±2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。\n[x,y, w]^T = H *[x, y, 1]T\n5.Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n6.将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三、课后思考\n（1）为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大",
+   "otsu_raw": "课堂笔记\n姓名：李奕初\n学号：8207241825\nH期]: 2026 年 11 月 18 H\n一，边缘检测的基本步骤\n1．形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n2．图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n3．轮靡提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\nG(x, y) - $qrt(Gx*2 + Gy\"2)\ntheta - arctan(Gy / Gx)\n二、透视变换\n4．高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度让·算提\n供稳定的输入。\n[x', y, w]T - H * [x, y, 1]T\n5.Canpy算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n6，将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三，课后思考\n（1）为了保持文档的原始宽高比，目标图像的宽",
+   "binary_adaptive": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一，边缘检测的基本步骤\n1．形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n2．图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n3．轮魔提取之后，篇耍利用多边形逼近将密集的边界点简化为少量项点。\nG(x, y) - sqrt(Gx*2 + Gy 2)\ntheta - arctan(Gy / Gx)\n二、透视变换\n4.高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。\n[x', y, w]T - H * [x, y, I]T\n5.Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n6．将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三、课后思考\n（1）为了保持文档的原始宽高比，目标图像的宽取上下两边长度的",
+   "otsu_norm": "课堂笔记\n姓名：本爽初\n学号：8307241825\nH期: 2026 年 11 月 18 H\n一，边缘检测的基本步骤\n1．形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n2.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n3．轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量项点。\nG(x, y) - $qrt(Gx*2 + Gy^2)\ntheta - arctan(Gy / Gx)\n二、透视变换\n4．高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。\n[x', y, w]'T - H* [x, y, I]'T\n5.Canny算子通过非极大值抑制和双闽值连接，得到单像索宽且连续的边\n缘。\n6，将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三、课后思考\n（1）为了保持文档的原始宽高比，目标图像的宽取",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n2.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n3.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4．高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。\n[x, y', w]T = H * [x, y, 1]^T\n5.Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n6.将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三、课后思考\n（1）为了保持文档的原始宽高比，目标图像的宽取上下两边长度的"
+  }
+ },
+ {
+  "id": "normal_13",
+  "scene": "normal",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 98.48,
+   "warped_gray": 99.24,
+   "otsu_raw": 90.15,
+   "binary_adaptive": 96.97,
+   "otsu_norm": 94.7,
+   "norm_gray": 99.24
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 1,
+   "otsu_raw": 13,
+   "binary_adaptive": 4,
+   "otsu_norm": 7,
+   "norm_gray": 1
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明赵阳同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明赵阳同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n慈证明赵阳同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完戏各项任务，\n表现出良好的专业素和团队协作精神。\n特此证明。\n中南友学有动化学院\n2926年,12月20FH",
+   "binary_adaptive": "实习证明\n兹证明赵阳同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参如生产实习，\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n此证明。\n中南大学自动化学院\n2426年12月20日\n实习专用章",
+   "otsu_norm": "实习证明\n慈证明赵阳同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素释和团队协作精神。\n特此证明。\n中南士学自动化学院\n2926年,12月20日\n实习专川堂",
+   "norm_gray": "实习证明\n兹证明赵阳同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "normal_14",
+  "scene": "normal",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 99.24,
+   "warped_gray": 98.48,
+   "otsu_raw": 91.67,
+   "binary_adaptive": 94.7,
+   "otsu_norm": 92.42,
+   "norm_gray": 97.73
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 2,
+   "otsu_raw": 11,
+   "binary_adaptive": 7,
+   "otsu_norm": 10,
+   "norm_gray": 3
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明陈晨 同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明陈晨 同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n技证明陈展同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南基学科动化学院\n2926年12月20日",
+   "binary_adaptive": "实习证明\n兹证明陈展国学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习，\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南支学动化学院\n2926年12月20日\n实习专用存",
+   "otsu_norm": "实习证明\n慈证明陈辰同学系中南大学自动化学院人工智能专业本科生\n于2026年7月至2026年8月在我单位加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南友学自动化学院\n2026年12月20日",
+   "norm_gray": "实习证明\n证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年7月至2026年8月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "normal_15",
+  "scene": "normal",
+  "layout": "zh_paper",
+  "gt_len": 416,
+  "acc": {
+   "raw_photo": 100.0,
+   "warped_gray": 99.74,
+   "otsu_raw": 98.21,
+   "binary_adaptive": 96.67,
+   "otsu_norm": 97.44,
+   "norm_gray": 99.74
+  },
+  "dist": {
+   "raw_photo": 0,
+   "warped_gray": 1,
+   "otsu_raw": 7,
+   "binary_adaptive": 13,
+   "otsu_norm": 10,
+   "norm_gray": 1
+  },
+  "pred_head": {
+   "raw_photo": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402张明王雪\n摘要：在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像 透视变换边缘检测自适应阈值\n1引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档矫正\n系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何\n变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当\n自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。\n在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算\n与闭运算。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可",
+   "warped_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402张明王雪\n摘要：在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档矫正\n系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何\n变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当\n自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。\n在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算\n与闭运算。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检",
+   "otsu_raw": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402张明工雪\n摘要：在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n评价指标包括四角检测成功率，矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1 引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档矫正\n系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何\n变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当\n自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。\n在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影喇算法的移定性。\n形态学操作以结构元素为基础，常用的基本运算包括麻蚀、膨胀、开运算\n与闭运算。\n二值化后的图像可用于光学字筹识别，从而把纸质文档转换为可",
+   "binary_adaptive": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402张明王雪\n摘要：在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n评价指标包括四销检测成功率，矫正可用率，字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文挡矫正\n系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何\n变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当\n自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点，\n在实际应用中，拍斑角度、纸张摆放和桌面颜色据会影响算法的稳定性。\n形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨服，开运算\n与闭运算。\n二值化后的图像可用于光学字符识别，从而把纸质文挡转换为可检",
+   "otsu_norm": "基于边缘检测的文档图像分割方法研究\n中两大学自动化学院智能2402兆明王雪\n摘要：在弱光环境下，图像噪声增加，梯度橘值降低，边缘可能出现断裂。\n评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1 引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档矫正\n系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何\n变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当\n自动检测失败时．系统回退到人工选点模式，由用户依次点击四个角点。\n在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影喇算法的移定性。\n形态学操作以结构元素为基础。常用的基本运算包括赋蚀、影胀、开运算\n与闭运算。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可",
+   "norm_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402张明王雪\n摘要：在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档矫正\n系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何\n变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当\n自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。\n在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算\n与闭运算。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检"
+  }
+ },
+ {
+  "id": "normal_16",
+  "scene": "normal",
+  "layout": "note",
+  "gt_len": 470,
+  "acc": {
+   "raw_photo": 90.57,
+   "warped_gray": 97.52,
+   "otsu_raw": 85.11,
+   "binary_adaptive": 91.56,
+   "otsu_norm": 85.36,
+   "norm_gray": 97.77
+  },
+  "dist": {
+   "raw_photo": 38,
+   "warped_gray": 10,
+   "otsu_raw": 60,
+   "binary_adaptive": 34,
+   "otsu_norm": 59,
+   "norm_gray": 9
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n日期：2026年11月18日\n学号：8207241825\n姓名：李奕初\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标\n3.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n[x, y', w]T = H * [x, y, 1]T\n5.在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n6.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算\n提供稳定的输入。\n（2）文档",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标\n3.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nG(x, y)= sqrt(Gx^2+Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n[x', y', w]T = H * [x, y, 1]T\n5.在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n6.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算\n提供稳定的输入。\n（2）文档图",
+   "otsu_raw": "课堂笔记\n姓名：李奕初\n学号：8207241825\n[期：2026年：11 月18F\n一，边缘检测的基本步骤\n1．图像几何变换可以分为平移旋转、缩放、仿射变换和透视变换等类型\n2.．文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标\n3.测试集盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nG(x, y) = sqrt(Gx*2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二，透视变换\n[x', y', w]*T - H * [x, y, 1]^T\n5．在实际应期中，拍摄角度、纸张摆放和桌面颜色都会影喇算法的稳定性\n6．对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）离斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算\n提供稳定的输入。\n（2）文档图密像在拍摄过程中容易受到透视畸变，倾斜和光照不均等因素的",
+   "binary_adaptive": "课堂笔记\n姓名：李爽初\n学号：820.241825\n日期：2026年11月18日\n，边缘检测的基本步骤\n1．图像几何变换可以分为平移，旋转、缩放、仿射变换和透视变换等类型\n2.．文档矫正系统的输出包括正视图，二值图以及四个角点在原图中的坐标\n3.测试集覆盖正常光照、弱光阴影和杂乱背景兰类典型拍场景。\nG(x, y) = sqrt(Gx*2 + Gy^2)\ntheta  arctan(Gy / Gx)\n二、透视变换\n4．将原图除以背景估计图，可以在保留字符细节的同时消除影的影响。\n[x, y, w]\"T - H * [x, y, 1]\"T\n5．在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n6．对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高捡测的鲁\n棒性。\n三，课后思考\n（1）商撕滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算\n提供稳定的输入。\n（2）文档像",
+   "otsu_norm": "课堂笔记\n姓名：李奕初\n学号：8207241825\n[期：2026年：11月18F\n，边缘检测的基本步媒\n1．图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.文档锈正系统的输出包括正视密、二值图以及四个角点在原图中的坐标\n3．测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nG(x, y) = sqrt(Gx*2 + Gy^2)\ntheta - arctan(Gy / Gx)\n二，透视变换\n[x', y', w]^T = H * [x,y, 1]^T\n5．在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响筑法的稳定性\n6.．对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）离斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算\n提供稳定的输入。\n（2）文档密像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的\n影",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标\n3.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nG(x,y)=sqrt(Gx^2+Gy^2)\ntheta =arctan(Gy / Gx)\n二、透视变换\n4.将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n[x',y',w']^T =H *[x, y, 1]T\n5.在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n6.对于背景杂乱的场景，颜色通道增强与儿何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算\n提供稳定的输入。\n（2）文档图像在拍摄过"
+  }
+ },
+ {
+  "id": "normal_17",
+  "scene": "normal",
+  "layout": "note",
+  "gt_len": 472,
+  "acc": {
+   "raw_photo": 97.04,
+   "warped_gray": 97.04,
+   "otsu_raw": 80.74,
+   "binary_adaptive": 87.9,
+   "otsu_norm": 80.49,
+   "norm_gray": 96.79
+  },
+  "dist": {
+   "raw_photo": 12,
+   "warped_gray": 12,
+   "otsu_raw": 78,
+   "binary_adaptive": 49,
+   "otsu_norm": 79,
+   "norm_gray": 13
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n3.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y)=sqrt(Gx^2 +Gy^2)\ntheta=arctan(Gy/Gx)\n二、透视变换\n4.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n[x, y, w]T =- H* [x, y, 1]T\n5.二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本。\n6.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n三、课后思考\n（1）算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮\n廊。\n（2）高斯滤波可以在保留",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n3.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) =sqrt(Gx^2 +Gy^2)\ntheta=arctan(Gy/Gx)\n二、透视变换\n4.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n[x',y,w]^T-H *[x, y, ]T\n5.二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本。\n6.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n三、课后思考\n（1）算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮\n（2）高斯滤波可以在保留主要结构的同",
+   "otsu_raw": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期 2026 年 11 月 18 日\n一， 边辑检测的基本步骤\n1、图像几何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类型\n2．为了保持文档的愿始觉高比。目标图像的宽取上下两边长度的最大值。\n3。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二、 透视变换\n4。实验在替通笔记本电脑上完成。输入图像统一缩放至长边一千二百八十\n作素。\n[x',y.w]-T - H * [x, y, I]\"T\n5。二值化后的图像可用手光学孕符识别，从而把纸质文档转换为可检蒙的\n文本。\n三。 课后思考\n（1)算法首先对输入图律进行灰度化和高斯平灌。然所提取边辑并寻找轮\n(2) 高斯滤波可以在保葡主要结构的间时抑制高频唤声， 为脂续度计",
+   "binary_adaptive": "课堂笔记\n姓名：李爽初\n学号：8207241825\n日期 2026 年 11 月 18 日\n一，边缘检测的基本步骤\n1.图像儿何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类型\n2．为了保持文档的原始宽高比，目标图像的宽取上下两边长度的敢大值。\n3。在弱光环境下。图像噪声增加。梯度幅值降低，边缘可能出现断裂。\nG(x y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二、透视变换\n4。实验在替通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n{x', y, w]-T - H * [x y, 1}\"T\n5．二值化后的图豫可用于光学字符识别，从面把纸质文挡转换为可检索的\n文本。\n6。通过消融实验可以分别评估去明影与自适应二旗化对识别销度的贡献。\n三、课后思考\n（1）算法首先对输入留像进行灰度化和高斯平滑。然后提取边缘非寻找轮\n（2",
+   "otsu_norm": "课堂笔记\n姓名：李奕初\n学：8207241825\n日期 2026 年 11 月 18 日\n一， 边检测的基本步骤\n1、图像几何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类型\n2．为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n3。在弱光环境下。图像噪声增加，梯度幅值降低，边缘可能出现断衰。\nG(x, y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二、 透规变换\n4。安验在替通笔记本电脑上完成。输入图像统一缩放至长边一千二百八十\n像素。\n[x',y.w]-T - H * [x, y, I]\"T\n5。 二值化后的图慢可用手光学孕符识别，从而把纸质文档转换为可检蒙的\n文本。\n三。 后恩考\n(1)算法首先对输入图律进行灰度化和高斯平滑。然所提取边辑并寻找轮\n(2) 高斯滤波可以在保葡主要结构的同时抑制高频喂声， 为厨续度计算\n",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n3.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta=arctan(Gy / Gx)\n二、透视变换\n4.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n[x,y,w]^T=H*[x,y, ]T\n5.二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的\n文本。\n6.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n三、课后思考\n（1）算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮\n（2）高斯滤波可以在保留主要结构的同"
+  }
+ },
+ {
+  "id": "shadow_01",
+  "scene": "shadow",
+  "layout": "note",
+  "gt_len": 460,
+  "acc": {
+   "raw_photo": 97.46,
+   "warped_gray": 96.69,
+   "otsu_raw": 54.45,
+   "binary_adaptive": 87.53,
+   "otsu_norm": 88.3,
+   "norm_gray": 93.89
+  },
+  "dist": {
+   "raw_photo": 10,
+   "warped_gray": 13,
+   "otsu_raw": 179,
+   "binary_adaptive": 49,
+   "otsu_norm": 46,
+   "norm_gray": 24
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x,y)=sqrt(Gx2+Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x',y',w]T =H*[x, y, 1]T\n5.自适应阅值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的\n文档。\n6.为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n三、课后思考\n（1）文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐\n标。\n（2）单应矩阵共有八个自由度，",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x,y,w]T=H * [x, y, 1]T\n5.自适应阅值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的\n文档。\n6.为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n三、课后思考\n（1）文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐\n标。\n（2）单应矩阵共有八个",
+   "otsu_raw": "姓名：事爽初\n掌号: 8207241825\n，边缝检测的基本步需\n1。 在弱光环境下。 图像嗪声增加, 梯度幅值降低。 边激可能出殖新观,\n2. 通过消融实验可以分别评估去影与自适应二值化对识别精度的质献。\n3. 文档图像在拍摄过程中容易受到透视畸变、领研和光照不均等因素的影\n响。\nG(x, y) = $qrt(Gx*2 + Gy^2)\ntheta + arctan(Gy / Gx)\n二、 透视变换\n4. 轮提取之后。 需要利用多边形逼近将密\n少量项点.\n(I',y.\n破变化的\n袋度的最大值。\n视图、二值图以及四个角点在原图中的坐\n通常将最后--个亢素归-·-化为常数。",
+   "binary_adaptive": "课堂笔记\n姓名：李爽初\n学号：8207241825\n日期：2026年11月18日\n一，边缘检测的基本步骤\n1．在弱光环境下，图像噪声增加。梯度幡值降低，边缘可能出现撕裂。\n2．通过消融实验可以分别评估去明影与自适应二值化对识别精度的贡献。\n3.文档图像在拍摄过程中容易受到透视畸变。倾斜和光照不均等因素的影\nG(x. y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二、透视变换\n4．轮魔提取之后，需要利用多边形适近将密集的边界点商化为少最顶点。\n[x.y, w]'T - H * [x, y, I]\"T\n5．自适应阅值根据像靠邻域的统计最确定阅值，适合处理局部亮度变化的\n文档。\n6．为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n三。 课后思考\n（1）文档娇正系统的输出包括正现图、二值图以及四个铺点在原图中的坐\n标。\n（2）单应知阵",
+   "otsu_norm": "课堂笔记\n姓名：李奕爽初\n学号：8207241825\n月期：2026 年 11 月 18 El\n一、边继检测的基本步骤\n1．在弱光环境下。图像噪声增加，梯度幅值降低。边缘可能出现断裂。\n2.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n3．文档图像在拍摄过程中容易受到透祝畸变、顿斜和光照不均等因素的影\nG(x, y) - sqrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二、 透视变换\n4．轮提取之后。要利用多边形逼近将密集的边界点简化为少量顶点。\nIx, y, w]'T - H * [x, y, I]'T\n5.自适应阐值根据像末邻域的统计量确定阅值，适合处理局部充度变化的\n文档。\n6．为了保持文档的腺始宽高比，月标图像的宽取上下两边长度的最大慎。\n三、 课后思考\n（1）文档娇正系统的输出包括正视图、二值图以及四个角点在原图中的坐\n标,\n",
+   "norm_gray": "课堂笔记\n学号：8207241825\n姓名：李奕初\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y)= sqrt(Gx^2 + Gy^2)\ntheta=arctan(Gy/Gx)\n二、透视变换\n4.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x',y, w]T -H*[x, y, I]T\n5.自适应阅值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的\n文档。\n6.为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n三、课后思考\n（1）文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐\n标。\n（2）单应矩阵共有八个自由度"
+  }
+ },
+ {
+  "id": "shadow_02",
+  "scene": "shadow",
+  "layout": "zh_paper",
+  "gt_len": 424,
+  "acc": {
+   "raw_photo": 99.25,
+   "warped_gray": 99.5,
+   "otsu_raw": 65.08,
+   "binary_adaptive": 79.4,
+   "otsu_norm": 78.89,
+   "norm_gray": 99.25
+  },
+  "dist": {
+   "raw_photo": 3,
+   "warped_gray": 2,
+   "otsu_raw": 139,
+   "binary_adaptive": 82,
+   "otsu_norm": 84,
+   "norm_gray": 3
+  },
+  "pred_head": {
+   "raw_photo": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类\n型。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n关键词：文档图像透视变换 边缘检测自适应阅值\n1引言\n为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。在\n弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。实验在\n普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n2方法原理\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廊。\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。评价指标包括四角检测成功率、矫正可用率，字符准确率\n与单张处理耗时。\n形态学操作以结构元素为基础，常用的基本运算包括",
+   "warped_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类\n型。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。在\n弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。实验在\n普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n2方法原理\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廊。\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。评价指标包括四角检测成功率、矫正可用率、字符准确率\n与单张处理耗时。\n形态学操作以结构元素为基础，常用的基本运算包括腐",
+   "otsu_raw": "美于边缘检测的文档图像分施法研究\n中商大学自动化学院智院240？\n摘 要。国增几何变换可以分为平移、就转、缩放、俄频,\n型。试巢血置正常光脏、弱光阴影和杂乱背景三类典型据\n关量 文档围情进视变换边缝检测白适应间征\n为了保持择文挡的或始变高比。自标围的本取上下两边长度的最大值。在“\n患光环量下。相像障声增如。梯魔幅值降低 边终可能出现断裂。 实验在\n情通糖记本电随上完成，输入图情统一缩放至长边----干二二间八 十-像素,\n2: 方法血理\n算法齿先对输入因慢进行灰度化和高斯平清，然后提取边终并小找轮既,\n变胰辅述了而平平面之问的投影映射关系。 可斑四对对应点唯 -确定\n高斯减可以在保留主要结构的同时抑谢高频噪声，为后续梯度计炼提\n随标酶入。 评价输标包据西角检测成功率、矫正可用率、子择准研率\n换作以结构元素为基硅，常用的基本运算包括腐蚀、影胀、开运节",
+   "binary_adaptive": "基于边缘检测的文档图像分割方法研究\n中需大学门动化学院智能240？享变切刘球吃\n据要：图像几何变换可以分为平锣，旋转，韬放、伤射变换和透现变换等类\n型，测试策瘦盖正常光照、弱光明影和杂乱背尿三类典型拍摄场炭，\n关健词：文档图像透视变换边缘检测自适应阅值\n1 引言\n为了谋持文朽的原始克商比，自标斑你的宽取上下两近长度的最大值，在\n弱光坏下，图像噪声增加，帮度恼植降低，边终可能出现斯裂，实验在\n#通范记本电脚上充成，输入摇像统一缩放至长边一千二百八十你素。\n2方法原理\n算法苗先对输入图像进行灰度和离斯平滑，然府提取边缘并寻找轮院。\n透望变换描述了两个平面之间的拟影映射关系，可出阅对对应点唯一确定\n，高斯滤波可以在保间主要结构的问时抑制离频噪声，为后续惜度计靠提\n供定的输入，评价指标包括四确控测成功率，矫正可用率。字释准确率\n与单张处理耗时。\n形起学摄作以结构元囊为诺出，常的基本运弃包括腾蚀，性",
+   "otsu_norm": "基于边缘检测的文档图像分方法研究\n离大学[1动化学院骨能2402李变初刘康龙\n痛要：翻像几何变换可以分为平移、能转、缅放、伤射变换和透现变换等类\n型，测试集复盖正常光期、弱光阴影和杀乱骨景三类典型拍摄场景。\n关健词 文格图像 遗规变换边绿检测自适应调值\n1引言\n为了保持文悄的惊始变高比，自标围惊的克取上下两边长度的量大值，在\n弱光环境下，图像噪声增加，梯度幅值降低，边接可能出现断获。实验在\n普通第记本电酮上充成。辅人图律统-一编放至长边一千二百八十体素。\n2 方法胰理\n其祛替先对辅入图律进行灰度化和高斯平汾，然后提顺边终并寻找轮腺。\n进视变换插述了两个平面之问的疫影映射关素。可由叫对对应点难一需定\n。高斯迹被可以在保留主要结构的间时抑制高频噪声，为后续梯度计算提\n供稳定的输入，评价报标包括四角检测成功常、矫正可用率、学将准确率\n与单张处理耗时。\n形暴学慢作以持构元最为基试。常用的基本坛算包",
+   "norm_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类\n型。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。在\n弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。实验在\n普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n2方法原理\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻我轮廓。\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提\n供稳定的输入。评价指标包括四角检测成功率、矫正可用率、字符准确率\n与单张处理耗时。\n形态学操作以结构元素为基础，常用的基本运算包括属"
+  }
+ },
+ {
+  "id": "shadow_04",
+  "scene": "shadow",
+  "layout": "zh_paper",
+  "gt_len": 427,
+  "acc": {
+   "raw_photo": 99.75,
+   "warped_gray": 99.5,
+   "otsu_raw": 81.05,
+   "binary_adaptive": 95.26,
+   "otsu_norm": 96.76,
+   "norm_gray": 99.5
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 2,
+   "otsu_raw": 76,
+   "binary_adaptive": 19,
+   "otsu_norm": 13,
+   "norm_gray": 2
+  },
+  "pred_head": {
+   "raw_photo": "基于透视变换的票据图像矫正\n中南大学自动化学院智能2402 李奕初刘康龙\n摘要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n关键词：文档图像透视变换 边缘检测自适应阅值\n1引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨胀、开运算与闭运算。文档矫正系统的输出包括正视图、二值图以及四\n个角点在原图中的坐标。\n2方法原理\n对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒\n性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。边缘检测是图像处理中的基本问题之一，其目的是提取图像中\n亮度变化明显的像素集合。单应矩阵共有八个自由度，通常将最后一个元\n素归一化为常数。\n光照不均可以建模为",
+   "warped_gray": "基于透视变换的票据图像矫正\n中南大学自动化学院 智能2402李奕初刘康龙\n摘要：轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨胀、开运算与闭运算。文档矫正系统的输出包括正视图、二值图以及四\n个角点在原图中的坐标。\n2方法原理\n对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒\n性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。边缘检测是图像处理中的基本问题之一，其目的是提取图像中\n亮度变化明显的像素集合。单应矩阵共有八个自由度，通常将最后一个元\n素归一化为常数。\n光照不均可以建模为缓",
+   "otsu_raw": "视变换的票据图像矫正\n智能2402李奕初刘廉龙\n缺形遥近将密集的边界点简化为少量项点\n文档困像在拍摄还\n变、倾斜和光照不均等因素的影响。\n关键词：文档图惊进视\n适应值\n1  引\n高斯滤波可以在保留主要结构的！\n漂声，为后续梯度计算提供\n赖定的输入，形态学操作以结构元素为基础带用的基本运算包括蚀、\n胀、并运算与闭运算。文档矫正系统的输出包括正视图、二慎图以及四\n个角点在原图中的坐标。\n2方法原理\n对于背杂乱的场景，颜色通道增强与几何验能够明显提高检测的鲁悼\n性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布，边缘检测是图像处理中的基本问题之一，其目的是提取图像十\n亮度变化明显的像素集合。单应矩阵共有八个自由度，通常将最后--个元\n素归一化为常数。\n光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。",
+   "binary_adaptive": "基于透视变换的票据图像矫正\n中谢大学自动化学慌智能2402李奕初刘康龙\n摘要：轮豌提取之后，翁要利用多边形逼近将密集的边界点简化为少量项点\n■文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n关键词：文档图像透视变换边缘捡测自适应阅值\n1 引言\n高斯滤波可以在保留主要结构的同时抑制高频哚声，为后续梯度计算提供\n稳定的输入，形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨帐、开运算与闭运算，文档矫正系统的输出包括正视图、二值图以及四\n个角点在原图中的坐标。\n2方法原理\n对于背景杂乱的场景，颜色通道增强与几何验能够明显提高检测的智摔\n性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。边缘检测是图像处理中的基本问题之一，其目的是提取图像中\n亮度变化明显的像素集合，单应矩阵共有八个自由度，逾常将最后一个元\n素归一化为常数。\n光照不均可以建模为缓慢",
+   "otsu_norm": "基于透视变换的票据图像矫正\n中南大学自动化学院智能402李奕初刘康龙\n摘要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。文档图像在拍摄过程中容易受到透视畸变、颂斜和光照不均等因素的影响。\n关键词：文档图像透视变换边缘检测自适应阅值\n1  引套\n商斯滤波可以在保留主要结构的问时抑制高频噪声，为后续梯度计算提供\n稳定的输入，形态学操作以结构元素为基础，常用的基本运算包括脑蚀，\n膨胀、开运算与闭运算。文档矫正系统的输出包括正视图、二值图以及四\n个角点在原图中的坐标。\n2方法原理\n对于背景杂乱的场景，颜色通道增强与几何较验能够明显提高检测的鲁棒\n性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布，边缘检测是图像处理中的基本问题之一，其目的是提取图像中\n亮度变化明最的像素集合。单应矩阵共有八个自由度，通常将最后一-个元\n素归一化为常数。\n光照不均可以建模为",
+   "norm_gray": "基于透视变换的票据图像矫正\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨胀、开运算与闭运算。文档矫正系统的输出包括正视图、二值图以及四\n个角点在原图中的坐标。\n2方法原理\n对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒\n性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。边缘检测是图像处理中的基本问题之一，其目的是提取图像中\n亮度变化明显的像素集合。单应矩阵共有八个自由度，通常将最后一个元\n素归一化为常数。\n光照不均可以建模为缓慢"
+  }
+ },
+ {
+  "id": "shadow_05",
+  "scene": "shadow",
+  "layout": "note",
+  "gt_len": 460,
+  "acc": {
+   "raw_photo": 97.46,
+   "warped_gray": 97.71,
+   "otsu_raw": 51.4,
+   "binary_adaptive": 92.37,
+   "otsu_norm": 92.11,
+   "norm_gray": 96.95
+  },
+  "dist": {
+   "raw_photo": 10,
+   "warped_gray": 9,
+   "otsu_raw": 191,
+   "binary_adaptive": 30,
+   "otsu_norm": 31,
+   "norm_gray": 12
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3.透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x', y', w]T = H * [x, y, 1]T\n5.实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率\n6.在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n三、课后思考\n（1）在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n（2）本文方法完全基于传统图",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3.透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x', y', w]T =H * [x, y, 1]T\n5.实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率\n6.在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n三、课后思考\n（1）在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n（2）本文方法完全基于传统图",
+   "otsu_raw": "简的接影缺射关策可由四对对应点唯确\nG(x, y) = 8qrt(Gx*2 + Gy*2)\ntheta - arctan(Gy / Gx)\n二，透视变换\n4．轮席提取之后，需要利用多边形近将\n化为少量顶点。\n[x', y', w]T - H* [\n5．实验结果表明，所提方法在正常光照条\n的四角检测成功率\n6．在实际应用中，拍摄角度、纸张摆放和点\n会影响算法的稳定性\n三，课后思考\n（1）在弱光环境下，图像噪声增加，梯皮\n边缘可能出现断裂。\n（2）本文方法完全基于传统图像处理技\n练数据，各步骤均可\n解释。",
+   "binary_adaptive": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1．通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2．单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3．透规变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定.\nG(x, y) - sqrt(Gx*2 + Gy*2)\ntheta -- arctan(Gy / Gx)\n二、透视变换\n4。轮廓提取之后，需要利用多边形通近将密集的边界点简化为少量顶点。\n[x', y, w]-T -- H* [x, y, I]-T\n5．实验结果表明，所提方法在正常光照条件下具有较商的四角捡测成功率\n6。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n三，课后思考\n（1）在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n（2）本文方法完全基于",
+   "otsu_norm": "课堂笔记\n姓名：李奕韧\n学号：8207241825\nF期：2026 年 11 月 18 \n一，边缘检测的基本步骤\n1.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2．单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3．透现变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定。\nG(x, y) - sqrt(Gx*2 + Gy^2)\ntheta - arctan(Gy / Gx)\n二、透视变换\n4．轮廓提取之后．需要利用多边形通近将密集的边界点简化为少量项点。\n[x, y, w]T - H * [x, y, 1]'T\n5．实验结果表明．所提方法在正常光照条件下具有较离的四角捡测成功率\n6．在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n三，课后思考\n（1）在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n(2）本文方法完全基",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3.透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x', y', w]T - H * [x, y, 1]T\n5.实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率\n6.在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性\n三、课后思考\n（1）在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n（2）本文方法完全基于传统图像处"
+  }
+ },
+ {
+  "id": "shadow_06",
+  "scene": "shadow",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 98.48,
+   "warped_gray": 98.48,
+   "otsu_raw": 50.76,
+   "binary_adaptive": 94.7,
+   "otsu_norm": 77.27,
+   "norm_gray": 100.0
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 2,
+   "otsu_raw": 65,
+   "binary_adaptive": 7,
+   "otsu_norm": 30,
+   "norm_gray": 0
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n兹证明 张明 同学系中南大学自动化\n于2026 年 4月至 2026\n实习期间，\n完成各项任务：\n精神,\n中南士学白动化学院\n226年12月20日\n实习专用章",
+   "binary_adaptive": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实寸期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明.\n中南支学台动化学院\n2426年/12月20日\n实习专用章",
+   "otsu_norm": "实习证明\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南友学自动化学院\n2026年／12月20日\n实习专用学",
+   "norm_gray": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "shadow_08",
+  "scene": "shadow",
+  "layout": "note",
+  "gt_len": 466,
+  "acc": {
+   "raw_photo": 90.48,
+   "warped_gray": 97.49,
+   "otsu_raw": 70.93,
+   "binary_adaptive": 91.48,
+   "otsu_norm": 92.48,
+   "norm_gray": 97.74
+  },
+  "dist": {
+   "raw_photo": 38,
+   "warped_gray": 10,
+   "otsu_raw": 116,
+   "binary_adaptive": 34,
+   "otsu_norm": 30,
+   "norm_gray": 9
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n日期：2026年11月18日\n姓名：李奕初\n学号：8207241825\n一、边缘检测的基本步骤\n1.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n2.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y)=sqrt(Gx2 + Gy^2)\ntheta =arctan(Gy/ Gx)\n二、透视变换\n4.Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边\n缘。\n[x', y', w]T - H* [x, y, 1]T\n5.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n6.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n三、课后思考\n（1）本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可\n解释。\n（2）轮廓",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n2.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta =arctan(Gy / Gx)\n二、透视变换\n4.Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n[x, y', w]T = H * [x, y, 1]T\n5.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n6.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n三、课后思考\n（1）本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可\n解释。\n（",
+   "otsu_raw": "课堂笔记\n姓名：禁爽初\n学号： 8207241825\n[1期：2026 年 11 月18 日\n，边缘检测的基本步骤\n1．对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的善\n棒性.\n2．单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3．文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\nG(x, y) = sqrt(Gx*2 + Gyr2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.Canny算予通过非极大值抑制和双值连接，得到单像末宽且连续的边\n[x', y, w]-T -- H * [x, y, 1]\"T\n制试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n基于传统围像处理技术。 不依糖调炼数据。各步巢均可\n利用多边形道近将密,",
+   "binary_adaptive": "课堂笔记\n姓名：李爽初\n学号：8207241825\n日期：2026年11月18日\n一，边缘检测的基本步骤\n1.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高捡测的售\n性。\n2．单应矩阵共有八个自由度，通常将最后一个元紊归一化为常数。\n3．文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx*2 + Gy^2)\ntheta  arctan(Gy / Gx)\n二，透视变换\n4.Canny算于通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n[x', y, w]\"T - H * [, y, 1]'T\n5.测试集覆盖正常光照、弱光阴影和杂乱背录三类典型拍摄场景。\n6.实验在普通笔记本电随上完成，输入图像统一缩放至长边一千二百八十\n三、课后思考\n（1）本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可\n静释。\n（2）轮提取之后",
+   "otsu_norm": "课堂笔记\n姓名：李爽初\n学号： 8207241825\n日期：2026年11 月18日\n一边继检测的基本步骤\n1．对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性*\n2单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3．文档图像在拍摄过程中容易受到透规畸变、倾斜和光照不均等因素的影\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、 透视变换\n4．Canny算子通过非极大值押制和双阅值连接．得到单像素宽且连续的边\n缘。\n[x', y, w]'T - H * [x, y, ]T\n5.测试集预盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n6．实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n三、 课后思考\n（1）本文方法完全基于传统图像处理技术，不依赖训练数据，各步均可\n解释。\n（2",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n2.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta=arctan(Gy/Gx)\n二、透视变换\n4.Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n[x',y',w]^T=H *[x, y, 1]T\n5.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n6.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n三、课后思考\n（1）本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可\n解释。\n（2）轮廓提取之"
+  }
+ },
+ {
+  "id": "shadow_09",
+  "scene": "shadow",
+  "layout": "en_paper",
+  "gt_len": 1208,
+  "acc": {
+   "raw_photo": 99.9,
+   "warped_gray": 99.81,
+   "otsu_raw": 48.13,
+   "binary_adaptive": 99.23,
+   "otsu_norm": 85.43,
+   "norm_gray": 92.81
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 2,
+   "otsu_raw": 541,
+   "binary_adaptive": 8,
+   "otsu_norm": 152,
+   "norm_gray": 75
+  },
+  "pred_head": {
+   "raw_photo": "Shadow Removal and Adaptive Binarization for Documents\nSchoolofAutomation,Central South University\nAbstract. Experimental results show that the proposed pipeline achieves a high corner\ndetection success rate.Document images captured by mobile phones often suffer fro\nm perspective distortion and uneven illumination. Quantitative comparisons demonstr\nate that the complete pipeline improves character",
+   "warped_gray": "Shadow Removal and AdaptiveBinarization forDocuments\nSchool ofAutomation, Central South University\nAbstract. Experimental results show that the proposed pipeline achieves a high corner\ndetection success rate.Document images captured by mobile phones often suffer fro\nm perspective distortion and uneven illumination.Quantitative comparisons demonstr\nate that the complete pipeline improves character ",
+   "otsu_raw": "Sbadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\ndetection success rate. Document images captured by mobile phones often suffer fro\nctive distortion and uneven llumination. Quantitative comparisons demonstr\nblete pipeline improves character accuracy by over ten points.\nper success rate, rectification usability, character a\nafilter suppresses hig",
+   "binary_adaptive": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. Experimental results show that the proposed pipeline achieves a high corner\ndetection success rate. Document images captured by mobile phones often suffer fra\nm perspective distortion and uneven illumination. Quantitative comparisons demonstr\nate that the complete pipeline improves chara",
+   "otsu_norm": "Shadow Removal and Adaptive Binarization for Documents\nSchoof of Autonation. Central South University\nAbstract. Experimental restults show that the proposed pipeline achieves a high comer\nm perspective distortion and uneven ilumination. Quantitative comparisons demonstr\nate that the complete pipeline improves character accuracy by over ten points.\n1.Introduction\nEvaluation metrics include cormer s",
+   "norm_gray": "ShadowRemoval and AdaptiveBinarizationforDocuments\nSchool of Automation,Central SouthUniversity\nAbstract.Experimental results show that the proposed pipeline achieves a high cormer\ndetection success rate.Document images captured by mobile phones often suffer fro\nm perspectivedistortion and uneven llumination.Quantitative comparisons demonstr\nate that the complete pipeline improves character accura"
+  }
+ },
+ {
+  "id": "shadow_10",
+  "scene": "shadow",
+  "layout": "en_paper",
+  "gt_len": 1235,
+  "acc": {
+   "raw_photo": 99.91,
+   "warped_gray": 99.62,
+   "otsu_raw": 70.36,
+   "binary_adaptive": 86.02,
+   "otsu_norm": 79.74,
+   "norm_gray": 99.72
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 4,
+   "otsu_raw": 316,
+   "binary_adaptive": 149,
+   "otsu_norm": 216,
+   "norm_gray": 3
+  },
+  "pred_head": {
+   "raw_photo": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. Geometric verification rejects candidate contours whose shape violates the\ndocument prior.The Canny detector produces thin and connected edges through non\nmaximum suppression and hysteresis thresholding.The system outputs a rectifiedfro\nnt view,a binary image and the coordinates offour c",
+   "warped_gray": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation,Central South University\nAbstract.Geometric verification rejects candidate contours whose shapeviolates the\ndocument prior.The Canny detector produces thin and connected edges through non\nmaximum suppression and hysteresis thresholding.The system outputs a rectifiedfro\nnt view, a binary image and the coordinates offour com",
+   "otsu_raw": "Shadow Remnoval and Ad\naments\nZontours whose shape violates the\n itin and connected edges through non\nthresholding. The system outputs a rectified fro\n\"t'coordinates of four comers.\nta filter suppresses high frequency noise before the gradient is compute\n:Gatput size is determined by the maximurn length of opposite sides to avoi\nFliretching. Experimental results show that the proposed pipeline ach",
+   "binary_adaptive": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. Geometric verification rejects candidate contours whose shape violates the\ndocument prior. The Canny detector produces thin and connected edges through non\nnt view, a binary image and the coordinates of four comers.\n1. Introduction\nA Gaussian filter suppresses high frequency noise before",
+   "otsu_norm": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. Georetric verification rejects candidate contours whose shape violates the\nnt view, a binary iiage and the coordinates of four corners.\n1. Introduction\nA Gaussian filter suppresses high frequency noise before the gradient is compute\nd, The output size is deterimined by the maximum length",
+   "norm_gray": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract.Geometric verification rejects candidate contours whose shape violates the\ndocument prior.The Canny detector produces thin and connected edges through non\nmaximum suppression and hysteresis thresholding.The system outputs a rectifiedfro\nnt view,a binary image and the coordinates offour co"
+  }
+ },
+ {
+  "id": "shadow_11",
+  "scene": "shadow",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 98.48,
+   "warped_gray": 98.48,
+   "otsu_raw": 68.94,
+   "binary_adaptive": 92.42,
+   "otsu_norm": 95.45,
+   "norm_gray": 98.48
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 2,
+   "otsu_raw": 41,
+   "binary_adaptive": 10,
+   "otsu_norm": 6,
+   "norm_gray": 2
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明 王雪 同学系中南大学自动化学院人工智能专业本科生\n于2026年2月至2026年3月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明王雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年2月至2026年3月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "证明\n同学系中南大学自动化学院人工智能专业\n于 2026 年 2月至 2026年 3月在我单位套加生产实离\n实习期间，该同学工作认真负责，能够按时完成各项任务\n表现出良好的专业素养和团队协作精神。\n特此证明.",
+   "binary_adaptive": "实习证明\n兹证明玉雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年2月至2026年3月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成客项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明.\n中南太学白动化学院\n2926年:12月0日\n实习专用堂",
+   "otsu_norm": "实习证明\n慈证明王雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年2月至2026年3月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20H\n实习梦川章",
+   "norm_gray": "实习证明\n兹证明王雪同学系中南大学自动化学院人工智能专业本科生，\n于2026年2月至2026年3月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "shadow_12",
+  "scene": "shadow",
+  "layout": "en_paper",
+  "gt_len": 1245,
+  "acc": {
+   "raw_photo": 100.0,
+   "warped_gray": 99.91,
+   "otsu_raw": 65.89,
+   "binary_adaptive": 99.53,
+   "otsu_norm": 80.19,
+   "norm_gray": 93.18
+  },
+  "dist": {
+   "raw_photo": 0,
+   "warped_gray": 1,
+   "otsu_raw": 365,
+   "binary_adaptive": 5,
+   "otsu_norm": 212,
+   "norm_gray": 73
+  },
+  "pred_head": {
+   "raw_photo": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract.The Canny detector produces thin and connected edges through non maxim\num suppression and hysteresis thresholding.A homography defines a projective mapp\ning between two planes and has eight degrees of freedom. Dividing the input image b\ny the estimated background removes shadows while prese",
+   "warped_gray": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract.The Canny detector produces thin and connected edges through non maxim\num suppression and hysteresis thresholding.A homography defines a projective mapp\ning between two planes and has eight degrees of freedom. Dividing the input image b\ny the estimated background removes shadows while prese",
+   "otsu_raw": "PHpe for Mobile Document Enhancement\n1 of Antomntion, Central South Uaiversity\nctor produces thin and connected edges through non maxirn\niesis thresholding. A homography defines a projective mapp\nid'bas eight degrees of fieedom. Dividing the input image b\nd iemoves shadows while preserving strokes.\ncfude orner success rate, Fectification usability, character a\ntinpe. When automatic detection faili",
+   "binary_adaptive": "A Classical Pipeline for Mfobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. The Canny detector produces thin and connected edges through non maxin\num suppression and hysteresis thresholding. A homography defines a projective mapp\ning between two planes and has eight degrees of freedon. Dividing the input image b\ny the estimated background removes shadows while pr",
+   "otsu_norm": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation. Central South University\nAbstract. The Canny detector produces thin and connected edges through non maxim\ny the estimated background removes shadows while preserving strokes.\n1. Introduction\nEvaluation metrics include corner success rate, rectification usability, character a\nccuracy and processing time. When automatic detec",
+   "norm_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool of Automation, Central SouthUniversity\nAbstract.The Canny detector produces thin and connected edges through non maxim\ning between two planes and has eight degrees of freedom.Dividing the input image b\ny the estimated background removes shadows while preserving strokes.\n1.Introduction\nEvaluation metrics include cormer success rate,rectification"
+  }
+ },
+ {
+  "id": "shadow_13",
+  "scene": "shadow",
+  "layout": "zh_paper",
+  "gt_len": 414,
+  "acc": {
+   "raw_photo": 99.48,
+   "warped_gray": 99.23,
+   "otsu_raw": 25.0,
+   "binary_adaptive": 73.45,
+   "otsu_norm": 76.8,
+   "norm_gray": 98.71
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 3,
+   "otsu_raw": 291,
+   "binary_adaptive": 103,
+   "otsu_norm": 90,
+   "norm_gray": 5
+  },
+  "pred_head": {
+   "raw_photo": "基于形态学的光照不均校正方法\n中南大学自动化学院智能2402张明王雪\n摘要：评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理\n耗时。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运\n算与闭运算。\n关键词：文档图像透视变换 边缘检测自适应阅值\n1引言\n光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。当自动检\n测失败时，系统回退到人工选点模式，由用户依次点击四个角点。在弱光\n环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。轮廊提\n取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。高斯滤波\n可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输\n入。\n图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变",
+   "warped_gray": "基于形态学的光照不均校正方法\n中南大学自动化学院智能2402 张明王雪\n摘要：评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理\n耗时。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、胀、开运\n算与闭运算。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。当自动检\n测失败时，系统回退到人工选点模式，由用户依次点击四个角点。在弱光\n环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。轮腕提\n取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。高斯滤波\n可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输\n入。\n图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换",
+   "otsu_raw": "的光照不均校正方法\n娠正可用率。学存准确率单强处理\n的染根。*自动格\n在轴光\n摘述了需个平到之闷的控影映射实\n、光期和杂乱背录三美引\n利用多边道近将密集的边界点简化为少量,\n主要糖构的间耐抑制高频晕声， 为后续情度计算摄供定的输\n染前以分为平差、黄转。 增放。 仿射变换和透规变换等类型。",
+   "binary_adaptive": "基于形态学的光照不均校正方法\n插要，评价标包括四角控测成功准，矫正可用书。字符准确常与单张处理\n时，形求学操们以拍构元豪为结础，带时的尊本运好包据尚蚀、概账，开运\n算与剂运算。\n关键词，文快图像 适我变换 边球控测所适险值\n1  引盒\n光照不均可以建接为援慢变化的背最分最与理想反射率的来积。半自动性\n测失败时，系统退到人工选点模式，由到户依次点谢四十据点，在弱光\n环境下，图像哦邮增加，快度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描速了两个平面之间的投影映射关系，可曲四对对应点唯一确定\n·测试来瘦益正带光照，弱光闭影和杂乱背母三类典型拍摄场册。轮魔提\n取之后，需安到用多边形迅近格密集的边界点简花为少卧烦点，离斯这波\n可以在保留主要结构的同时抑制高频哦谢，为后接惜度计惊提供稳定的输\n图像几何变换可以分为平移、旋转、缩放、仿射变换和透规变换等爽型，",
+   "otsu_norm": "基于形态学的光照不均校正方法\n南大门动北个成州捷40京明号\n摘 要：诉价指标包据则用检谢成功常书、娇正可用率。字存准确率与单张处理\n耗时。形态学操作以结构元素为娠础。微用的基本运算包据娠块、娠。 开运\n算与闭运体,\n关链词， 文构国 进现变换续检别自适度阐性\n1 引言\n光照不灼可以建候为缓经变化的背最分最与理想反射率的乘积。考自动检\n测央败时，最赖句增到人工选点填式，妞用产依次点谢四十用点。在弱光\n环境下，围体破声增加， 梯度幅值降低。边状可被出现断裂。\n2 方法康理\n透视变换描述了两个平面之间的投影映射关系。可由四对对应点唯一确定\n。测试集慢盖正常光照、将光明影和杂乱肾景三类典型拍摄场景。轮膚提\n收之后，需要利用多边形逼近将密繁的边界点菌化为少量点。高炳滤波\n可以在保葡主要结构的同时抑制高频慢声， 为后续梯度计算提供稳定的输\n图像几何变换可以分为平移、能转、缩放、仿射变换和适现变模等类型",
+   "norm_gray": "基于形态学的光照不均校正方法\n中南大学自动化学院智能2402张明王雪\n摘要：评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理\n耗时：形态学操作以结构元素为基础，常用的基本运算包括腐蚀、胀、开运\n算与闭运算。\n关键词：文档图像透视变换边缘检测自适应闻值\n1引言\n光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。当自动检\n测失败时，系统回退到人工选点模式，由用户依次点击四个角点。在弱光\n环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。轮魔提\n取之后，需要利用多边形逼近将密集的边界点简化为少量项点。高斯滤波\n可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输\n入。\n图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等"
+  }
+ },
+ {
+  "id": "shadow_14",
+  "scene": "shadow",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 97.73,
+   "warped_gray": 99.24,
+   "otsu_raw": 59.85,
+   "binary_adaptive": 89.39,
+   "otsu_norm": 71.97,
+   "norm_gray": 99.24
+  },
+  "dist": {
+   "raw_photo": 3,
+   "warped_gray": 1,
+   "otsu_raw": 53,
+   "binary_adaptive": 14,
+   "otsu_norm": 37,
+   "norm_gray": 1
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明 张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n226年12\n2月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n接证明 张明 同学系中菊大学自动化学院人工\n于 2026年 1月至 2026年 2月在我单位\n实习期间，该间学工作认真负贵，能够按时\n表现出典好的专业素养和团队协作精神。\n特此证明,",
+   "binary_adaptive": "实习证明\n慈证明张明同学系中南大学自动化学院人工智能专业本科生\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负费，能够按时完成各项任务，\n装现出良好的专业素养和明队协作精神。\n特此证明，\n中南友学的动化学院\n2926年12月20日",
+   "otsu_norm": "实习证明\n于2026年1月至2026年2月在我单位参加生产实习，\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明.\n中南士学自动化学院\n2926年12月20日",
+   "norm_gray": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年1月至2026年2月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学白动化学院\n2026年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "shadow_15",
+  "scene": "shadow",
+  "layout": "zh_paper",
+  "gt_len": 416,
+  "acc": {
+   "raw_photo": 99.23,
+   "warped_gray": 98.97,
+   "otsu_raw": 40.26,
+   "binary_adaptive": 90.0,
+   "otsu_norm": 92.31,
+   "norm_gray": 98.97
+  },
+  "dist": {
+   "raw_photo": 3,
+   "warped_gray": 4,
+   "otsu_raw": 233,
+   "binary_adaptive": 39,
+   "otsu_norm": 30,
+   "norm_gray": 4
+  },
+  "pred_head": {
+   "raw_photo": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李奕初 刘康龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n关键词：文档图像 透视变换 边缘检测自适应阅值\n1引言\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n。实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n2方法原理\nCanny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算\n法的稳定性。为了保持文档的原始宽高比，目标图像的宽取上下两边长度\n的最大值。\n文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不",
+   "warped_gray": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n关键词：文档图像透视变换 边缘检测自适应阅值\n1引言\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n。实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。几何校验能够有效剔除不符合文档形状先验的候选轮廊。\n2方法原理\nCanny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算\n法的稳定性。为了保持文档的原始宽高比，目标图像的宽取上下两边长度\n的最大值。\n文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等",
+   "otsu_raw": "传统图像处理在文档矫正产\n中离大学白动化学院智能2402\n摘要：当自动检测失败时，系统国退到人工选点\n角点。光照不均可以建模为缓慢变化的背最分量与导现\n文档围像 适祝变换边续检测  自适庭则\nCanny算子通短\n商斯滤波可以在保留主要结构的\n稳定的输入。在实际应用中，拍摄角度、获胜，\n法的稳定性。为了保持文档的原始克高比，目标你谢\n的最大值。\n文格图像在拍摄过程中容易受到透视确变、解和",
+   "binary_adaptive": "传统图像处理在文档矫正中的应用\n中潮大学白动化学院智能2402李炎初刘康龙\n摘要：当自动按测失数时，系统回题到人工选点模式，用户依次点击四个\n角点。光照不均可以建模为缓授变化的荐录分量与理想反射率的乘积。\n关键问：文档像透现变换边缘检测自适应阅值\n1引言\n本文方法完全于传统图像处理技术，不依赖训练数据，各步骤灼可解释\n·实验在普笼记本电版上完成，输入图像统一缩放至长边一千二百八十\n像素。凡何校验能够有效剧除不符舍文档形状先验的候选轮痴，\n2方法原理\nCa刀y算子通过非极大值抑制利双效阅值逆接，得到单像素宽且连续的边缘。\n商斯滤波可以在保留主要结构的同时抑制商频噪声，为后续梯度计算提供\n稳定的输入，在实际应用中，拍摄危度、纸张摆放和桌面颜色都会影喇算\n法的稳定性。为了保持文档的原始宽高比，自标图像的宽取上下两边长度\n的最大值。\n文档图像在拍摄过程中容易受到透视畸变、顿斜和光照不均等因素的影响",
+   "otsu_norm": "传统图像处理在文档矫正中的应用\n中潮火学门动化学院智能2402李焱初刘康龙\n摘要：当自动检测失败时，系统回避到人江选点模式，由用户依次点击四个\n角点。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n关键间：文档图像透视变换边缘检测自适应阅值\n1 引\n本文方法完全基于传统斑像处理技术，不依赖训练数据，各步骤均可解释\n·实验在警通笔记本电脑上究成，输入图像统·-缩放至长边一于二百八十\n像素。凡何校验能够有效删除不符合文档形状先验的候选轮廉，\n2方法原理\nCa刀y算子通过非极大值抑制和双谢值连接，得到单像末宽且连续的边缘。\n商斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入，在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响募\n法的稳定性。为了保持文档的原始宽高比，自标图像的宽取上下两边长度\n的最大值。\n文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因",
+   "norm_gray": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个\n角点。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n。实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。几何校验能够有效剔除不符合文档形状先验的候选轮廊。\n2方法原理\nCanny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边缘。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算\n法的稳定性。为了保持文档的原始宽高比，目标图像的宽取上下两边长度\n的最大值。\n文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因"
+  }
+ },
+ {
+  "id": "clutter_01",
+  "scene": "clutter",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 99.24,
+   "warped_gray": 99.24,
+   "otsu_raw": 84.85,
+   "binary_adaptive": 90.15,
+   "otsu_norm": 86.36,
+   "norm_gray": 100.0
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 1,
+   "otsu_raw": 20,
+   "binary_adaptive": 13,
+   "otsu_norm": 18,
+   "norm_gray": 0
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明陈晨 同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n慈证明际展同学系中南大学自动化学院人工帮能专业本科生，\nF2026年4片至2026年5月在我单位加生产实习.\n实习期间，该同学工作议真负责，能够按时究成各项任务，\n表现出良好的专北素养和团队协作精神，\n特此证明。\n中南大学身动化学院\n2926年12月20月",
+   "binary_adaptive": "实习证明\n兹证明陈展同学系中南大学自动化学院人工智能专业本科生，\n手2026年4月至2026年5月在我单位参加上产实习，\n实习期问，该同学工作议真负资，能够按时完成各项征务，\n农现出良好的专业素养和团队协作精神。\n特此证。\n中南大学动化学院\n2426年12月20日\n实习专用车",
+   "otsu_norm": "实习证明\n慈证明陈展同学系中大学自动化学院人工智能专业本科生，\n-F-2026年4片至2026年5月在我单位参加产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专北素养和团队协作精神，\n特此证明。\n中南大学专动化学院\n2926年12月20月",
+   "norm_gray": "实习证明\n兹证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "clutter_02",
+  "scene": "clutter",
+  "layout": "zh_paper",
+  "gt_len": 413,
+  "acc": {
+   "raw_photo": 99.22,
+   "warped_gray": 98.97,
+   "otsu_raw": 79.33,
+   "binary_adaptive": 79.84,
+   "otsu_norm": 81.91,
+   "norm_gray": 98.97
+  },
+  "dist": {
+   "raw_photo": 3,
+   "warped_gray": 4,
+   "otsu_raw": 80,
+   "binary_adaptive": 78,
+   "otsu_norm": 70,
+   "norm_gray": 4
+  },
+  "pred_head": {
+   "raw_photo": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。评价\n指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换 边缘检测自适应阅值\n1引言\n自适应阈值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的文\n档。Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。文档图\n像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影",
+   "warped_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。评价\n指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n自适应阀值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的文\n档。Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。文档图\n像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响",
+   "otsu_raw": "基于边缴检测的文档图像分割方法研究\n插要：光照不的可以建模为经慢变化的肾最分最与理想反射率的乘积。评价\n指标包括四角检测成功率、矫正可期率。字符准确率导单张处理耗耐。\n关键词：文档图情避规现变换边终快测引适经幅值\n1引言\n自适险阅值根据像衰邻域的娩计缺确定间值，适合处理竭部亮度变化的文\n样。Cann?节子通过非般大候抑制和双闲值连接，得到单像素意且连续的边\n终，在实光环境下，断像噪声增加，悌度幅值降低，边缘可能出现听裁。\n2 方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n，图恢何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类型\n，测试策瘦盖正常光照、弱光朗影和条乱景三类典型拍摄场景。文档围\n像在拍摄过程中穿考受到透规畸变、顿料和光照不均等因囊的影响。\n将原图除以背景估计国，可以在保留字符细节的同时消除阴影的影响。",
+   "binary_adaptive": "基于边缘检测的文档图像分割方法研究\n中南大学门动化孕院智能二0李交村刘康地\n插要，光照不的可以建没为缓没变化的竹块分最与理反射率的柔积。评价\n指标包插四确检测成功书、矫正可期半，字符准确率单张处理耗时。\n关键词：文档图像透视变换边缘轻测自适控阅值\n1 引言\n自适应阅值根抵像家邻域的统计虽确定阅值，适合处理部亮度变化的文\n畅。Cay算子通过非极大值抑制和欢阔值连接，料到单像求宽l逆续的边\n择，在弱光环境下，图橡噪声增加。梯魔幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描速了两个平而之的投影映谢关系，可由四对对应点唯一确定\n、图像儿可变换可以分为平移、旋转、缩放、仿射变换和透现变换等类型\n·测试策搜正带光照、刻光财影和杂乱背景三类典型摄底。文档翔\n孩在拍摄过程中容易受到透规畸变，韧和光既不约等因素的影哦啦，\n将原密除以背景估计图，可以在保留字符细节的同时消除阴影的影响。",
+   "otsu_norm": "于边维检测的文档图恢分制方法研究\nP南其学门动化学院智能之0学灸剂刘康施\n摄逐：光照不均可以连慎为接慢变化的背最分量与理反射率的乘积。评价\n指标包括四角栓测成功率、娇正可用率。字符准确率与单张处理耗时,\n关键询  文档图像透规变快边终快测白适险幅慎\n1引\n白适应闲值根帖素邻喊的统计量定间值，适合处理部亮度变化的文\n悄。Canny算子通过非极大抑制和双闲值连接，得到单像兼意且连续的边\n撑，在案光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2 方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n图像儿何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n，测试集瘦盖正常光照、蜗光阴能和条乱膏景三类典型拍摄场景。文档围\n像在拍摄过程中容费受到透现确变、顿料和光照不均等因豪的影哺.\n将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响.",
+   "norm_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李奕初刘康龙\n摘要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。评价\n指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n自适应阀值根据像素邻域的统计量确定阅值，适合处理局部亮度变化的文\n档。Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定\n。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。文档图\n像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响"
+  }
+ },
+ {
+  "id": "clutter_03",
+  "scene": "clutter",
+  "layout": "note",
+  "gt_len": 474,
+  "acc": {
+   "raw_photo": 94.84,
+   "warped_gray": 98.28,
+   "otsu_raw": 90.91,
+   "binary_adaptive": 92.38,
+   "otsu_norm": 91.65,
+   "norm_gray": 97.3
+  },
+  "dist": {
+   "raw_photo": 21,
+   "warped_gray": 7,
+   "otsu_raw": 37,
+   "binary_adaptive": 31,
+   "otsu_norm": 34,
+   "norm_gray": 11
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n学号：8207241825\n日期：2026年11月18日\n姓名：李奕初\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta=arctan(Gy / Gx)\n二、透视变换\n4.当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角\n点。\n[x, y', w]T = H * [x, y, 1]T\n5.评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗\n时。\n6.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y)=sqrt(Gx^2+Gy^2)\ntheta=arctan(Gy / Gx)\n二、透视变换\n4.当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角\n点。\n[x', y, w]^T = H *[x, y, 1]^T\n5.评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗\n时。\n6.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定\n性",
+   "otsu_raw": "课堂笔记\n姓名：李爽初\n学：8207241825\nH期：2026 年 11 月 18 门\n一、边练检测的基本步瞬\n1。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2．形态学闭运算能够填充文字笔厨之间的暗区，从而估计出纸张表面的光\n照分布。\n3．文挡图像在拍摄过程中容易受到透视畸变，倾斜和光照不均等因素的影\n响。\nG(x, y) = sgrt(Gx*2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4．当自动检测失败时、系统回退到人丁选点模式，出用户依次点击四个角\n点.\n[x', y,w]\"T = H * [x, y, 1]\"T\n5．评价指标包括角检测成功率、矫正可用率、字符准确率与单张处理耗\n时。\n6．对于背呆杂乱的场景，颜色通道增强与几何校验能够明显提商检测的件\n棒性。\n三， 课后思考\n（1）在实际应用中。拍摄角度、纸张摆放和桌面颜色都",
+   "binary_adaptive": "课堂笔记\n姓名：李爽初\n学号：8207241825\n日期：2026年11 打 18日\n一：边缘检测的基本步骤\n1．图像几何变换可以分为平移、旋转、缩放、仿射变换和透规变换等类型\n2．形态学闭运算能够填充文字笔画之间的暗区，从而传计出纸张表面的光\n照分布。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx*2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二，透规变换\n4．当自动检测失败讨，系统回退到人工选点模式，由用户依次点击四个角\n点.\n[x, y', w]\"T - H*[x, y, I]\"T\n5.评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗\n6．对于背呆杂乱的场景，颜色通道增强与几何校验能够明显提高检测的暂\n棒性。\n三，课后思考\n（1）在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的",
+   "otsu_norm": "课堂笔记\n姓名：李突初\n学： 8207241825\nH期：2026年11月181\n一，边练检测的基本步骤\n1．图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2．形态学闭运算能够填充文字笔厨之间的暗区，从而估计出纸张表面的光\n照分布。\n3．文档图像在拍摄过程中容易受到透视畸变，倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx*2 + Gy\"2)\ntheta = arctan(Gy / Gx)\n二，透视变换\n4．当自动检测失败时、系统回退到人丁选点模式，由用户依次点击四个角\n点.\n[x', y,w]\"T = H * [x, y, 1]\"T\n5．评价指标包括测角检测成功率、矫正可用率、字符准确率与单张处理耗\n时。\n6，对于背呆杂乱的场景，颜色通道增强与几何校验能够明显提商检测的再\n棒性。\n三。 课后思考\n（1）在实际应用中。拍摄角度、纸张摆放和桌面颜色都会影响",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1．图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n2.形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光\n照分布。\n3.文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta=arctan(Gy / Gx)\n二、透视变换\n4.当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角\n点。\n[x', y, w]T =H * [x, y, 1]T\n5.评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗\n时。\n6.对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁\n棒性。\n三、课后思考\n（1）在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定\n"
+  }
+ },
+ {
+  "id": "clutter_05",
+  "scene": "clutter",
+  "layout": "zh_paper",
+  "gt_len": 426,
+  "acc": {
+   "raw_photo": 99.25,
+   "warped_gray": 99.25,
+   "otsu_raw": 85.5,
+   "binary_adaptive": 83.25,
+   "otsu_norm": 86.25,
+   "norm_gray": 99.25
+  },
+  "dist": {
+   "raw_photo": 3,
+   "warped_gray": 3,
+   "otsu_raw": 58,
+   "binary_adaptive": 67,
+   "otsu_norm": 55,
+   "norm_gray": 3
+  },
+  "pred_head": {
+   "raw_photo": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402陈晨赵阳\n摘要：实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功\n率。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。透视变换描述了两个平面之间的投影映射关系，可由四对对应\n点唯一确定。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨胀、开运算与闭运算。\n自适应阅值根据像素邻域的统计量确定值",
+   "warped_gray": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402陈晨赵阳\n摘要：实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功\n率。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。透视变换描述了两个平面之间的投影映射关系，可由四对对应\n点唯一确定。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨胀、开运算与闭运算。\n自适应阅值根据像素邻域的统计量确定阅",
+   "otsu_raw": "传统图像处理在文档矫正中的应用\n中两火学自动化学院 帮能2402  陈晨 赵阳\n插要：实验结果表明。所提方法在正常光照条样下具有教高的四角检测成功\n事。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n关触词：文档围像 透视变换边静检测自适应闻值\n文燃矫正乘统的输出包括正规图、二值图以及四个角点在原图中的坐标。\n本文方法完全基手传统图慢处理技术。不依赖训炼数据，各步辑均可解样\n，文挡图在拍握过中容着受到透视畸变、懒料和光照不均等因素的影\n2 方法源理\n二值化后的图像可用于光学学符识别，从而把纸质文档转换为可检案的文\n本。形态学闭坛草能够块充文字笔确之间的略区，从而估计出纸张表面的\n光照分布。透视变换描述了两个平面之间的投影映射关系：可由四对对应\n点唯·确定，形态学操作以结构元素为感础。常用的韩本运算包括案蚀。\n胀，开运章与闭运林。\n自适应阅值根据像兼邻城的统计量确定阅值，适合",
+   "binary_adaptive": "传统图像处理在文档矫正中的应用\n中州大学们动化学院智能2402所舰赵院\n插要：实验骏结案农划，所提方法在正常光照条件下具有较离的四角检测成功\n率。诞过消融实验可以分别评估法即影与自适应二值化对识别情度的质献。\n关键调：文档图像透说变换边缘检测自适应闷慎\n文挡矫正系统的输出包摄正规图，二值图以及四个角点在原图护的坐标。\n本文方法充全基于传统图像处理技术，不依赖逊练数据，各步疆均可解释\n·文挡图像在拍摄过程容易受到透规畸变、颜斜和光照不均等因衰的影\n响。\n2方法原理\n二值化码的用像可用于光学字符识别，从而把纸质文挡转换为可检家的文\n本，形态学闭运炼能够焕充文字范赚之闻的略区，从而估计出纸张衣面的\n光照分布。透视变换描速了两个平面之闻的投影映射关系，可出四对对应\n点唯一确定。形态学操作以结构元素为猪础。带用的基本运算包括离蚀。\n影胀。开运算与闭运谅。\n商适应阅值根娠像素邻域的统计扇确定测值，适合",
+   "otsu_norm": "传统图像处理在文档矫正中的应用\n测人学们动化学院钟能40屏顺越你\n插要：实验结果表明。所提方法在正常光照条性下具有较高的四角检测成功\n率。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n关链词，文档围情透规变换边峰检测自适应闽值\n1引言\n文矫正系统的输出包括正现国、二值图以及四个角点在原图中的坐标。\n本文方法完全基手传统国像处理技术。不依赖训嫁数据，各步辑均可解释\n，文档图像在拍娠过程中容易受到透视赔变、懒料和光脏不均等因素的影\n响。\n2 方法源理\n二值化后的图像可用于光学学符识别，从而把纸质文档转换为可检案的文\n本。形态学闭运草能够填充文字笔面之间的暗区，从而估计出纸张表面的\n光照分布。避视变换描述了两个平面之间的投影映射关系，可由四对对应\n点唯-确定，形态学操作以结构元素为基础。常用的基本运算包括察蚀。\n涨、开运算与闭运算。\n自适应闲值根据你邻城的统计景确定问值，适合处",
+   "norm_gray": "传统图像处理在文档矫正中的应用\n中南大学自动化学院智能2402陈晨赵阳\n摘要：实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功\n率。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影\n响。\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的\n光照分布。透视变换描述了两个平面之间的投影映射关系，可由四对对应\n点唯一确定。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、\n膨胀、开运算与闭运算。\n自适应阅值根据像素邻域的统计量确定阅"
+  }
+ },
+ {
+  "id": "clutter_07",
+  "scene": "clutter",
+  "layout": "en_paper",
+  "gt_len": 1173,
+  "acc": {
+   "raw_photo": 100.0,
+   "warped_gray": 99.9,
+   "otsu_raw": 91.34,
+   "binary_adaptive": 92.24,
+   "otsu_norm": 91.54,
+   "norm_gray": 99.9
+  },
+  "dist": {
+   "raw_photo": 0,
+   "warped_gray": 1,
+   "otsu_raw": 87,
+   "binary_adaptive": 78,
+   "otsu_norm": 85,
+   "norm_gray": 1
+  },
+  "pred_head": {
+   "raw_photo": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract.Future work will consider curved pages and a fully automatic quality assess\nment module. Edge detection aims to locate pixels where the image brightness change\ns sharply.The largest external contour usually corresponds to the boundary ofthe pap\ner sheet.\n1.Introduction\nDividing the input im",
+   "warped_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool of Automation, Central South University\nAbstract.Future work will consider curved pages and a fully automatic quality assess\nment module.Edge detection aims to locate pixels where the image brightness change\ns sharply. The largest external contour usually corresponds to the boundary of the pap\nersheet.\n1.Introduction\nDividing the input image by",
+   "otsu_raw": "A Classical Pipeline for Mobile Document Enhancement\nSchcol of Automation, Central South University\nAbstract. Future work will cousider curved pages and a fully automatic quality assess\nment moduie. Edge detection aims to focate pixels where the image brighmess change\ns sharpiy. The largest extermal contour usually coresponds to the boundary of the pap\ner sheet.\n1. Introduction\nDividing the input ",
+   "binary_adaptive": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Autompation, Central South University\nAbstract. Future work will consider curved pages and a fully automatic quality assess\nment module. Edge detection aims to locate pixels where the image brightness change\ns sharpiy. The largest extermal contour usually coresponds to the boundary of the pap\ner sheet.\n1.Introduction\nDividing the input",
+   "otsu_norm": "A Ciassical Pipeline for Mobile Document Enhsncement\nSchool of Automation, Central South University\nAbstract. Future work will cousider curved pages and a fully automatic quality assess\nment moduie. Edge detection aims to iocate pixels where the image brightness change\ns sharpiy. The largest extermal contour usually coresponds to the boundary of the pap\ner sheet.\n1. Introduction\nDividing the input",
+   "norm_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool of Automation, Central South University\nAbstract.Future work will consider curved pages and a fully automatic quality assess\nment module.Edge detection aims to locate pixels where the image brightness change\ns sharply. The largest external contour usually corresponds to the boundary of the pap\nersheet.\n1.Introduction\nDividing the input image by"
+  }
+ },
+ {
+  "id": "clutter_08",
+  "scene": "clutter",
+  "layout": "en_paper",
+  "gt_len": 1217,
+  "acc": {
+   "raw_photo": 99.33,
+   "warped_gray": 99.33,
+   "otsu_raw": 88.81,
+   "binary_adaptive": 95.98,
+   "otsu_norm": 75.33,
+   "norm_gray": 99.43
+  },
+  "dist": {
+   "raw_photo": 7,
+   "warped_gray": 7,
+   "otsu_raw": 117,
+   "binary_adaptive": 42,
+   "otsu_norm": 258,
+   "norm_gray": 6
+  },
+  "pred_head": {
+   "raw_photo": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract.Theoutput sizeisdeterminedbythemaximumlengthofoppositesidestoa\nvoid stretching.Document imagescaptured bymobilephonesoffen sufferfrom persp\nective distortion anduneven llumination.Therectified imageisnormalized bytheest\nimated background so that shadows become almost invisible.\n1.Introducti",
+   "warped_gray": "A Classical Pipelinefor Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract.The output size is determined by themaximum length of opposite sides to a\nvoid stretching.Document images captured by mobile phones offten suffer from persp\nective distortion and uneven illumination. The rectified image is nomalized by the est\nimated background so that shadows become almost ",
+   "otsu_raw": "A Clgssical Pipeline for Mobile Document Enhancement\nScbool of Automalion, Cedlral South Laiversiry\nAbstract. Tbe outpul size is determined by thbe maximum length of opposite sides to a\nvoid stretching, Document inages captured by mobile phodes offen suffer from persp\neclive disiortion and uneven illumination. The rectifed image is nonalized by the est\nimated background so that shadows become almo",
+   "binary_adaptive": "A Classical Pipeline for Mobile Document Enhancement\nScbool of Automation, Central South Uaiversity\nAbstract. The output size is determined by tbe maximum length of opposite sides to a\nvoid stretching. Document iruages captured by mobile phones often suffer from persp\nective distortion and uneven illumination. The rectified image is normalized by the est\nimated background so that shadows become al",
+   "otsu_norm": "A Classical Pipeline for Mobile Document Enhancement\nScbool of Alutomalion, Cealral Sounh Uaiversity\nective distortion and uneven illumination. The rectifed image is nomalized by the est\nimated background so that shadows become almost invisible.\n1. Intreduction\nThe lesl set covers three typical scenurios including nomal lighting, shadows an\nd cluttered backgrounds. A Gaussian fiter suppxresses big",
+   "norm_gray": "AClassicalPipelineforMobileDocumentEnhancement\nSchool of Automation, Central South University\nAbstract.The output size is determined by themaximum length of opposite sides to a\nvoid stretching.Document images captured by mobile phones often suffer from persp\nective distortion and uneven illumination. The rectified image is nomalized by the est\nimated background so that shadows become almost invisi"
+  }
+ },
+ {
+  "id": "clutter_10",
+  "scene": "clutter",
+  "layout": "note",
+  "gt_len": 461,
+  "acc": {
+   "raw_photo": 94.42,
+   "warped_gray": 96.7,
+   "otsu_raw": 87.31,
+   "binary_adaptive": 87.06,
+   "otsu_norm": 87.31,
+   "norm_gray": 96.19
+  },
+  "dist": {
+   "raw_photo": 22,
+   "warped_gray": 13,
+   "otsu_raw": 50,
+   "binary_adaptive": 51,
+   "otsu_norm": 50,
+   "norm_gray": 15
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n学号：8207241825\n姓名：李奕初\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2.本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解\n释。\n3.几何校验能够有效剔除不符合文档形状先验的候选轮廓。\nG(x,y)=sqrt(Gx^2+Gy^2)\ntheta=arctan(Gy/ Gx)\n二、透视变换\n4.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n[x,y', w]T=-H* [x, y, 1]T\n5.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n6.算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廓\n三、课后思考\n（1）Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边\n缘。\n（2）评价指标包括四角检测成功率、矫正可用",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2．本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解\n释。\n3.几何校验能够有效剔除不符合文档形状先验的候选轮廓。\nG(x, y) - sqrt(Gx^2 + Gy^2)\ntheta=arctan(Gy/ Gx)\n二、透视变换\n4.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n[x, y', w]T = H *[x, y, 1]T\n5.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n6.算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廊\n三、课后思考\n（1）Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n（2）评价指标包括四角检测成",
+   "otsu_raw": "课堂笔记\n姓名：李爽初\n学5：8207241825\n期: 2026 年 11  18 E.\n一。 边球检测的基本步\n1，通过消融实验可以分别评估去阴影自适应二值化对识别精度的责献。\n2.本文方法完全基于传统用像处理技术，不依赖训练数据，各步均可解\n3儿何校验能够有效则除不符合文形状先验的候选轮廉。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta - arctan(Gy / Gx)\n二、 透规变换\n4。 测试集覆盖正常光照、竭光阴影和杂乱背景三类典型拍摄场景。\n[x, y, w]-T - H * [x, y. I]-T\n5。实验在替通笔记本电脑上完成，输入图懂统编放至长边一千二百八十\n像末。\n6。算法首先对输人图像进行灰度化和高斯平滑，然后提取边操并寻找轮媒\n三、 课后思考\n(1) Canny算于通过非极大值抑制和效调值连接，得到单像素宽且连续的边\n(2)评价指标包括四角",
+   "binary_adaptive": "课堂笔记\n姓名：李突韧\n学号： 8207241835\n日期：2026年11月18日\n一，边缘检测的基本步骤\n1。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2。本文方法完全基于传统阁像处理技术，不依赖训练数据，各步骤均可解\n3.几何校验能够有效别除不符合文档形状先验的候选轮鼠。\nG(x, y) - sqrt(Gx*2 + Gy2)\ntheta - arctan(Gy I Gx)\n二，透视变换\n4测试集疫盖正常光照。弱光谢影和杂乱背乐三类典型拍摄场景。\n[x', y, w]\"T - H * [x. y, I]'T\n5.实验在昔通芒记本电眸上完成，输入阅像统一缩放至长边一千二百八十\n像素。\n6。鲜法首先对输入困像进行灰度化和高斯平滑，然后提取边缘并寻找轮席\n三、课后思考\n（1）Canny算于巡过非极大位别和双阅值连接，得到单像素宽且连续的边\n缘.\n（2）评价指标包括四角检测",
+   "otsu_norm": "课堂笔记\n姓名：年奕韧\n学51：8207241825\n.3期: 2026 年 11  18 E.\n一。 边雄检测的基本步狮\n1。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的责献。\n2.本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解\n释。\n3. 儿何校验能够有效则除不符合文档形状先验的候选轮康。\nG(x, y) = sqrt(Gx^2 + Gy2)\ntheta - arctan(Gy / Gx)\n二、 透视变换\n4。 测试集覆正常光照、竭光阴影和杂乱背录三类典型拍摄场景。\n[x, y, w]-T - H * [x, y. I]-T\n5.实验在昔通笔记本电脂上完成，输入图像统--缩放至长边--千二百八十\n像素。\n6。算法首先对输人图像进行灰度化和高斯平滑，然后提取边辑并寻找轮端\n三、 课后思考\n(1) Canny算于通过非极大值抑制和双调值连接。得到单像素觉且连续的",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1．通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2．本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解\n释。\n3.几何校验能够有效剔除不符合文档形状先验的候选轮廊。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n[x, y, w]T = H * [x, y, 1]T\n5.实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十\n像素。\n6.算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廊\n三、课后思考\n（1）Canny算子通过非极大值抑制和双阅值连接，得到单像素宽且连续的边\n缘。\n（2）评价指标包括四角"
+  }
+ },
+ {
+  "id": "clutter_11",
+  "scene": "clutter",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 99.24,
+   "warped_gray": 99.24,
+   "otsu_raw": 91.67,
+   "binary_adaptive": 93.94,
+   "otsu_norm": 91.67,
+   "norm_gray": 99.24
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 1,
+   "otsu_raw": 11,
+   "binary_adaptive": 8,
+   "otsu_norm": 11,
+   "norm_gray": 1
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年3月至2026年4月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年3月至2026年4月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n楚证明张明同学系中南大学自动北学院人工智能专业本科生，\n于2026年3月至2026年4月在我单位参加生产实习。\n实习期间，该同学工作认真负，能够按时完成各项任务，\n表现出良好的专业索养和团队协作精神。\n特此证明。\n中南大学动化学院\n2926年12月20日",
+   "binary_adaptive": "实习证明\n慈证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年3月至2026年4月在我单位参加生产实习，\n实习期间，该同学工作认其负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明。\n中南技学动化学院\n2926年12月20日\n实习专用节",
+   "otsu_norm": "实习证明\n慈证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年3月至2026年4月在我单位参加生产实习。\n实习期间，该同学工作认真负，能够按时完成各项任务，\n表现出良好的专业索养和团队协作精神。\n特此证明。\n中大学件动化学院\n2926年12月20日",
+   "norm_gray": "实习证明\n兹证明张明同学系中南大学自动化学院人工智能专业本科生，\n于2026年3月至2026年4月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "clutter_12",
+  "scene": "clutter",
+  "layout": "zh_paper",
+  "gt_len": 406,
+  "acc": {
+   "raw_photo": 99.47,
+   "warped_gray": 99.47,
+   "otsu_raw": 82.63,
+   "binary_adaptive": 84.21,
+   "otsu_norm": 83.95,
+   "norm_gray": 98.68
+  },
+  "dist": {
+   "raw_photo": 2,
+   "warped_gray": 2,
+   "otsu_raw": 66,
+   "binary_adaptive": 60,
+   "otsu_norm": 61,
+   "norm_gray": 5
+  },
+  "pred_head": {
+   "raw_photo": "基于形态学的光照不均校正方法\n中南大学自动化学院 智能2402张明王雪\n摘要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。实验\n在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n关键词：文档图像 透视变换 边缘检测 自适应阅值\n1引言\n轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。测\n试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。实验结果表\n明，所提方法在正常光照条件下具有较高的四角检测成功率。\n2方法原理\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档图像\n在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。将原图\n除以背景估计图，可以在保留字符细节的同时消除阴影的影响。在实际应\n用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。",
+   "warped_gray": "基于形态学的光照不均校正方法\n中南大学自动化学院智能2402张明王雪\n摘要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。实验\n在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。测\n试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。实验结果表\n明，所提方法在正常光照条件下具有较高的四角检测成功率。\n2方法原理\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档图像\n在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。将原图\n除以背景估计图，可以在保留字符细节的同时消除阴影的影响。在实际应\n用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入。",
+   "otsu_raw": "基于形态学的光照不均校正方法\n中两火学自动化学院帮能2402张明上百\n病要：光照不均可以建模为慢变化的背景分量与理想反射率的乘积。实验\n在普适笔记本电畸上完成，输入图懂统一培放至长边一千二百八十像录。\n关键词：文档图透视变换边续检测自适应闽值\n1引离\n轮脉提取之后，需委利用多边形逼近将密策的边界点商化为少量项点，测\n试巢覆蓄正常光照、弱光潮影和杂乱背景三类典型拍摄场景。实验结果表\n明。所提方法在正带光照条件下具有较高的四角检测成功率。\n2 方法康理\n单应知库共有八十自由度，遇常将最房·一个元未扫-一化为常数。文档你\n在拍损迁理中容易受到进视畸略变、顿料和光照不均等因兼的影响。将原围\n除以背录估计图，可以在保留字符细节的向时消除阴影的影再，在实际应\n用中，拍摄角使、纸承摆放和桌面顺色器会影响豆法的稳定性。\n高斯滤波可以在保留主要结构的同时抑制离频噪声，为续梯度计放提供",
+   "binary_adaptive": "基于形态学的光照不均校正方法\n中两大学自动化学院智能2402张明王雪\n摘要：光照不均可以建读为级慢变化的背景分量与理想反射率的乘积。实验\n在菩通笔记本电航上完成，输人图像统一缩放至长边一千二百八十像素。\n关说词：文档图像透视变换边缘拉测自适应阀值\n1引言\n轮疏揽取之后，禹娶利阻多边形逼近将密集的边界点菌化为少量顶点。测\n试荣夜蓄正带光照、弱光阴影和杂乱背民三类典型拍摄场景，实验结果表\n明，所提方法在正带光照条性下具有较离的四角性测成功率。\n2方法原理\n单应妞库共有八十自出度，进常将最宿一小元末归一化为常数。文朽图你\n在抗摄迁轻中容易受到透钱跨变、读释光照不均等闪素的影响。将原降\n除以背景估计图，可以在保留字符细节的同时消除阴彤的影事，在实际应\n用，拍摄角降，纸张法放和桌面赖色帮会响更法的稳定性。\n高期滤波可以在保留主要结构的同时抑制高频噪声，为后续始度计放提供\n艳定的输入。",
+   "otsu_norm": "基于形态学的光照不均校正方法\n中内人学自动化学院智能2402张明E号\n病要：光照不均可以建模为慢变化的背景分量与理想反射率的乘积。实验\n在替适笔记本电脑上完成，输人图像统一培放至长边一千二百八-像最。\n关键词：文档围像透视变换边续检测自适应阅值\n1引亡\n轮脉提取之后，需委利用多边形逼近将密巢的边界点商化为少量点。测\n试巢覆蓄正常光照、弱光阴影和杂乱背景三类典型拍摄场景。实验结果表\n明。所提方法在正带光照条件下具有较高的四角检测成功率。\n2 方法康理\n单应库共有八十自由度，遇常将最房·一个元未妇一一化为常数。文档你\n在拍摄过理中容易受到遵视畸略变、顿料和光照不均等因兼的影响。将原围\n除以背录估计阅，可以在保留字符细节的同时消除阴影的账再，在实际应\n用中，拍摄角度、纸苯摆放和桌面顺色都会影响豆法的艳定性。\n高斯滤波可以在保留主要结构的同时抑制高频噪离，为后续梯魔计算提供",
+   "norm_gray": "基于形态学的光照不均校正方法\n中南大学自动化学院智能2402张明王雪\n摘要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。实验\n在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n轮愿提取之后，需要利用多边形遍近将密集的边界点简化为少量点。测\n试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。实验结果表\n明，所提方法在正常光照条件下具有较高的四角检测成功率。\n2方法原理\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档图像\n在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。将原图\n除以背景估计图，可以在保留字符细节的同时消除阴影的影响。在实际应\n用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供\n稳定的输入："
+  }
+ },
+ {
+  "id": "clutter_13",
+  "scene": "clutter",
+  "layout": "zh_paper",
+  "gt_len": 412,
+  "acc": {
+   "raw_photo": 98.7,
+   "warped_gray": 97.41,
+   "otsu_raw": 69.17,
+   "binary_adaptive": 75.13,
+   "otsu_norm": 71.5,
+   "norm_gray": 97.67
+  },
+  "dist": {
+   "raw_photo": 5,
+   "warped_gray": 10,
+   "otsu_raw": 119,
+   "binary_adaptive": 96,
+   "otsu_norm": 110,
+   "norm_gray": 9
+  },
+  "pred_head": {
+   "raw_photo": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李爽初刘康龙\n摘要：测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。在实\n际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像透视变换 边缘检测 自适应阅值\n1引言\n边缘检测是图像处理中的基本问题之一，其目的是提取图像中亮度变化明\n显的像素集合。几何校验能够有效剔除不符合文档形状先验的候选轮廊。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功\n率。轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点\n。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像\n",
+   "warped_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李爽初刘康龙\n摘要：测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。在实\n际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n边缘检测是图像处理中的基本问愿之一，其目的是提取图像中亮度变化明\n显的像素集合。几何校验能够有效别除不符合文档形状先验的候选轮席。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功\n率。轮提取之后，需要利用多边形遍近将密集的边界点简化为少量项点\n。光照不均可以建模为缓慢变化的背录分量与理想反射率的乘积。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像\n素。",
+   "otsu_raw": "基于边缴检测的文档图像分割方法研究\n中所大学门动化学院智能二40幸交制刘绩龙\n搞要：测试集量蓝正常光照，光阴影和杂乱背抵炎典性剂插场景，在实\n标皮用中，拍摄角度、抵来拖放面菌色撼会影保法的秘定样。\n关懂询，文性用情透视变换边择检测存适度而俏\n1 引☆\n达检楚图像处理中的基本问险之·“，其国的是换收图你中充度化明\n是的惊素集合。北何检验能够有效耐除不符合文特形状先验的慢选轮鼠。\n本文方法完全基于传统用像处理技术，不依赖训练教翻。各步疑均吲解释\n2 方法康理\n二值化后的函意可用于光学学符识别，从需把抵质文将转换为可检索的文\n本，实验结果表明，所典方法在正常光录样下具存较高的四角怪融成功\n事，轮请提收之底，需要科用多边形道近将密集的边界点随化为少嫩质点\n光感不均可以建慎为懂慢变化的前最分最与理想反特率的乘积。\n实验在菁通毫记本电脑上完成，输入淘你统缩故至长边干：百八像",
+   "binary_adaptive": "基于边缘检测的文档图像分割方法研究\n中南大学门动化学院智能二402李灸初刘集梵\n摘要，满试瘦蓝正常光照、弱光闷和杂乱竹斑三类典型拍摄场景。在尖\n控用中，拍摄痛度，抵张独放和桌面色帮会影前坏法的感定理。\n关健词，文扫图像透找变换边挚控测自适垃阅值\n1引言\n边终性测图像处理中的基本问之一，其自的是捉敢图像充度受化明\n显的像素集合。几阿快验能够有效例除不荐合文悄形状先经的设选轮康。\n本文方法究全基于传统图像处麗技术，不求依赖训练数竭，各步据均可解释\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文畅转换为可检囊的文\n本，实验结渠衣明，所提方法在证常光照案件下具行较商的四角性测成功\n事，轮腺提敢之底，需要利用多边形遇近将密集的边界点简化为少境顶点\n，光照不均可以建模为接性业化的行分与距思反射率的乘概。\n实验在降迅范记本电脑上究成，输入淘像统一编放至长边一于二百八十",
+   "otsu_norm": "基于边维检测的文档图像分割方法研究\n中商大学门动化学院常能0李类奶刘最元\n要：测试兼撞蓝正常光照，旗光阴影和杂乱背舞三类典整拍谨场景。在实\n标应用中，拍摄角度、抵来拖放面颜色撼会影响算法的触定作。\n关键询：文柠困爆透视变换边择检测特适阅而值\n1引离\n近检测是图你处理中的基本问量之·“，其国的是提就图中亮度变化明\n显的惊素集合。北何粒验能够有效耐除不持合文精形状先验的慢选轮最。\n车文方法究全基于传统图悼处理技术，不依赖训练教帖。各步魔均可解师\n2方法康理\n值化后的函像可用于光学字符识别，以而把概质文将转快为可检寰的文\n本，实验结果农明，所想方法在正常光照条件下具存较高的四角梭满成功\n事，艳瞬换敢之底，需要科用多边形通近将密集的边界点商化为少量项点\n，光不均可以避慎为短慢变化的前最分最与是想反射率的乘积。\n实验在菁通笔记本电脑上完成，轴入图你统输政至长边·下二百八下惊",
+   "norm_gray": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院智能2402李爽初刘康龙\n摘要：测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。在实\n际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像透视变换边缘检测自适应阅值\n1引言\n边缘检测是图像处理中的基本问愿之一，其目的是提取图像中亮度变化明\n显的像素集合。几何校验能够有效别除不符合文档形状先验的候选轮席。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释\n2方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文\n本。实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功\n率。轮廊提取之后，需要利用多边形逼近将密集的边界点简化为少量项点\n。光照不均可以建模为缓慢变化的背录分量与理想反射率的乘积。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像\n素。"
+  }
+ },
+ {
+  "id": "clutter_14",
+  "scene": "clutter",
+  "layout": "en_paper",
+  "gt_len": 1244,
+  "acc": {
+   "raw_photo": 98.13,
+   "warped_gray": 98.5,
+   "otsu_raw": 54.86,
+   "binary_adaptive": 74.77,
+   "otsu_norm": 51.78,
+   "norm_gray": 98.69
+  },
+  "dist": {
+   "raw_photo": 20,
+   "warped_gray": 16,
+   "otsu_raw": 483,
+   "binary_adaptive": 270,
+   "otsu_norm": 516,
+   "norm_gray": 14
+  },
+  "pred_head": {
+   "raw_photo": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Antomation, Central South University\nAbstracAhomographydefinesaprojectivemapping berweentwoplanes andhasei\nghtdegrees offreedom.Therectified image is nomalized by the estimated backgroun\nd sothat shadows becomealmost invisible.Morphologicalclosing with a largekemel\nestimates the background illumination of the paper.\n1.Introduction\nTh",
+   "warped_gray": "Shadow Removal and Adaptive Binarization for Documents\nSchool ofAutomation, Ceatral South Uaiversity\nAbstract.Ahomography defines a projective mapping berween two planes and has ei\nght degrees of freedom.The rectified image is normalized by the estimated backgroun\nd so that shadows become almost invisible.Morphological closing with a largekemel\nestimates the background illumination ofthe paper.\n1.",
+   "otsu_raw": "Shadaw Removal and Adaptire Elinariratlom for Documeat\nScbool of Antomstoa Central Sooth L pivnuty\nAbstact. A bomoypapby defines 1 projoctive mapping between nwo planes Lpd hu ei\ngt debees of freedom. The rectified ioge ia bonmalized by the estimmed beckpoug\n1. Itradmctian\nThe Canry detector prodoces thin aod cotoecked edges through son mnzimum su\nto3 k(an mofa03 [xa ralm 1 tmptoap s6ary pat do rs",
+   "binary_adaptive": "Shadow Removnl ad Adaptive Binarizatios for Documents\nScbool of Antomston, Ceatral Souh Uaivrnity\n13 y pa taued ol usaag sddrt asisaaxd  saay ap kqdtdomog y tisqy\nght depees of freedom. The rectified ioage is bormalized by the estimated backgroun\nd so that shadows beconxe hmost invisible. Morphological ciosing with a large kemel!\n1. lalroductian\nThe Cannry decector produces thin aod cotmected edge",
+   "otsu_norm": "Shadow Removal and Adeptire Einarizatlo for Document\nSchool of Antomstioa. Cealrat Sooth Larreruty\ngt depbees of freedom. The rectified iomge ia bormalized by dhe estimaled backproun\ndd 2p jo Don riaguat! panayaeq p taet?\n1. Intradmcthan\nThe Canry detector prodoces thin aod cotoecked edges through bon mnrinpmp su\nF3t3 k(an of003 [am2xa rcalmg q tap04sanp ssaarkg par do ssadd\ness rte. rectification",
+   "norm_gray": "ShadowRemoval andAdaptive Binarization forDocuments\nSchool of Automation,Ceatral South University\nAbstract.A homographydefines a projective mapping berween two planes and has ei\nght degrees of freedom. The rectified image is normalized by the estimated backgroun\nd so that shadows become almost invisible, Morphological closing with a large kemel\nestimates the background illumination of the paper.\n1"
+  }
+ },
+ {
+  "id": "clutter_15",
+  "scene": "clutter",
+  "layout": "form",
+  "gt_len": 161,
+  "acc": {
+   "raw_photo": 99.24,
+   "warped_gray": 99.24,
+   "otsu_raw": 90.91,
+   "binary_adaptive": 93.94,
+   "otsu_norm": 92.42,
+   "norm_gray": 100.0
+  },
+  "dist": {
+   "raw_photo": 1,
+   "warped_gray": 1,
+   "otsu_raw": 12,
+   "binary_adaptive": 8,
+   "otsu_norm": 10,
+   "norm_gray": 0
+  },
+  "pred_head": {
+   "raw_photo": "实习证明\n兹证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "warped_gray": "实习证明\n兹证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n226年12月20日\n实习专用章",
+   "otsu_raw": "实习证明\n兹证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习，\n实习期间，该同学工作认真负贵，能够按时完成各项任务，\n表现出良好的专业素养和团以协作精神，\n特此证明。\n中南友学自汝化学院\n2026年12月20E",
+   "binary_adaptive": "实习证明\n慈证明陈晟筒学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成客项征务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南友学的动化学院\n2026年412月20日\n实习专用章",
+   "otsu_norm": "实习证明\n慈证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习，\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神，\n特此证明。\n中南友学自动化学院\n2026年12月20F",
+   "norm_gray": "实习证明\n兹证明陈晨同学系中南大学自动化学院人工智能专业本科生，\n于2026年4月至2026年5月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026年12月20日\n实习专用章"
+  }
+ },
+ {
+  "id": "clutter_16",
+  "scene": "clutter",
+  "layout": "note",
+  "gt_len": 448,
+  "acc": {
+   "raw_photo": 89.24,
+   "warped_gray": 96.06,
+   "otsu_raw": 83.2,
+   "binary_adaptive": 86.09,
+   "otsu_norm": 81.89,
+   "norm_gray": 96.33
+  },
+  "dist": {
+   "raw_photo": 41,
+   "warped_gray": 15,
+   "otsu_raw": 64,
+   "binary_adaptive": 53,
+   "otsu_norm": 69,
+   "norm_gray": 14
+  },
+  "pred_head": {
+   "raw_photo": "课堂笔记\n日期：2026年11月18日\n学号：8207241825\n姓名：李奕初\n一、边缘检测的基本步骤\n1.透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定。\n2．几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n3．在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) = sqrt(Gx2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n[x', y', w]T - H* [x, y, I]T\n5.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n6．单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n（2）测试集覆盖正常光照、弱光阴影和杂乱背景",
+   "warped_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1．透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定。\n2.几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n3.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) = sqrt(Gx^2 + Gy2)\ntheta=arctan(Gy / Gx)\n二、透视变换\n4.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n[x,y,w]T=H*[x,y,i]\n5.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n6.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n（2）测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。",
+   "otsu_raw": "课堂笔记\n姓名：季爽初\n学号：8207241825\n日期：006年11月18\n一，边载检测的基本步骤\n1．透规变换描述广两个半面之间的投影映射关系，可由四对对应点唯一确\n2.何技验能够有效剃除不符合文档形状先验的候选轮。\n3．在弱光环境下，图像嗪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) → sqn1(Gx^2 + Gy\"2)\ntheta = arctan(Gy f Gx)\n二、遥视变换\n4，图像几何变换可以分为乎移、疑转、缩放、伤射变换和透视变换等类型\n[x, y,w]T -H*[x.y, 1]\"T\n5．轮带提取之后，需要利用多边形逼近将密集的边界点简化为少盘顶点。\n6，单应处库共有八个自出度，通常将最府-个元素一化为常数。\n三， 课后思考\n（1）将原图除以背景估让图，可以在保商字符细节的同时游除阴影的影响\n（2）试策费盖延常光照、熟光码影和杂乱背三类典型拍摄场景，",
+   "binary_adaptive": "课堂笔记\n姓名：李爽韧\n学号：8207241825\n日期：2026年11月18日\n一，边缘检测的基本步骤\n1．透现换描述了两个乎面之间的投影映射关系，可由四对对应点唯一确\n定.\n2．生何校验能够有效期膝不符舍文档形状先验的候选轮靡。\n3.在弱光环境下，图像哚声增加，梯度韬值降低，边缘可能出现断裂。\nG(x, y)  sqrt(Gx^2 + Gy^2)\ntheta  arctan(Gy / Gx)\n二，透视变换\n4。图像几何变换可以分为平移、旋转、缩放、伤射变换和透视变换等类型\n[xy, w]^T → H *[x, y, 1]\"T\n5.轮琊提取之后，需要利月多边形近将密架的边界点简化为少蟹点。\n6。单应知阵共有个自由度，通带将最后一个元累归一化为常数。\n三、课后思考\n（1）将原图除以背聚估计图，可以在保剂字符细节的同时消除阴影的影响\n（2）谢试集疫蓝正带光照、弱光阴影和杂乱背京三类典型拍摄场",
+   "otsu_norm": "课堂笔记\n姓名：李爽初\n学：8207241835\n日期：006年11月18\n一，边缘检测的基本步骤\n1．透规变换描述广两个平面之间的投形映射关系，可由四对对应点唯·确\n楚。\n2.何校验能够有效朗除不符舍文档形状先验的候选轮歸。\n3．在弱光环境下，国像噪声增加，梯度幅值降低，边续可能出现断裂。\nG(x, y) = sqri(Gix2 + Gyr\"2)\ntheta = arctarGy / Gx)\n二、透视变换\n4．图像几何变换可以分为平移、旋转、缩放、伤射变换和透视变换等类型\n[x, y, w]^T - H *[xy, 1]\"T\n5，轮游提取之后，需要利用多边形逼近将密集的边界点简化为少母顶点.\n6，单应知降共有八个由疫，通带将最后-·个元素一化为常数。\n三。 津后思考\n（1）将图除以肯形估计图，可以在保剂字符细节的同时游除脚影的影响\n（2）测试集疫盖证常光照、熟光期影和杂乱背三类典型护摄场",
+   "norm_gray": "课堂笔记\n姓名：李奕初\n学号：8207241825\n日期：2026年11月18日\n一、边缘检测的基本步骤\n1.透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确\n定。\n2.几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n3.在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) = sqrt(Gx^2 + Gy2)\ntheta =arctan(Gy / Gx)\n二、透视变换\n4.图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型\n[x,y,w]T=H *[x,y,i]T\n5.轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n6.单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n三、课后思考\n（1）将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响\n（2）测试集覆盖正常光照、弱光阴影和杂乱背录三类典型拍摄场景。"
+  }
+ }
+]

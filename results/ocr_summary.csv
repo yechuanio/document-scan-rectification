@@ -1,0 +1,7 @@
+﻿variant,normal,shadow,clutter,all
+raw_photo,96.88,98.28,97.72,97.59
+warped_gray,98.78,98.82,98.58,98.73
+otsu_raw,91.66,57.85,83.11,78.23
+binary_adaptive,93.29,90.06,86.84,90.22
+otsu_norm,91.99,85.21,82.58,86.86
+norm_gray,98.22,97.57,98.59,98.13

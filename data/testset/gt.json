@@ -1,0 +1,1459 @@
+{
+ "seed": 20261220,
+ "size": [
+  1200,
+  1600
+ ],
+ "samples": [
+  {
+   "id": "normal_01",
+   "scene": "normal",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/normal_01.jpg",
+   "clean": "clean/normal_01.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     84.98,
+     193.25
+    ],
+    [
+     966.28,
+     85.08
+    ],
+    [
+     1009.89,
+     1353.98
+    ],
+    [
+     335.28,
+     1428.46
+    ]
+   ],
+   "text": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. The output size is determined by the maximum length of opposite sides to avoid stretching. The rectified image is normalized by the estimated background so that shadows become almost invisible. The Canny detector produces thin and connected edges through non maximum suppression and hysteresis thresholding.\n1. Introduction\nQuantitative comparisons demonstrate that the complete pipeline improves character accuracy by over ten points. Adaptive thresholding computes a local threshold for each pixel and handles non uniform lighting well. Geometric verification rejects candidate contours whose shape violates the document prior. When automatic detection fails, the system falls back to manual selection of four corner points.\n2. Proposed Pipeline\nThe system outputs a rectified front view, a binary image and the coordinates of four corners. Future work will consider curved pages and a fully automatic quality assessment module. Edge detection aims to locate pixels where the image brightness changes sharply. A homography defines a projective mapping between two planes and has eight degrees of freedom."
+  },
+  {
+   "id": "normal_02",
+   "scene": "normal",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/normal_02.jpg",
+   "clean": "clean/normal_02.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     264.08,
+     75.32
+    ],
+    [
+     1141.96,
+     191.95
+    ],
+    [
+     954.33,
+     1405.67
+    ],
+    [
+     176.9,
+     1302.96
+    ]
+   ],
+   "text": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院  智能2402  陈晨  赵阳\n摘  要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n2  方法原理\n自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化的文档。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。"
+  },
+  {
+   "id": "normal_03",
+   "scene": "normal",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/normal_03.jpg",
+   "clean": "clean/normal_03.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     131.32,
+     272.39
+    ],
+    [
+     966.64,
+     142.46
+    ],
+    [
+     1077.23,
+     1311.55
+    ],
+    [
+     395.36,
+     1427.33
+    ]
+   ],
+   "text": "传统图像处理在文档矫正中的应用\n中南大学自动化学院  智能2402  李奕初  刘康龙\n摘  要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廓。二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文本。为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n2  方法原理\n几何校验能够有效剔除不符合文档形状先验的候选轮廓。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nCanny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。"
+  },
+  {
+   "id": "normal_04",
+   "scene": "normal",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/normal_04.jpg",
+   "clean": "clean/normal_04.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     375.82,
+     141.5
+    ],
+    [
+     1121.29,
+     303.89
+    ],
+    [
+     800.8,
+     1393.64
+    ],
+    [
+     171.69,
+     1229.0
+    ]
+   ],
+   "text": "Document Image Rectification via Perspective Transform\nSchool of Automation, Central South University\nAbstract. Uneven lighting can be modeled as the product of a smooth illumination field and the surface reflectance. The output size is determined by the maximum length of opposite sides to avoid stretching. When automatic detection fails, the system falls back to manual selection of four corner points.\n1. Introduction\nEvaluation metrics include corner success rate, rectification usability, character accuracy and processing time. Geometric verification rejects candidate contours whose shape violates the document prior. The binarized image is passed to an optical character recognition engine for text extraction. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination.\n2. Proposed Pipeline\nThe rectified image is normalized by the estimated background so that shadows become almost invisible. Edge detection aims to locate pixels where the image brightness changes sharply. Quantitative comparisons demonstrate that the complete pipeline improves character accuracy by over ten points. Four pairs of corresponding points are sufficient to solve for the homography matrix."
+  },
+  {
+   "id": "normal_05",
+   "scene": "normal",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/normal_05.jpg",
+   "clean": "clean/normal_05.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     69.0,
+     265.8
+    ],
+    [
+     845.87,
+     74.15
+    ],
+    [
+     1164.14,
+     1268.46
+    ],
+    [
+     304.38,
+     1482.77
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：李华        部门：研发部        日期：2026-11-15\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "normal_06",
+   "scene": "normal",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/normal_06.jpg",
+   "clean": "clean/normal_06.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     439.58,
+     86.33
+    ],
+    [
+     1124.36,
+     254.3
+    ],
+    [
+     913.71,
+     1500.46
+    ],
+    [
+     39.56,
+     1274.71
+    ]
+   ],
+   "text": "基于透视变换的票据图像矫正\n中南大学自动化学院  智能2402  陈晨  赵阳\n摘  要：自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化的文档。对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒性。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文本。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n2  方法原理\n在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。"
+  },
+  {
+   "id": "normal_07",
+   "scene": "normal",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/normal_07.jpg",
+   "clean": "clean/normal_07.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     277.94,
+     230.47
+    ],
+    [
+     1041.39,
+     335.16
+    ],
+    [
+     847.14,
+     1450.35
+    ],
+    [
+     137.51,
+     1338.91
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 王雪 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 1 月至 2026 年 2 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "normal_08",
+   "scene": "normal",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/normal_08.jpg",
+   "clean": "clean/normal_08.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     38.48,
+     283.67
+    ],
+    [
+     977.77,
+     122.16
+    ],
+    [
+     1122.3,
+     1457.03
+    ],
+    [
+     318.4,
+     1584.15
+    ]
+   ],
+   "text": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. Evaluation metrics include corner success rate, rectification usability, character accuracy and processing time. The system outputs a rectified front view, a binary image and the coordinates of four corners. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination.\n1. Introduction\nAdaptive thresholding computes a local threshold for each pixel and handles non uniform lighting well. The output size is determined by the maximum length of opposite sides to avoid stretching. Edge detection aims to locate pixels where the image brightness changes sharply. The test set covers three typical scenarios including normal lighting, shadows and cluttered backgrounds.\n2. Proposed Pipeline\nPolygonal approximation reduces a dense boundary to a small number of vertices. Quantitative comparisons demonstrate that the complete pipeline improves character accuracy by over ten points. Geometric verification rejects candidate contours whose shape violates the document prior. The rectified image is normalized by the estimated background so that shadows become almost invisible."
+  },
+  {
+   "id": "normal_09",
+   "scene": "normal",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/normal_09.jpg",
+   "clean": "clean/normal_09.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     36.91,
+     313.13
+    ],
+    [
+     840.89,
+     86.05
+    ],
+    [
+     1122.41,
+     1265.44
+    ],
+    [
+     382.49,
+     1457.97
+    ]
+   ],
+   "text": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. The rectified image is normalized by the estimated background so that shadows become almost invisible. The binarized image is passed to an optical character recognition engine for text extraction. Morphological closing with a large kernel estimates the background illumination of the paper.\n1. Introduction\nA Gaussian filter suppresses high frequency noise before the gradient is computed. Evaluation metrics include corner success rate, rectification usability, character accuracy and processing time. Quantitative comparisons demonstrate that the complete pipeline improves character accuracy by over ten points. The largest external contour usually corresponds to the boundary of the paper sheet.\n2. Proposed Pipeline\nFour pairs of corresponding points are sufficient to solve for the homography matrix. Edge detection aims to locate pixels where the image brightness changes sharply. Adaptive thresholding computes a local threshold for each pixel and handles non uniform lighting well. Uneven lighting can be modeled as the product of a smooth illumination field and the surface reflectance."
+  },
+  {
+   "id": "normal_10",
+   "scene": "normal",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/normal_10.jpg",
+   "clean": "clean/normal_10.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     297.44,
+     121.79
+    ],
+    [
+     1038.65,
+     248.14
+    ],
+    [
+     885.1,
+     1464.79
+    ],
+    [
+     14.95,
+     1327.77
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：周婷        部门：研发部        日期：2026-11-24\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "normal_11",
+   "scene": "normal",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/normal_11.jpg",
+   "clean": "clean/normal_11.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     67.78,
+     256.93
+    ],
+    [
+     954.24,
+     126.93
+    ],
+    [
+     1070.0,
+     1379.65
+    ],
+    [
+     284.04,
+     1491.11
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2. 当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。\n3. 文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n6. 轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n三、课后思考\n(1) 将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n(2) Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。"
+  },
+  {
+   "id": "normal_12",
+   "scene": "normal",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/normal_12.jpg",
+   "clean": "clean/normal_12.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     113.73,
+     134.74
+    ],
+    [
+     926.84,
+     95.05
+    ],
+    [
+     1028.42,
+     1438.52
+    ],
+    [
+     119.49,
+     1479.06
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光照分布。\n2. 图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n3. 轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。\n[x', y', w']^T = H * [x, y, 1]^T\n5. Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。\n6. 将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n三、课后思考\n(1) 为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n(2) 形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算与闭运算。"
+  },
+  {
+   "id": "normal_13",
+   "scene": "normal",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/normal_13.jpg",
+   "clean": "clean/normal_13.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     191.43,
+     144.56
+    ],
+    [
+     1009.12,
+     197.98
+    ],
+    [
+     858.44,
+     1363.17
+    ],
+    [
+     199.83,
+     1316.06
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 赵阳 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 7 月至 2026 年 8 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "normal_14",
+   "scene": "normal",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/normal_14.jpg",
+   "clean": "clean/normal_14.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     185.44,
+     119.57
+    ],
+    [
+     1098.67,
+     112.72
+    ],
+    [
+     1112.49,
+     1379.25
+    ],
+    [
+     190.72,
+     1387.51
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 陈晨 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 7 月至 2026 年 8 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "normal_15",
+   "scene": "normal",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/normal_15.jpg",
+   "clean": "clean/normal_15.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     94.73,
+     204.24
+    ],
+    [
+     1035.07,
+     80.01
+    ],
+    [
+     1073.95,
+     1456.42
+    ],
+    [
+     330.34,
+     1530.13
+    ]
+   ],
+   "text": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院  智能2402  张明  王雪\n摘  要：在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2  方法原理\n通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算与闭运算。\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文本。"
+  },
+  {
+   "id": "normal_16",
+   "scene": "normal",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/normal_16.jpg",
+   "clean": "clean/normal_16.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     15.14,
+     289.86
+    ],
+    [
+     912.56,
+     110.02
+    ],
+    [
+     1123.83,
+     1397.79
+    ],
+    [
+     259.8,
+     1541.14
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2. 文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。\n3. 测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n6. 对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒性。\n三、课后思考\n(1) 高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。\n(2) 文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。"
+  },
+  {
+   "id": "normal_17",
+   "scene": "normal",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/normal_17.jpg",
+   "clean": "clean/normal_17.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     254.1,
+     132.86
+    ],
+    [
+     1107.67,
+     208.71
+    ],
+    [
+     896.36,
+     1350.2
+    ],
+    [
+     214.77,
+     1271.67
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2. 为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n3. 在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文本。\n6. 通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n三、课后思考\n(1) 算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廓。\n(2) 高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。"
+  },
+  {
+   "id": "normal_18",
+   "scene": "normal",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/normal_18.jpg",
+   "clean": "clean/normal_18.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     238.02,
+     169.04
+    ],
+    [
+     1052.45,
+     198.66
+    ],
+    [
+     1020.29,
+     1398.22
+    ],
+    [
+     255.33,
+     1398.9
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：周婷        部门：研发部        日期：2026-11-10\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "shadow_01",
+   "scene": "shadow",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/shadow_01.jpg",
+   "clean": "clean/shadow_01.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     186.69,
+     187.65
+    ],
+    [
+     1084.33,
+     258.16
+    ],
+    [
+     883.59,
+     1523.19
+    ],
+    [
+     147.21,
+     1420.82
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2. 通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n3. 文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化的文档。\n6. 为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n三、课后思考\n(1) 文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。\n(2) 单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。"
+  },
+  {
+   "id": "shadow_02",
+   "scene": "shadow",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_02.jpg",
+   "clean": "clean/shadow_02.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     125.29,
+     301.11
+    ],
+    [
+     938.26,
+     230.38
+    ],
+    [
+     995.87,
+     1405.6
+    ],
+    [
+     269.6,
+     1441.47
+    ]
+   ],
+   "text": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院  智能2402  李奕初  刘康龙\n摘  要：图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n2  方法原理\n算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廓。透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算与闭运算。"
+  },
+  {
+   "id": "shadow_03",
+   "scene": "shadow",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/shadow_03.jpg",
+   "clean": "clean/shadow_03.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     86.85,
+     266.49
+    ],
+    [
+     920.97,
+     134.44
+    ],
+    [
+     1160.62,
+     1388.64
+    ],
+    [
+     237.19,
+     1534.52
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：周婷        部门：研发部        日期：2026-11-22\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "shadow_04",
+   "scene": "shadow",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_04.jpg",
+   "clean": "clean/shadow_04.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     151.6,
+     183.39
+    ],
+    [
+     974.31,
+     88.34
+    ],
+    [
+     1130.7,
+     1367.73
+    ],
+    [
+     274.4,
+     1442.28
+    ]
+   ],
+   "text": "基于透视变换的票据图像矫正\n中南大学自动化学院  智能2402  李奕初  刘康龙\n摘  要：轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算与闭运算。文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。\n2  方法原理\n对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒性。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光照分布。边缘检测是图像处理中的基本问题之一，其目的是提取图像中亮度变化明显的像素集合。单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。"
+  },
+  {
+   "id": "shadow_05",
+   "scene": "shadow",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/shadow_05.jpg",
+   "clean": "clean/shadow_05.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     166.7,
+     95.93
+    ],
+    [
+     1149.57,
+     157.71
+    ],
+    [
+     1001.51,
+     1523.44
+    ],
+    [
+     194.34,
+     1450.45
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2. 单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3. 透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率。\n6. 在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n三、课后思考\n(1) 在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n(2) 本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。"
+  },
+  {
+   "id": "shadow_06",
+   "scene": "shadow",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/shadow_06.jpg",
+   "clean": "clean/shadow_06.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     128.84,
+     71.78
+    ],
+    [
+     1067.99,
+     62.42
+    ],
+    [
+     974.68,
+     1393.2
+    ],
+    [
+     260.12,
+     1419.09
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 张明 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 4 月至 2026 年 5 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "shadow_07",
+   "scene": "shadow",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/shadow_07.jpg",
+   "clean": "clean/shadow_07.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     214.33,
+     311.44
+    ],
+    [
+     989.77,
+     268.56
+    ],
+    [
+     965.52,
+     1414.84
+    ],
+    [
+     341.32,
+     1437.94
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：李华        部门：研发部        日期：2026-11-11\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "shadow_08",
+   "scene": "shadow",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/shadow_08.jpg",
+   "clean": "clean/shadow_08.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     154.09,
+     153.16
+    ],
+    [
+     1128.0,
+     114.26
+    ],
+    [
+     1043.34,
+     1478.46
+    ],
+    [
+     262.73,
+     1488.39
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒性。\n2. 单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n3. 文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n6. 实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n三、课后思考\n(1) 本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。\n(2) 轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。"
+  },
+  {
+   "id": "shadow_09",
+   "scene": "shadow",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_09.jpg",
+   "clean": "clean/shadow_09.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     27.02,
+     276.18
+    ],
+    [
+     924.84,
+     145.23
+    ],
+    [
+     1105.4,
+     1397.96
+    ],
+    [
+     196.34,
+     1511.98
+    ]
+   ],
+   "text": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. Experimental results show that the proposed pipeline achieves a high corner detection success rate. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination. Quantitative comparisons demonstrate that the complete pipeline improves character accuracy by over ten points.\n1. Introduction\nEvaluation metrics include corner success rate, rectification usability, character accuracy and processing time. A Gaussian filter suppresses high frequency noise before the gradient is computed. Polygonal approximation reduces a dense boundary to a small number of vertices. Adaptive thresholding computes a local threshold for each pixel and handles non uniform lighting well.\n2. Proposed Pipeline\nThe binarized image is passed to an optical character recognition engine for text extraction. Edge detection aims to locate pixels where the image brightness changes sharply. Geometric verification rejects candidate contours whose shape violates the document prior. The system outputs a rectified front view, a binary image and the coordinates of four corners."
+  },
+  {
+   "id": "shadow_10",
+   "scene": "shadow",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_10.jpg",
+   "clean": "clean/shadow_10.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     72.12,
+     250.91
+    ],
+    [
+     839.07,
+     125.55
+    ],
+    [
+     1107.71,
+     1341.91
+    ],
+    [
+     244.5,
+     1499.91
+    ]
+   ],
+   "text": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. Geometric verification rejects candidate contours whose shape violates the document prior. The Canny detector produces thin and connected edges through non maximum suppression and hysteresis thresholding. The system outputs a rectified front view, a binary image and the coordinates of four corners.\n1. Introduction\nA Gaussian filter suppresses high frequency noise before the gradient is computed. The output size is determined by the maximum length of opposite sides to avoid stretching. Experimental results show that the proposed pipeline achieves a high corner detection success rate. The rectified image is normalized by the estimated background so that shadows become almost invisible.\n2. Proposed Pipeline\nDocument images captured by mobile phones often suffer from perspective distortion and uneven illumination. Dividing the input image by the estimated background removes shadows while preserving strokes. Morphological closing with a large kernel estimates the background illumination of the paper. Evaluation metrics include corner success rate, rectification usability, character accuracy and processing time."
+  },
+  {
+   "id": "shadow_11",
+   "scene": "shadow",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/shadow_11.jpg",
+   "clean": "clean/shadow_11.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     202.43,
+     182.36
+    ],
+    [
+     1015.27,
+     174.06
+    ],
+    [
+     951.48,
+     1329.86
+    ],
+    [
+     272.44,
+     1331.53
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 王雪 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 2 月至 2026 年 3 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "shadow_12",
+   "scene": "shadow",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_12.jpg",
+   "clean": "clean/shadow_12.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     111.22,
+     98.31
+    ],
+    [
+     891.88,
+     14.35
+    ],
+    [
+     1108.55,
+     1367.14
+    ],
+    [
+     134.89,
+     1468.33
+    ]
+   ],
+   "text": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. The Canny detector produces thin and connected edges through non maximum suppression and hysteresis thresholding. A homography defines a projective mapping between two planes and has eight degrees of freedom. Dividing the input image by the estimated background removes shadows while preserving strokes.\n1. Introduction\nEvaluation metrics include corner success rate, rectification usability, character accuracy and processing time. When automatic detection fails, the system falls back to manual selection of four corner points. The test set covers three typical scenarios including normal lighting, shadows and cluttered backgrounds. Uneven lighting can be modeled as the product of a smooth illumination field and the surface reflectance.\n2. Proposed Pipeline\nFour pairs of corresponding points are sufficient to solve for the homography matrix. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination. The output size is determined by the maximum length of opposite sides to avoid stretching. Future work will consider curved pages and a fully automatic quality assessment module."
+  },
+  {
+   "id": "shadow_13",
+   "scene": "shadow",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_13.jpg",
+   "clean": "clean/shadow_13.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     277.96,
+     227.55
+    ],
+    [
+     918.11,
+     263.18
+    ],
+    [
+     984.2,
+     1369.18
+    ],
+    [
+     170.36,
+     1359.68
+    ]
+   ],
+   "text": "基于形态学的光照不均校正方法\n中南大学自动化学院  智能2402  张明  王雪\n摘  要：评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算与闭运算。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2  方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。\n图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。"
+  },
+  {
+   "id": "shadow_14",
+   "scene": "shadow",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/shadow_14.jpg",
+   "clean": "clean/shadow_14.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     372.95,
+     126.39
+    ],
+    [
+     1071.78,
+     287.66
+    ],
+    [
+     886.32,
+     1422.91
+    ],
+    [
+     76.51,
+     1250.48
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 张明 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 1 月至 2026 年 2 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "shadow_15",
+   "scene": "shadow",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/shadow_15.jpg",
+   "clean": "clean/shadow_15.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     316.13,
+     105.37
+    ],
+    [
+     1032.76,
+     232.63
+    ],
+    [
+     945.43,
+     1515.4
+    ],
+    [
+     19.95,
+     1378.05
+    ]
+   ],
+   "text": "传统图像处理在文档矫正中的应用\n中南大学自动化学院  智能2402  李奕初  刘康龙\n摘  要：当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n2  方法原理\nCanny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。为了保持文档的原始宽高比，目标图像的宽取上下两边长度的最大值。\n文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。"
+  },
+  {
+   "id": "shadow_16",
+   "scene": "shadow",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/shadow_16.jpg",
+   "clean": "clean/shadow_16.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     367.69,
+     90.91
+    ],
+    [
+     1185.58,
+     249.99
+    ],
+    [
+     1025.14,
+     1568.35
+    ],
+    [
+     57.5,
+     1403.45
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：李华        部门：研发部        日期：2026-11-21\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "clutter_01",
+   "scene": "clutter",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/clutter_01.jpg",
+   "clean": "clean/clutter_01.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     240.68,
+     308.88
+    ],
+    [
+     846.34,
+     291.05
+    ],
+    [
+     962.32,
+     1328.2
+    ],
+    [
+     245.11,
+     1370.86
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 陈晨 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 4 月至 2026 年 5 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "clutter_02",
+   "scene": "clutter",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_02.jpg",
+   "clean": "clean/clutter_02.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     200.34,
+     181.58
+    ],
+    [
+     856.59,
+     130.71
+    ],
+    [
+     996.81,
+     1282.93
+    ],
+    [
+     159.11,
+     1347.59
+    ]
+   ],
+   "text": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院  智能2402  李奕初  刘康龙\n摘  要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化的文档。Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\n2  方法原理\n透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。"
+  },
+  {
+   "id": "clutter_03",
+   "scene": "clutter",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/clutter_03.jpg",
+   "clean": "clean/clutter_03.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     206.16,
+     149.16
+    ],
+    [
+     1011.18,
+     126.95
+    ],
+    [
+     1042.81,
+     1358.17
+    ],
+    [
+     193.53,
+     1361.72
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n2. 形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光照分布。\n3. 文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 当自动检测失败时，系统回退到人工选点模式，由用户依次点击四个角点。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。\n6. 对于背景杂乱的场景，颜色通道增强与几何校验能够明显提高检测的鲁棒性。\n三、课后思考\n(1) 在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n(2) 实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率。"
+  },
+  {
+   "id": "clutter_04",
+   "scene": "clutter",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/clutter_04.jpg",
+   "clean": "clean/clutter_04.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     351.05,
+     253.11
+    ],
+    [
+     1043.04,
+     343.71
+    ],
+    [
+     888.34,
+     1343.53
+    ],
+    [
+     199.95,
+     1235.33
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：刘洋        部门：研发部        日期：2026-11-24\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "clutter_05",
+   "scene": "clutter",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_05.jpg",
+   "clean": "clean/clutter_05.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     133.94,
+     280.29
+    ],
+    [
+     959.42,
+     132.44
+    ],
+    [
+     1155.23,
+     1253.44
+    ],
+    [
+     335.24,
+     1396.7
+    ]
+   ],
+   "text": "传统图像处理在文档矫正中的应用\n中南大学自动化学院  智能2402  陈晨  赵阳\n摘  要：实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率。通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n文档矫正系统的输出包括正视图、二值图以及四个角点在原图中的坐标。本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。\n2  方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文本。形态学闭运算能够填充文字笔画之间的暗区，从而估计出纸张表面的光照分布。透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。形态学操作以结构元素为基础，常用的基本运算包括腐蚀、膨胀、开运算与闭运算。\n自适应阈值根据像素邻域的统计量确定阈值，适合处理局部亮度变化的文档。"
+  },
+  {
+   "id": "clutter_06",
+   "scene": "clutter",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/clutter_06.jpg",
+   "clean": "clean/clutter_06.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     120.53,
+     370.97
+    ],
+    [
+     906.5,
+     194.85
+    ],
+    [
+     1087.61,
+     1347.41
+    ],
+    [
+     409.64,
+     1481.91
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：周婷        部门：研发部        日期：2026-11-18\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "clutter_07",
+   "scene": "clutter",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_07.jpg",
+   "clean": "clean/clutter_07.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     85.05,
+     307.91
+    ],
+    [
+     925.18,
+     178.07
+    ],
+    [
+     999.71,
+     1324.6
+    ],
+    [
+     341.89,
+     1431.48
+    ]
+   ],
+   "text": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. Future work will consider curved pages and a fully automatic quality assessment module. Edge detection aims to locate pixels where the image brightness changes sharply. The largest external contour usually corresponds to the boundary of the paper sheet.\n1. Introduction\nDividing the input image by the estimated background removes shadows while preserving strokes. Uneven lighting can be modeled as the product of a smooth illumination field and the surface reflectance. The system outputs a rectified front view, a binary image and the coordinates of four corners. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination.\n2. Proposed Pipeline\nThe test set covers three typical scenarios including normal lighting, shadows and cluttered backgrounds. A Gaussian filter suppresses high frequency noise before the gradient is computed. Experimental results show that the proposed pipeline achieves a high corner detection success rate. Polygonal approximation reduces a dense boundary to a small number of vertices."
+  },
+  {
+   "id": "clutter_08",
+   "scene": "clutter",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_08.jpg",
+   "clean": "clean/clutter_08.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     258.3,
+     243.04
+    ],
+    [
+     983.71,
+     258.5
+    ],
+    [
+     900.83,
+     1312.14
+    ],
+    [
+     310.25,
+     1300.25
+    ]
+   ],
+   "text": "A Classical Pipeline for Mobile Document Enhancement\nSchool of Automation, Central South University\nAbstract. The output size is determined by the maximum length of opposite sides to avoid stretching. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination. The rectified image is normalized by the estimated background so that shadows become almost invisible.\n1. Introduction\nThe test set covers three typical scenarios including normal lighting, shadows and cluttered backgrounds. A Gaussian filter suppresses high frequency noise before the gradient is computed. Morphological closing with a large kernel estimates the background illumination of the paper. Dividing the input image by the estimated background removes shadows while preserving strokes.\n2. Proposed Pipeline\nThe Canny detector produces thin and connected edges through non maximum suppression and hysteresis thresholding. The binarized image is passed to an optical character recognition engine for text extraction. Four pairs of corresponding points are sufficient to solve for the homography matrix. When automatic detection fails, the system falls back to manual selection of four corner points."
+  },
+  {
+   "id": "clutter_09",
+   "scene": "clutter",
+   "layout": "table",
+   "ocr_eval": false,
+   "image": "images/clutter_09.jpg",
+   "clean": "clean/clutter_09.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     120.32,
+     325.73
+    ],
+    [
+     883.93,
+     288.36
+    ],
+    [
+     945.46,
+     1347.23
+    ],
+    [
+     199.04,
+     1392.66
+    ]
+   ],
+   "text": "差旅费报销单\n报销人：周婷        部门：研发部        日期：2026-11-12\n备注：以上费用均附有正式发票，经手人签字：__________"
+  },
+  {
+   "id": "clutter_10",
+   "scene": "clutter",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/clutter_10.jpg",
+   "clean": "clean/clutter_10.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     227.87,
+     231.0
+    ],
+    [
+     1097.93,
+     225.75
+    ],
+    [
+     1055.02,
+     1417.51
+    ],
+    [
+     265.68,
+     1415.87
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 通过消融实验可以分别评估去阴影与自适应二值化对识别精度的贡献。\n2. 本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。\n3. 几何校验能够有效剔除不符合文档形状先验的候选轮廓。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n6. 算法首先对输入图像进行灰度化和高斯平滑，然后提取边缘并寻找轮廓。\n三、课后思考\n(1) Canny算子通过非极大值抑制和双阈值连接，得到单像素宽且连续的边缘。\n(2) 评价指标包括四角检测成功率、矫正可用率、字符准确率与单张处理耗时。"
+  },
+  {
+   "id": "clutter_11",
+   "scene": "clutter",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/clutter_11.jpg",
+   "clean": "clean/clutter_11.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     205.08,
+     338.3
+    ],
+    [
+     885.62,
+     345.5
+    ],
+    [
+     867.56,
+     1308.46
+    ],
+    [
+     235.03,
+     1320.36
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 张明 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 3 月至 2026 年 4 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "clutter_12",
+   "scene": "clutter",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_12.jpg",
+   "clean": "clean/clutter_12.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     240.96,
+     227.28
+    ],
+    [
+     946.16,
+     258.22
+    ],
+    [
+     815.01,
+     1300.51
+    ],
+    [
+     248.8,
+     1274.05
+    ]
+   ],
+   "text": "基于形态学的光照不均校正方法\n中南大学自动化学院  智能2402  张明  王雪\n摘  要：光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率。\n2  方法原理\n单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。文档图像在拍摄过程中容易受到透视畸变、倾斜和光照不均等因素的影响。将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n高斯滤波可以在保留主要结构的同时抑制高频噪声，为后续梯度计算提供稳定的输入。"
+  },
+  {
+   "id": "clutter_13",
+   "scene": "clutter",
+   "layout": "zh_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_13.jpg",
+   "clean": "clean/clutter_13.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     323.79,
+     208.96
+    ],
+    [
+     1055.95,
+     309.17
+    ],
+    [
+     924.77,
+     1353.03
+    ],
+    [
+     219.58,
+     1292.04
+    ]
+   ],
+   "text": "基于边缘检测的文档图像分割方法研究\n中南大学自动化学院  智能2402  李奕初  刘康龙\n摘  要：测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。在实际应用中，拍摄角度、纸张摆放和桌面颜色都会影响算法的稳定性。\n关键词：文档图像  透视变换  边缘检测  自适应阈值\n1  引言\n边缘检测是图像处理中的基本问题之一，其目的是提取图像中亮度变化明显的像素集合。几何校验能够有效剔除不符合文档形状先验的候选轮廓。本文方法完全基于传统图像处理技术，不依赖训练数据，各步骤均可解释。\n2  方法原理\n二值化后的图像可用于光学字符识别，从而把纸质文档转换为可检索的文本。实验结果表明，所提方法在正常光照条件下具有较高的四角检测成功率。轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。光照不均可以建模为缓慢变化的背景分量与理想反射率的乘积。\n实验在普通笔记本电脑上完成，输入图像统一缩放至长边一千二百八十像素。"
+  },
+  {
+   "id": "clutter_14",
+   "scene": "clutter",
+   "layout": "en_paper",
+   "ocr_eval": true,
+   "image": "images/clutter_14.jpg",
+   "clean": "clean/clutter_14.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     203.42,
+     398.47
+    ],
+    [
+     743.56,
+     257.85
+    ],
+    [
+     1013.52,
+     1154.12
+    ],
+    [
+     361.94,
+     1305.02
+    ]
+   ],
+   "text": "Shadow Removal and Adaptive Binarization for Documents\nSchool of Automation, Central South University\nAbstract. A homography defines a projective mapping between two planes and has eight degrees of freedom. The rectified image is normalized by the estimated background so that shadows become almost invisible. Morphological closing with a large kernel estimates the background illumination of the paper.\n1. Introduction\nThe Canny detector produces thin and connected edges through non maximum suppression and hysteresis thresholding. The largest external contour usually corresponds to the boundary of the paper sheet. Edge detection aims to locate pixels where the image brightness changes sharply. Evaluation metrics include corner success rate, rectification usability, character accuracy and processing time.\n2. Proposed Pipeline\nExperimental results show that the proposed pipeline achieves a high corner detection success rate. Uneven lighting can be modeled as the product of a smooth illumination field and the surface reflectance. When automatic detection fails, the system falls back to manual selection of four corner points. Document images captured by mobile phones often suffer from perspective distortion and uneven illumination."
+  },
+  {
+   "id": "clutter_15",
+   "scene": "clutter",
+   "layout": "form",
+   "ocr_eval": true,
+   "image": "images/clutter_15.jpg",
+   "clean": "clean/clutter_15.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     216.82,
+     227.02
+    ],
+    [
+     978.01,
+     154.6
+    ],
+    [
+     1040.96,
+     1259.01
+    ],
+    [
+     332.32,
+     1323.4
+    ]
+   ],
+   "text": "实  习  证  明\n兹证明 陈晨 同学系中南大学自动化学院人工智能专业本科生，\n于 2026 年 4 月至 2026 年 5 月在我单位参加生产实习。\n实习期间，该同学工作认真负责，能够按时完成各项任务，\n表现出良好的专业素养和团队协作精神。\n特此证明。\n中南大学自动化学院\n2026 年 12 月 20 日\n实习专用章"
+  },
+  {
+   "id": "clutter_16",
+   "scene": "clutter",
+   "layout": "note",
+   "ocr_eval": true,
+   "image": "images/clutter_16.jpg",
+   "clean": "clean/clutter_16.png",
+   "width": 1200,
+   "height": 1600,
+   "corners": [
+    [
+     188.47,
+     297.54
+    ],
+    [
+     915.1,
+     202.93
+    ],
+    [
+     962.88,
+     1203.35
+    ],
+    [
+     378.31,
+     1253.45
+    ]
+   ],
+   "text": "课  堂  笔  记\n姓名：李奕初        学号：8207241825        日期：2026 年 11 月 18 日\n一、边缘检测的基本步骤\n1. 透视变换描述了两个平面之间的投影映射关系，可由四对对应点唯一确定。\n2. 几何校验能够有效剔除不符合文档形状先验的候选轮廓。\n3. 在弱光环境下，图像噪声增加，梯度幅值降低，边缘可能出现断裂。\nG(x, y) = sqrt(Gx^2 + Gy^2)\ntheta = arctan(Gy / Gx)\n二、透视变换\n4. 图像几何变换可以分为平移、旋转、缩放、仿射变换和透视变换等类型。\n[x', y', w']^T = H * [x, y, 1]^T\n5. 轮廓提取之后，需要利用多边形逼近将密集的边界点简化为少量顶点。\n6. 单应矩阵共有八个自由度，通常将最后一个元素归一化为常数。\n三、课后思考\n(1) 将原图除以背景估计图，可以在保留字符细节的同时消除阴影的影响。\n(2) 测试集覆盖正常光照、弱光阴影和杂乱背景三类典型拍摄场景。"
+  }
+ ]
+}
