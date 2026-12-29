@@ -78,12 +78,13 @@ def process_image(image, manual_points=None, params: ScanParams = None, return_i
     timings["corners_ms"] = (t3 - t2) * 1000.0
 
     method, strategy, diag = corner_res.method, corner_res.strategy, dict(corner_res.diagnostics)
-    if corner_res.success:
-        corners_proc = corner_res.corners
-    elif manual_points is not None:
-        pts = np.asarray(manual_points, dtype=np.float32).reshape(4, 2) / float(scale)
+    if manual_points is not None:
+        pts = np.asarray(manual_points, dtype=np.float32).reshape(4, 2) * float(scale)
         corners_proc = order_corners(pts)
         method, strategy = "manual", "manual"
+        diag["manual_override"] = True
+    elif corner_res.success:
+        corners_proc = corner_res.corners
     else:
         timings["total_ms"] = (time.perf_counter() - t0) * 1000.0
         return ScanResult(False, "failed", "", timings_ms=timings,

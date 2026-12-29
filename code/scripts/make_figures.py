@@ -68,13 +68,13 @@ def fig_perspective(out):
         ax.text(px + offs[i][0], py + offs[i][1], f"$P_{i + 1}$", fontsize=10, color="#B5504D")
     ax.text(3.7, 0.45, "拍摄图像平面（透视畸变）\n四角 $P_1\\sim P_4$ 按 TL/TR/BR/BL 排列", ha="center", fontsize=9.2)
 
-    # 右：校正后的正视图（矩形）
-    rect = np.array([[10.0, 1.5], [14.6, 1.5], [14.6, 5.9], [10.0, 5.9]])
+    # 右：校正后的正视图（矩形，顶点同样按 TL/TR/BR/BL 排列）
+    rect = np.array([[10.0, 5.9], [14.6, 5.9], [14.6, 1.5], [10.0, 1.5]])
     ax.add_patch(Polygon(rect, closed=True, fc="#F3F6FA", ec="#4C9F70", lw=1.8))
     for k in range(4):
         y = 2.45 + k * 0.8
         ax.plot([10.6, 14.0], [y, y], color="#8FBF9F", lw=1.3)
-    qoff = [(-0.55, 0.15), (0.12, 0.1), (0.12, -0.35), (-0.55, -0.4)]
+    qoff = [(-0.55, 0.15), (0.12, 0.1), (0.12, -0.35), (0.05, -0.55)]
     for i, (px, py) in enumerate(rect):
         ax.plot(px, py, "o", ms=6, color="#B5504D")
         ax.text(px + qoff[i][0], py + qoff[i][1], f"$Q_{i + 1}$", fontsize=10, color="#B5504D")
@@ -94,7 +94,7 @@ def fig_perspective(out):
 # 图 3-1 六模块总体流程
 # ----------------------------------------------------------------------------
 def fig_overview(out):
-    fig, ax = plt.subplots(figsize=(9.8, 4.4))
+    fig, ax = plt.subplots(figsize=(7.6, 3.41))
     ax.set_xlim(0, 100); ax.set_ylim(0, 46); ax.axis("off")
     boxes = [
         ("A  输入", "手机拍摄图像\nBGR 彩色图\n可选：人工四点", "#EAF1FA", "#2E6DA4"),
@@ -117,9 +117,9 @@ def fig_overview(out):
     arrow(ax, (84.2, 26.6), (84.2, 17.8))
     arrow(ax, (70.1, 10.2), (64.2, 10.2))
     arrow(ax, (35.6, 10.2), (29.8, 10.2))
-    ax.text(50.0, 0.3, "注：C 与 D 之间为“角点检测”核心；D 的透视变换输出正视图后送入 E。输入→输出统一接口 process_image(image, manual_points=None)",
-            ha="center", fontsize=7.8, color="#555555")
-    fig.tight_layout(pad=0.2)
+    fig.text(0.5, 0.015, "注：C 与 D 之间为“角点检测”核心；D 的透视变换输出正视图后送入 E。统一接口：process_image(image, manual_points=None)",
+             ha="center", va="bottom", fontsize=7.2, color="#555555")
+    fig.tight_layout(rect=[0, 0.06, 1, 1], pad=0.2)
     fig.savefig(out, bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
@@ -128,30 +128,30 @@ def fig_overview(out):
 # 图 3-2 四角检测算法流程
 # ----------------------------------------------------------------------------
 def fig_detect_flow(out):
-    fig, ax = plt.subplots(figsize=(9.8, 5.4))
+    fig, ax = plt.subplots(figsize=(7.8, 4.3))
     ax.set_xlim(0, 100); ax.set_ylim(0, 56); ax.axis("off")
-    rbox(ax, (30, 47), 40, 6.5, "预处理图（灰度 + 5×5 高斯）", fc="#EAF1FA", ec="#2E6DA4", fs=9.8)
+    rbox(ax, (30, 47), 40, 6.5, "预处理图（灰度 + 5×5 高斯）", fc="#EAF1FA", ec="#2E6DA4", fs=10.0)
     # 五个边缘源
     srcs = ["灰度 Canny\nlow=0.45×中位数", "灰度 Canny\nlow=0.30×中位数", "HSV 饱和度 S\nCanny", "CLAHE 增强灰度\nCanny", "亮区掩膜\n大核闭运算+Otsu"]
     x0, w, gap = 1.5, 18.0, 1.4
     for i, t in enumerate(srcs):
         x = x0 + i * (w + gap)
-        rbox(ax, (x, 33.0), w, 9.0, t, fc="#FDF2E3", ec="#E08A3C", fs=8.5)
+        rbox(ax, (x, 33.0), w, 9.0, t, fc="#FDF2E3", ec="#E08A3C", fs=9.0)
         arrow(ax, (50 + (x + w / 2 - 50) * 0.12, 46.6), (x + w / 2, 42.4), color="#666666", lw=1.1)
     rbox(ax, (10, 21.6), 80, 7.2, "外轮廓提取 cv2.findContours(RETR_EXTERNAL) → 按面积降序取前 15 个轮廓\n多边形逼近 cv2.approxPolyDP：容差阶梯 0.02 → 0.015 / 0.025 / 0.035 / 0.05 × 周长",
-         fc="#EAF6EF", ec="#4C9F70", fs=8.6)
+         fc="#EAF6EF", ec="#4C9F70", fs=8.8)
     for i in range(5):
         x = x0 + i * (w + gap) + w / 2
         arrow(ax, (x, 32.6), (x, 29.2), color="#666666", lw=1.1)
     # 左：几何校验 → 右：无监督打分（顺序连接）
     rbox(ax, (6, 10.2), 40, 8.0, "几何校验（任一不满足即剔除）\n4 点 · 凸 · 面积比 0.08~0.92\n内角 55°~125° · 最短边 ≥0.12·min(H,W)",
-         fc="#FBECEC", ec="#B5504D", fs=8.5)
+         fc="#FBECEC", ec="#B5504D", fs=8.8)
     rbox(ax, (54, 10.2), 40, 8.0, "无监督候选打分（取总分最高）\n内外亮度对比 · 纸面白色占比 · 边缘支撑\n内角规整度 · 对边均衡度 · 面积先验",
-         fc="#EFECF7", ec="#7A6FA8", fs=8.5)
+         fc="#EFECF7", ec="#7A6FA8", fs=8.8)
     arrow(ax, (26, 21.2), (26, 18.6), color="#666666", lw=1.2)
     arrow(ax, (46.3, 14.2), (53.7, 14.2), color="#333333", lw=1.5)
-    rbox(ax, (25, 0.8), 50, 6.2, "角点排序 TL/TR/BR/BL → 输出四角（原图坐标）或转人工选点兜底",
-         fc="#E8F4F6", ec="#4F9DA6", fs=9.2)
+    rbox(ax, (25, 0.8), 50, 6.8, "角点排序 TL/TR/BR/BL → 输出四角（原图坐标）\n或转人工选点兜底",
+         fc="#E8F4F6", ec="#4F9DA6", fs=9.0)
     arrow(ax, (74, 10.0), (62.0, 7.3), color="#666666", lw=1.2)
     fig.tight_layout(pad=0.2)
     fig.savefig(out, bbox_inches="tight", facecolor="white")
@@ -168,7 +168,7 @@ def fig_samples(gt, root, out):
     scene_cn = {"normal": "正常光照", "shadow": "弱光 / 阴影", "clutter": "杂乱背景"}
     layout_cn = {"zh_paper": "中文论文页", "en_paper": "英文论文页", "note": "课堂笔记", "form": "实习证明", "table": "报销单"}
     smap = {s["id"]: s for s in gt["samples"]}
-    fig, axes = plt.subplots(3, 3, figsize=(7.0, 8.2))
+    fig, axes = plt.subplots(3, 3, figsize=(5.8, 6.79))
     for r, (sc, ids) in enumerate(picks):
         for c, sid in enumerate(ids):
             s = smap[sid]
@@ -195,7 +195,7 @@ def fig_intermediate(gt, root, out, sid="clutter_03"):
     resized, blurred, scale = prep["resized"], prep["blurred"], prep["scale"]
     edges, lo, hi = canny_edges(blurred, params.edges)
     r = process_image(img, params=params, return_intermediates=True)
-    fig, axes = plt.subplots(2, 3, figsize=(9.4, 8.0))
+    fig, axes = plt.subplots(2, 3, figsize=(7.6, 6.47))
     # (a) 原图 + 检测四角
     vis = cv2.cvtColor(img, cv2.COLOR_BGR2RGB).copy()
     corners = r.corners_original.astype(int)
@@ -233,7 +233,7 @@ def fig_shadow_compare(gt, root, out, sid="shadow_02"):
     params = ScanParams()
     r = process_image(img, params=params, return_intermediates=True)
     enh = enhance_document(r.warped, params.enhance)
-    fig, axes = plt.subplots(2, 3, figsize=(9.4, 8.0))
+    fig, axes = plt.subplots(2, 3, figsize=(7.6, 6.47))
     axes[0, 0].imshow(enh["gray"], cmap="gray", vmin=0, vmax=255); axes[0, 0].set_title("(a) 透视校正后灰度图（仍含阴影）", fontsize=8.5)
     axes[0, 1].imshow(enh["bg"], cmap="gray", vmin=0, vmax=255); axes[0, 1].set_title(f"(b) 大核闭运算背景估计 B（核={enh['kernel']}）", fontsize=8.5)
     axes[0, 2].imshow(enh["normalized"], cmap="gray", vmin=0, vmax=255); axes[0, 2].set_title("(c) 光照归一化图 I/B（阴影被压平）", fontsize=8.5)
@@ -261,13 +261,13 @@ def fig_corner_errors(results_dir, out):
         ax.scatter(xs, vals, s=26, color=COLORS[i], alpha=0.85, edgecolor="white", linewidth=0.6,
                    label=f"{ {'normal': '正常光照', 'shadow': '阴影', 'clutter': '杂乱背景'}[sc] }（n={len(vals)}）")
     ax.axhline(1.0, color="#B5504D", ls="--", lw=1.2)
-    ax.text(2.42, 1.02, "容差上限 1.0%·diag", color="#B5504D", fontsize=8, ha="right", va="bottom")
+    ax.text(0.01, 1.04, "容差上限 1.0%·diag", transform=ax.transAxes, color="#B5504D", fontsize=8, ha="left", va="bottom")
     ax.set_xticks(range(3)); ax.set_xticklabels(["正常光照", "弱光/阴影", "杂乱背景"])
     ax.set_ylabel("平均角点误差（%·对角线）")
     ax.set_ylim(0, 1.15)
     ax.grid(axis="y", ls=":", alpha=0.5)
-    ax.legend(fontsize=7.8, loc="upper left", frameon=False)
-    ax.set_title("50 张测试样本的平均角点定位误差（全部样本最大值为 0.10%）", fontsize=9.5)
+    ax.legend(fontsize=7.8, loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=3, frameon=False)
+    ax.set_title("50 张测试样本的平均角点定位误差\n（样本均值最大 0.10%，最差单点 0.18%）", fontsize=9.5)
     fig.tight_layout(pad=0.3)
     fig.savefig(out, bbox_inches="tight", facecolor="white")
     plt.close(fig)
@@ -386,14 +386,14 @@ def fig_sensitivity(results_dir, summary, out):
     for c in cs:
         axes[0].annotate(f"{s[f'C{c}_b31']:.1f}", (c, s[f"C{c}_b31"]), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=7.5)
     axes[0].set_xlabel("自适应阈值常数 C（blockSize=31）"); axes[0].set_ylabel("OCR 字符准确率（%）")
-    axes[0].set_xticks(cs); axes[0].grid(ls=":", alpha=0.5); axes[0].set_ylim(min(s[f"C{c}_b31"] for c in cs) - 3, max(s[f"C{c}_b31"] for c in cs) + 3)
+    axes[0].set_xticks(cs); axes[0].grid(ls=":", alpha=0.5); axes[0].set_ylim(0, 100)
     axes[0].set_title("(a) 常数 C 的影响", fontsize=9)
     bs = [21, 31, 41, 51]
     axes[1].plot(bs, [s[f"C15_b{b}"] for b in bs], "s-", color=COLORS[1], lw=1.8)
     for b in bs:
         axes[1].annotate(f"{s[f'C15_b{b}']:.1f}", (b, s[f"C15_b{b}"]), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=7.5)
     axes[1].set_xlabel("邻域块大小 blockSize（C=15）"); axes[1].set_ylabel("OCR 字符准确率（%）")
-    axes[1].set_xticks(bs); axes[1].grid(ls=":", alpha=0.5); axes[1].set_ylim(min(s[f"C15_b{b}"] for b in bs) - 3, max(s[f"C15_b{b}"] for b in bs) + 3)
+    axes[1].set_xticks(bs); axes[1].grid(ls=":", alpha=0.5); axes[1].set_ylim(0, 100)
     axes[1].set_title("(b) 邻域块大小的影响", fontsize=9)
     fig.tight_layout(pad=0.3)
     fig.savefig(out, bbox_inches="tight", facecolor="white")
