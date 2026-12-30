@@ -26,7 +26,7 @@ STUDENT_ID = "8207241825、8207241209"
 COLLEGE = "自动化学院"
 CLASS_NAME = "智能2402"
 DATE_CN = "2026 年 12 月"
-TEACHER = ""
+TEACHER = "郭璠"
 
 SONG = "宋体"
 HEI = "黑体"
