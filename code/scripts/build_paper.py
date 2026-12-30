@@ -20,8 +20,9 @@ from docx.shared import Cm, Pt, RGBColor
 
 TITLE_CN = "基于透视变换的文档图像矫正与增强"
 TITLE_EN = "Document Image Rectification and Enhancement Based on Perspective Transformation"
-AUTHOR = "李奕初"
-STUDENT_ID = "8207241825"
+AUTHOR = "李奕初、刘康龙"
+AUTHOR_MAIN = "李奕初"
+STUDENT_ID = "8207241825、8207241209"
 COLLEGE = "自动化学院"
 CLASS_NAME = "智能2402"
 DATE_CN = "2026 年 12 月"
@@ -377,7 +378,7 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     prepare_styles(doc)
     cp = doc.core_properties
     cp.author = AUTHOR
-    cp.last_modified_by = AUTHOR
+    cp.last_modified_by = AUTHOR_MAIN
     cp.title = TITLE_CN
     cp.subject = "图像处理与计算机视觉课程论文"
     cp.category = "课程论文"
