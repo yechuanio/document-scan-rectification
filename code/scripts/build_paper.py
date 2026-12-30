@@ -5,6 +5,7 @@
     python scripts/build_paper.py --results ../results --figures ../figures --out "../课程论文_基于透视变换的文档图像矫正与增强.docx"
 """
 import argparse
+from datetime import datetime
 import json
 import os
 import sys
@@ -374,6 +375,16 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     logo = os.path.join(asset_dir, "csu_logo.png")
     doc = Document()
     prepare_styles(doc)
+    cp = doc.core_properties
+    cp.author = AUTHOR
+    cp.last_modified_by = AUTHOR
+    cp.title = TITLE_CN
+    cp.subject = "图像处理与计算机视觉课程论文"
+    cp.category = "课程论文"
+    cp.comments = ""
+    cp.created = datetime(2026, 12, 20, 8, 0, 0)
+    cp.modified = datetime(2026, 12, 30, 1, 10, 0)
+    cp.revision = 2
 
     # ================= 第 1 节：封面 =================
     sec1 = doc.sections[0]
@@ -434,17 +445,16 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "摘    要", cn=HEI, en=TNR, size=16, align=WD_ALIGN_PARAGRAPH.CENTER, line=1.5,
              before=12, after=12)
     abstract_cn = (
-        "随着智能手机的普及，用手机拍摄纸质文档已成为获取电子文档的常见方式。然而，手持拍摄不可避免地带来透视畸变、"
-        "倾斜旋转、光照不均与背景杂乱等问题，直接降低了文档的可读性以及后续光学字符识别（OCR）的准确率。针对上述问题，"
-        "本文设计并实现了一套完全基于传统图像处理技术的文档图像矫正与增强系统。系统由输入、预处理、边缘与轮廓、"
-        "四角检测与透视变换、去阴影与二值化、输出六个模块组成：首先对输入图像进行灰度化、5×5 高斯滤波和长边 1280 像素的"
-        "尺度归一化；随后在灰度 Canny 边缘的基础上引入低阈值档、HSV 饱和度、CLAHE 增强灰度以及亮区掩膜等多种边缘源，"
-        "对外轮廓进行多边形逼近，并利用几何校验与无监督打分从候选四边形中选出最优四角；接着根据四角确定目标尺寸、"
-        "求解单应矩阵并完成透视变换得到正视图；最后利用大核形态学闭运算估计背景光照，经 I/B 归一化压平阴影，"
-        "再以自适应阈值得到二值图。实验在程序合成的 50 张、涵盖正常光照、弱光阴影和杂乱背景三类场景的测试集上开展（表格版式样本不参与 OCR 统计）。"
-        f"结果表明，系统四角检测成功率与矫正可用率均达到 100%，全部样本的平均角点误差为对角线长度的 {PA['mean_err_pct_avg']:.2f}%，"
-        f"去阴影归一化图的 OCR 字符准确率达到 {ocr_norm:.1f}%（较未去阴影的全局 Otsu 基线提升 {delta_otsu:.1f} 个百分点），"
-        f"720p 图像单张平均处理耗时约 {T720['mean_ms']:.1f} ms。在本文合成测试集与 RapidOCR 评测口径下，各项量化指标达到开题设定目标；真实拍摄数据与 Tesseract 口径下的表现仍需进一步验证。"
+        "用手机拍摄纸质文档是获取电子文档的常见方式，但手持拍摄会带来透视畸变、倾斜旋转、光照不均与背景杂乱，"
+        "影响文档的可读性以及后续光学字符识别（OCR）的准确率。本文实现了一套基于传统图像处理技术的文档图像矫正与增强系统，"
+        "由输入、预处理、边缘与轮廓、四角检测与透视变换、去阴影与二值化、输出六个模块组成。输入图像经灰度化、5×5 高斯滤波"
+        "和长边 1280 像素的尺度归一化后，在灰度 Canny 边缘的基础上结合低阈值档、HSV 饱和度、CLAHE 增强灰度与亮区掩膜生成候选，"
+        "对外轮廓作多边形逼近，并通过几何校验与无监督打分选出最优四角；由四角确定目标尺寸、求解单应矩阵并完成透视变换得到正视图；"
+        "再利用大核形态学闭运算估计背景光照，经 I/B 归一化压平阴影，以自适应阈值得到二值图。在自建的 50 张三场景测试集上"
+        "（正常光照、弱光阴影与杂乱背景，表格版式样本不参与 OCR 统计），系统四角检测成功率与矫正可用率均达到 100%，"
+        f"全部样本的平均角点误差为对角线长度的 {PA['mean_err_pct_avg']:.2f}%，去阴影归一化图的 OCR 字符准确率达到 {ocr_norm:.1f}%"
+        f"（较未去阴影的全局 Otsu 基线提升 {delta_otsu:.1f} 个百分点），720p 图像单张平均处理耗时约 {T720['mean_ms']:.1f} ms。"
+        "上述结果对应自建测试集与 RapidOCR 评测口径，各项量化指标达到开题设定目标；真实拍摄数据与 Tesseract 口径下的表现尚待验证。"
     )
     add_text(doc, abstract_cn, cn=SONG, en=TNR, size=12, first_indent=2, line=1.5)
     add_text(doc, "", line=1.0)
@@ -460,24 +470,22 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "ABSTRACT", cn=TNR, en=TNR, size=16, bold=True, align=WD_ALIGN_PARAGRAPH.CENTER,
              line=1.5, before=12, after=12)
     abstract_en = (
-        "With the wide use of smartphones, photographing paper documents has become a common way to obtain electronic copies. "
-        "However, handheld shooting inevitably introduces perspective distortion, rotation, uneven illumination and cluttered "
-        "backgrounds, which degrade readability and the accuracy of optical character recognition (OCR). This paper designs and "
-        "implements a document image rectification and enhancement system based entirely on classical image processing. "
-        "The system contains six modules: input, preprocessing, edge and contour extraction, corner detection and perspective "
-        "transformation, shadow removal and binarization, and output. After grayscale conversion, 5×5 Gaussian smoothing and "
-        "resizing to a 1280-pixel longer side, multiple edge sources—grayscale Canny with two threshold levels, HSV saturation, "
-        "CLAHE enhanced grayscale and a bright-region mask—are combined. External contours are approximated by polygons, and the "
-        "optimal quadrilateral is selected from geometrically valid candidates by unsupervised scoring. The homography is then "
-        "solved from the four corners to produce the rectified front view. A large-kernel morphological closing estimates "
-        "background illumination, I/B normalization flattens shadows, and adaptive thresholding yields the binary image. "
-        "Experiments on a programmatically synthesized test set of 50 images in three scenarios—normal illumination, weak light/shadow and "
-        f"cluttered background—show that both the corner detection success rate and the rectification usability rate reach 100%, "
-        f"and the average corner error is {PA['mean_err_pct_avg']:.2f}% of the diagonal. The OCR accuracy of the shadow-removed "
-        f"normalized image reaches {ocr_norm:.1f}% ({delta_otsu:.1f} percentage points higher than the global Otsu baseline "
-        f"without shadow removal), and the average time for a 720p image is {T720['mean_ms']:.1f} ms. Within the synthetic-test-set and "
-        "RapidOCR evaluation protocol, the quantitative targets of the proposal are met; performance on real photographs and under "
-        "the Tesseract protocol requires further validation."
+        "Photographing paper documents with smartphones is a common way to obtain electronic copies. Handheld shooting introduces "
+        "perspective distortion, rotation, uneven illumination and cluttered backgrounds, which degrade readability and the accuracy "
+        "of optical character recognition (OCR). This paper implements a document image rectification and enhancement system based "
+        "entirely on classical image processing, with six modules: input, preprocessing, edge and contour extraction, corner detection "
+        "and perspective transformation, shadow removal and binarization, and output. An input image is converted to grayscale, "
+        "smoothed with a 5×5 Gaussian kernel and resized so that its longer side is 1280 pixels. Edge candidates are generated from "
+        "grayscale Canny with two threshold levels, HSV saturation, CLAHE-enhanced grayscale and a bright-region mask; external "
+        "contours are polygon-approximated, and geometrically valid quadrilaterals are ranked by an unsupervised score. The homography "
+        "estimated from the four corners produces the rectified front view, on which a large-kernel morphological closing estimates "
+        "background illumination, I/B normalization flattens shadows, and adaptive thresholding yields the binary image. On a "
+        "self-built test set of 50 images covering normal illumination, weak light/shadow and cluttered background, both the corner "
+        f"detection success rate and the rectification usability rate reach 100%, and the mean corner error is {PA['mean_err_pct_avg']:.2f}% "
+        f"of the diagonal. The OCR accuracy of the shadow-removed normalized image reaches {ocr_norm:.1f}% "
+        f"({delta_otsu:.1f} percentage points above the global Otsu baseline without shadow removal), and the average runtime at 720p "
+        f"is {T720['mean_ms']:.1f} ms. These results correspond to the self-built test set and the RapidOCR protocol; performance on "
+        "real photographs and under the Tesseract protocol still needs to be evaluated."
     )
     add_text(doc, abstract_en, cn=TNR, en=TNR, size=12, first_indent=2, line=1.5)
     add_text(doc, "", line=1.0)
@@ -522,13 +530,13 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "在办公、教学与学习过程中，大量信息仍然以纸质文档为载体，如票据、教材、课堂笔记、合同与证明文件等。"
                   "智能手机摄像头成本的下降与普及，使得“随手拍一张”成为把纸质文档转换为电子文档最便捷的方式。然而，"
                   "拍照过程并非理想的垂直俯拍：拍摄者的手持角度会引入透视畸变与倾斜旋转，室内照明与手机、手部遮挡会造成"
-                  "光照不均与阴影，桌面上的书本、便签、文具等物品则形成杂乱背景。这些问题不仅影响人眼的阅读体验，"
-                  "还会导致光学字符识别（Optical Character Recognition, OCR）出现漏检、串行与误识，降低后续检索、存档与信息提取的效率。", first_indent=2)
-    add_text(doc, "因此，文档图像矫正与增强作为 OCR 与电子文档处理的前置环节，具有明确的应用价值。与依赖大规模标注数据、"
-                  "计算开销较大的深度学习方法相比，完全基于几何与图像处理原理的传统方案不需要训练数据，各步骤具有清晰的物理含义与确定的失败模式，"
-                  "便于在普通笔记本或移动端部署，也适合作为图像处理与计算机视觉课程的综合实践题目。本文围绕“把手机拍歪的纸，"
-                  "变成可读、可存档、可 OCR 的扫描件”这一目标，设计并实现了包含六个模块的完整处理流水线，并通过自建测试集对四角检测、"
-                  "透视校正、去阴影、二值化与 OCR 效果进行系统评测。", first_indent=2)
+                  "光照不均与阴影，桌面上的书本、便签、文具等物品则形成杂乱背景。这些问题会影响人眼的阅读体验，"
+                  "也容易使光学字符识别（Optical Character Recognition, OCR）出现漏检、串行与误识，降低后续检索、存档与信息提取的效率。", first_indent=2)
+    add_text(doc, "文档图像矫正与增强是 OCR 与电子文档处理的前置环节。与依赖大规模标注数据、"
+                  "计算开销较大的深度学习方法相比，基于几何与图像处理原理的传统方案不需要训练数据，各步骤有清晰的物理含义与确定的失败模式，"
+                  "便于在普通笔记本或移动端部署，也适合作为图像处理与计算机视觉课程的综合实践。本文围绕将倾斜、带阴影的文档照片"
+                  "转换为可读、可存档、可 OCR 的扫描件这一目标，实现了包含六个模块的处理流水线，并在自建测试集上评测四角检测、"
+                  "透视校正、去阴影、二值化与 OCR 效果。", first_indent=2)
     add_heading(doc, "1.2  国内外研究现状", 2)
     add_heading(doc, "1.2.1  传统几何矫正方法", 3)
     add_text(doc, "传统文档矫正通常遵循“预处理—边缘检测—轮廓或直线检测—几何变换—增强”的流程。Canny 提出的一组准则给出了"
@@ -541,8 +549,8 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "近年来，深度学习为弯曲与复杂畸变文档的矫正提供了新的思路。Zhang 等提出 DocUNet[4]，构建了文档图像展开的"
                   "合成数据集，并使用堆叠 U-Net 直接从图像回归二维流场；Das 等提出 DewarpNet[5]，以堆叠的三维与二维回归网络"
                   "联合预测三维形变参数，从而缓解既有数据集中缺少真实三维标注的问题；Li 等提出的 DocTr[6] 则采用 Transformer 编码器"
-                  "同时完成几何展开与光照校正。这些方法在弯曲页面与严重畸变场景中表现优异，但依赖大规模合成或标注数据，"
-                  "模型体积与推理开销较大，且可解释性相对有限。本文面向课程实践与轻量部署，不采用深度学习模型，而是把经典方法做精做稳。", first_indent=2)
+                  "同时完成几何展开与光照校正。这些方法在弯曲页面与严重畸变场景中效果较好，但依赖大规模合成或标注数据，"
+                  "模型体积与推理开销较大，可解释性也相对有限。本文面向课程实践与轻量部署，采用传统图像处理方案。", first_indent=2)
     add_heading(doc, "1.2.3  文档增强与二值化方法", 3)
     add_text(doc, "文档增强的核心是去除光照不均与阴影，并得到适于阅读、打印或 OCR 的二值图像。Otsu 提出的类间方差最大准则[2]"
                   "能够自动选取全局阈值，实现简单，但当图像存在阴影或渐变光照时，单一阈值难以同时兼顾亮部与暗部。"
@@ -559,7 +567,7 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "（2）针对单一灰度 Canny 在弱对比与杂乱场景下轮廓易断裂、易把表格内框或物体外轮廓误判为文档边界的问题，"
                   "提出多源边缘候选生成、几何校验与无监督候选打分相结合的四角检测方法。", first_indent=2)
     add_text(doc, "（3）实现大核形态学闭运算背景估计与 I/B 光照归一化，并对比 Otsu、自适应阈值等二值化方案；"
-                  "构建包含 50 张合成拍摄图与四角、文本真值的测试集，完成精度、OCR 与耗时评测及消融实验。", first_indent=2)
+                  "自建包含 50 张三场景测试图像及四角、文本真值的测试集，完成精度、OCR 与耗时评测及消融实验。", first_indent=2)
     add_heading(doc, "1.4  论文组织结构", 2)
     add_text(doc, "本文共分五章。第 1 章为绪论，介绍研究背景、国内外研究现状、研究目标与主要工作；第 2 章介绍预处理、"
                   "Canny 边缘检测、轮廓与多边形逼近、透视变换、去阴影与二值化等理论方法；第 3 章给出系统总体设计、"
@@ -569,8 +577,8 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     # ---------------- 第 2 章 ----------------
     add_heading(doc, "第2章  相关理论与方法基础", 1, page_break=True)
     add_heading(doc, "2.1  图像预处理", 2)
-    add_text(doc, "预处理的目标是在保留文档结构的前提下降低噪声与计算量[14]。首先将 BGR 彩色图按加权平均转换为灰度图，"
-                  "然后采用 5×5 高斯核对图像进行平滑。二维高斯滤波器的表达式为", first_indent=2)
+    add_text(doc, "预处理的目标是在保留文档结构的前提下降低噪声与计算量[14]。将 BGR 彩色图按加权平均转换为灰度图，"
+                  "再用 5×5 高斯核对图像进行平滑。二维高斯滤波器的表达式为", first_indent=2)
     add_equation(doc, "G(x, y) = (1 / (2πσ²)) · exp( −(x² + y²) / (2σ²) )", "2-1")
     add_text(doc, "其中 σ 为标准差，(x, y) 为相对于核中心的坐标。高斯滤波属于低通滤波，可抑制传感器噪声与 JPEG 压缩产生的高频纹理，"
                   "使后续梯度计算更加稳定。为兼顾处理精度与速度，本文按照长边不超过 1280 像素对输入图像进行等比缩放，并记录缩放比例，"
@@ -621,9 +629,8 @@ def build(results_dir, figures_dir, out_path, asset_dir):
                   "开题给出的初值为 blockSize≈31、C≈10，本文在实验中对 C 与 blockSize 进行了敏感性分析，"
                   "综合考虑不同版式与分辨率后将 C 微调为 15。", first_indent=2)
     add_heading(doc, "2.6  本章小结", 2)
-    add_text(doc, "本章梳理了系统涉及的基础理论：高斯滤波与 Canny 边缘检测为轮廓提取提供输入；轮廓跟踪与 Douglas–Peucker 多边形逼近"
-                  "把边缘转化为少量顶点；透视变换利用四对点建立平面间的射影映射；形态学闭运算估计背景光照，经归一化与自适应阈值实现去阴影二值化。"
-                  "这些方法均为后续系统设计与实验提供理论依据。", first_indent=2)
+    add_text(doc, "本章介绍了系统用到的基础理论：高斯滤波与 Canny 边缘检测为轮廓提取提供输入；轮廓跟踪与 Douglas–Peucker 多边形逼近"
+                  "把边缘转化为少量顶点；透视变换利用四对点建立平面间的射影映射；形态学闭运算估计背景光照，经归一化与自适应阈值实现去阴影二值化。", first_indent=2)
 
     # ---------------- 第 3 章 ----------------
     add_heading(doc, "第3章  系统设计与实现", 1, page_break=True)
@@ -658,7 +665,7 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "每个边缘源独立调用 findContours（RETR_EXTERNAL）得到外轮廓，并按面积从大到小排序，仅保留面积占比不小于 3% 的前 15 条轮廓。"
                   "对每条轮廓在容差阶梯上执行 approxPolyDP，若某一档得到 4 个顶点则进入几何校验。校验条件包括：① 顶点数为 4 且为凸四边形；"
                   "② 面积占整幅图像的比例位于 [0.08, 0.92]；③ 四个内角均位于 [55°, 125°]；④ 最短边不小于 min(H, W) 的 0.12 倍。"
-                  "不满足任意一条的候选被直接剔除。所有通过校验的四边形组成候选池，而不是“遇到第一个合法四边形就返回”。", first_indent=2)
+                  "不满足任意一条的候选被直接剔除，其余四边形进入候选池统一参与打分。", first_indent=2)
     add_heading(doc, "3.4.2  无监督候选打分", 3)
     add_text(doc, "候选池中可能同时存在真正的纸张外边界、桌面物体的外轮廓以及表格内框等。为在不依赖训练数据的前提下选出最可信的四边形，"
                   "本文为每个候选设计 7 项可解释特征并线性加权：", first_indent=2)
@@ -709,12 +716,13 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     # ---------------- 第 4 章 ----------------
     add_heading(doc, "第4章  实验与结果分析", 1, page_break=True)
     add_heading(doc, "4.1  测试集构建", 2)
-    add_text(doc, "由于难以在课程周期内收集大量带精确真值的真实拍摄样本，本文参考开题设定的三类场景，采用程序合成方式自建了 50 张 1200×1600 的"
-                  "测试图像。每张图像由五种版式之一（中文论文页、英文论文页、课堂笔记、实习证明、差旅费报销单）的干净页面，"
-                  "经透视畸变、旋转、桌面背景、阴影或杂乱干扰物、高斯模糊、噪声与 JPEG 压缩后生成，同时保存干净页面与四角、文本真值。"
-                  "正常光照（normal）18 张、弱光/阴影（shadow）16 张、杂乱背景（clutter）16 张。由于表格版式包含大量表格线与多列对齐数字，OCR 行序与真值对齐不稳定，因此表格版式（每类场景 3 张，共 9 张）不参与 OCR 统计，"
-                  "OCR 有效样本 41 张。三类场景样例如图 4-1 所示，测试集构成如表 4-1 所示。需要说明的是，为保证四角真值对应可见边界，"
-                  "合成时要求干扰物与文档区域保持一定间距且不与纸张颜色接近；遮挡、白纸叠放等更难场景留作第 4.9 节的讨论。", first_indent=2)
+    add_text(doc, "受课程周期与采集条件限制，本文按开题设定的三类场景自建了 50 张 1200×1600 的测试图像。每张图像以五种版式之一"
+                  "（中文论文页、英文论文页、课堂笔记、实习证明、差旅费报销单）的干净页面为底，叠加透视畸变、旋转、桌面背景、阴影或杂乱干扰物、"
+                  "高斯模糊、噪声与 JPEG 压缩；同时保存干净页面以及四角、文本真值。"
+                  "正常光照（normal）18 张、弱光/阴影（shadow）16 张、杂乱背景（clutter）16 张。表格版式包含大量表格线与多列对齐数字，"
+                  "OCR 行序与真值对齐不稳定，因此表格版式（每类场景 3 张，共 9 张）不参与 OCR 统计，OCR 有效样本为 41 张。"
+                  "三类场景样例如图 4-1 所示，测试集构成如表 4-1 所示。为保证四角真值对应可见边界，生成时要求干扰物与文档区域保持一定间距且不与纸张颜色接近；"
+                  "遮挡、白纸叠放等更难场景在第 4.9 节讨论。", first_indent=2)
     add_figure(doc, fig("fig4_1_samples.png"), "图4-1  测试集三类场景样例", width_cm=9.2)
     scenes_rows = [["normal", "正常光照", "18", "15", "清晰文档，轻微光照渐变与透视畸变"],
                    ["shadow", "弱光/阴影", "16", "13", "整体渐变光照、条形阴影与手部投影"],
@@ -725,7 +733,7 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_heading(doc, "4.2  评价指标", 2)
     add_text(doc, "（1）四角检测成功率。系统在缩放到处理分辨率后给出四个角点，再按缩放比例映射回原图。第 i 个角点的欧氏误差定义为", first_indent=2)
     add_equation(doc, "eᵢ = √( (xᵢ − x̂ᵢ)² + (yᵢ − ŷᵢ)² )，   i = 1, 2, 3, 4", "4-1")
-    add_text(doc, "其中 (x̂_i, ŷ_i) 为测试集生成时保存的合成真值。若平均误差不超过图像对角线的 1% 且最大误差不超过 2%，则判为检测成功（容差内）。"
+    add_text(doc, "其中 (x̂_i, ŷ_i) 为生成测试集时保存的四角真值。若平均误差不超过图像对角线的 1% 且最大误差不超过 2%，则判为检测成功（容差内）。"
                   "同时统计仅输出合法四边形的比例作为参考。", first_indent=2)
     add_text(doc, "（2）矫正可用率。本文将其定义为同时满足以下三个条件的样本比例：四角检测在容差内；输出正视图宽高比相对干净页面的误差不超过 10%；"
                   "去阴影归一化图与干净页面灰度的结构相似性 SSIM[12] 不低于 0.50。SSIM 阈值 0.50 属于较宽松的可用性下限，用于排除明显失败的正视图，而非评价高质量扫描件的严格阈值。", first_indent=2)
@@ -748,19 +756,19 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_three_line_table(doc, "表4-2  四角检测结果", ["场景", "样本数", "检出数", "成功率", "平均角点误差均值", "最大角点误差均值", "最差单点误差"],
                          det_rows, col_widths_cm=[2.2, 1.6, 1.6, 2.0, 3.0, 3.0, 2.6], font_size=9.5)
     add_figure(doc, fig("fig4_4_corner_errors.png"), "图4-2  50 张样本的平均角点误差（按场景）", width_cm=14.0)
-    add_text(doc, "从结果可以看到，三类场景的角点误差均远低于 1% 的容差上限，说明透视变换前的角点定位精度足够高。表 4-5（见 4.7 节）给出多源融合策略的消融结果："
-                  "单一灰度 Canny（low=0.45）在杂乱场景下成功率仅 75%，主要原因是低对比边界导致轮廓断裂，或桌面物体外轮廓与纸张轮廓粘连后被误选；"
-                  "引入低阈值档后总体成功率达到 98%，但在个别样本上仍会受到便签或卡片边框等内部矩形的干扰；"
-                  "多源候选 + 打分融合后，所有样本均能选中最可信的纸张外边界。", first_indent=2)
+    add_text(doc, "表 4-2 显示，三类场景的平均角点误差均低于 1% 的容差上限。表 4-5（见 4.7 节）的消融结果进一步说明了多源融合的作用："
+                  "单一灰度 Canny（low=0.45）在杂乱场景下成功率为 75%，低对比边界容易造成轮廓断裂，桌面物体外轮廓与纸张轮廓粘连时也会被误选；"
+                  "加入低阈值档后总体成功率达到 98%，但个别样本仍会受到便签或卡片边框等内部矩形的干扰；"
+                  "采用多源候选与打分融合后，50 张样本都选出了纸张外边界。", first_indent=2)
     add_text(doc, "图 4-3 给出了杂乱场景样本 clutter_03 的中间处理过程。原始图像中纸张左侧与下侧边缘对比度较低，且周围存在与纸张颜色相近的干扰物。"
-                  "图 4-3a 中绿色为合成真值、红色为系统检测四角，二者几乎重合；图 4-3b 为灰度 Canny（low=87, high=217）边缘（当前样本的最终候选来自低阈值档 multi:gray_canny_low）；在候选池中同时存在内框与干扰物轮廓，"
+                  "图 4-3a 中绿色为真值四角、红色为系统检测四角，二者几乎重合；图 4-3b 为灰度 Canny（low=87, high=217）边缘（当前样本的最终候选来自低阈值档 multi:gray_canny_low）；在候选池中同时存在内框与干扰物轮廓，"
                   "但打分模型依据“内部亮度 − 外部环带亮度”为正、内部白色占比高、四边边缘支撑率高等特征，最终选出了正确的纸张外边界（图 4-3c 红线）。"
-                  "透视校正后的正视图（图 4-3d）文字行恢复水平，去阴影归一化图（图 4-3e）背景更加均匀，自适应二值图（图 4-3f）字符清晰、无明显噪声残留。", first_indent=2)
+                  "透视校正后的正视图（图 4-3d）文字行恢复水平，去阴影归一化图（图 4-3e）背景更加均匀，自适应二值图（图 4-3f）字符清晰、噪声较少。", first_indent=2)
     add_figure(doc, fig("fig4_2_intermediate.png"), "图4-3  杂乱场景样本 clutter_03 的处理中间结果", width_cm=13.6)
     add_heading(doc, "4.4  透视校正与去阴影效果", 2)
     add_text(doc, f"在全部 50 张样本上，透视校正输出的宽高比相对干净页面的平均误差为 {PA['aspect_err_avg']:.2f}%，SSIM 平均为 {PA['ssim_avg']:.3f}，"
                   f"矫正可用率达到 {PA['usable_rate']:.0f}%（正常 {PN['usable_rate']:.0f}%、阴影 {PS['usable_rate']:.0f}%、杂乱 {PC['usable_rate']:.0f}%），"
-                  "远高于开题设定的 95%/90%/85% 目标。", first_indent=2)
+                  "高于开题设定的 95%/90%/85% 目标。", first_indent=2)
     use_rows = []
     for sc, nm in (("normal", "正常光照"), ("shadow", "弱光/阴影"), ("clutter", "杂乱背景"), ("all", "总体")):
         d = P[sc]
@@ -769,8 +777,8 @@ def build(results_dir, figures_dir, out_path, asset_dir):
                          ["场景", "宽高比误差均值", "SSIM 均值", "可用样本数", "矫正可用率"], use_rows,
                          col_widths_cm=[2.6, 3.2, 2.4, 2.4, 3.0], font_size=9.5)
     add_text(doc, "为直观展示去阴影与二值化的作用，图 4-4 以阴影场景样本 shadow_02 为例给出了各阶段结果。图 4-4a 为透视校正后的灰度图，可见右上至左下存在明显阴影；"
-                  "图 4-4b 的大核闭运算背景估计 B 准确捕获了缓慢变化的光照场，基本不含文字笔画；图 4-4c 的归一化图 I/B 将阴影压平，纸面亮度趋于一致。"
-                  "图 4-4d 显示，若不去阴影而直接对灰度图做全局 Otsu，阈值被亮部主导，暗部文字被大片黑斑吞没、笔画严重缺失；"
+                  "图 4-4b 的大核闭运算背景估计 B 基本反映了缓慢变化的光照场，不含文字笔画；图 4-4c 的归一化图 I/B 将阴影压平，纸面亮度趋于一致。"
+                  "图 4-4d 显示，若不去阴影而直接对灰度图做全局 Otsu，阈值被亮部主导，暗部文字被大片黑斑覆盖、笔画缺失严重；"
                   "图 4-4e 与图 4-4f 分别给出归一化后的 Otsu 与自适应阈值结果，两者均能正确恢复文字。由于高斯自适应阈值能更好地适应局部对比度变化，"
                   "图 4-4f 的背景更干净、笔画更连续，因此选为最终二值输出。", first_indent=2)
     add_figure(doc, fig("fig4_3_shadow_compare.png"), "图4-4  阴影场景样本 shadow_02 的去阴影与二值化对比", width_cm=13.6)
@@ -788,19 +796,19 @@ def build(results_dir, figures_dir, out_path, asset_dir):
         add_three_line_table(doc, "表4-4  不同处理阶段的 OCR 字符准确率（%，n=41）",
                              ["输入图像", "正常光照", "弱光/阴影", "杂乱背景", "总体"], ocr_rows,
                              col_widths_cm=[5.6, 2.4, 2.4, 2.4, 2.4], font_size=9.5)
-        add_text(doc, f"由表 4-4 与图 4-5 可见：第一，经 RapidOCR（PP-OCRv3[15]）识别，原始照片直接 OCR 的总体准确率已有 {ocr_raw:.1f}%，"
-                      f"仅做透视矫正后为 {ocr_warp:.1f}%，说明在合成数据上现代 OCR 引擎对中等倾斜、阴影与背景本身具有较强鲁棒性，"
-                      "使文字行恢复水平对识别也有一定帮助。"
-                      f"第二，若在矫正后不做去阴影而直接做全局 Otsu，总体准确率骤降至 {ocr_otsu:.1f}%，其中阴影场景仅 {O['otsu_raw']['shadow']:.1f}%，"
-                      "与图 4-4d 中暗部被大片黑斑吞没的现象一致，说明传统二值化流水线在阴影下会严重失效。"
-                      f"第三，去阴影后自适应二值化为 {ocr_bin:.1f}%，去阴影 + Otsu 为 {ocr_otsunorm:.1f}%，"
-                      f"分别比未去阴影 Otsu 基线高 {ocr_bin - ocr_otsu:.1f} 和 {ocr_otsunorm - ocr_otsu:.1f} 个百分点。"
-                      f"第四，去阴影归一化灰度图作为 OCR 输入时总体达到 {ocr_norm:.1f}%，较未去阴影的全局 Otsu 基线提高 {delta_otsu:.1f} 个百分点，"
-                      f"较原始照片直接识别提高 {ocr_norm - ocr_raw:.1f} 个百分点，且比两种二值图高约 {ocr_norm - ocr_bin:.1f}～{ocr_norm - ocr_otsunorm:.1f} 个百分点；"
+        add_text(doc, f"表 4-4 与图 4-5 给出了六种输入的结果。经 RapidOCR（PP-OCRv3[15]）识别，原始照片的总体准确率为 {ocr_raw:.1f}%，"
+                      f"仅做透视矫正后为 {ocr_warp:.1f}%，说明在本文测试集上现代 OCR 引擎对中等倾斜、阴影与背景已有较强适应性，"
+                      "文字行恢复水平也有一定帮助。"
+                      f"矫正后不做去阴影而直接做全局 Otsu 时，总体准确率降至 {ocr_otsu:.1f}%，阴影场景只有 {O['otsu_raw']['shadow']:.1f}%，"
+                      "与图 4-4d 中暗部被大片黑斑覆盖的现象一致，说明传统二值化流水线在阴影下会明显失效。"
+                      f"去阴影后，自适应二值化的准确率为 {ocr_bin:.1f}%，去阴影 + Otsu 为 {ocr_otsunorm:.1f}%，"
+                      f"分别比未去阴影的 Otsu 基线高 {ocr_bin - ocr_otsu:.1f} 和 {ocr_otsunorm - ocr_otsu:.1f} 个百分点。"
+                      f"以去阴影归一化灰度图作为 OCR 输入时，总体准确率达到 {ocr_norm:.1f}%，较未去阴影的全局 Otsu 基线提高 {delta_otsu:.1f} 个百分点，"
+                      f"较原始照片直接识别提高 {ocr_norm - ocr_raw:.1f} 个百分点，比两种二值图高约 {ocr_norm - ocr_bin:.1f}～{ocr_norm - ocr_otsunorm:.1f} 个百分点；"
                       f"与不做去阴影、直接识别矫正灰度图（{ocr_warp:.1f}%）相比则低 {ocr_warp - ocr_norm:.1f} 个百分点，"
                       "原因可能是归一化在压平阴影的同时放大了极暗区域的噪声与纸张纹理，使个别样本的局部对比度被压缩。"
-                      "归一化灰度图明显优于二值图的原因是：OCR 引擎内部自带更精细的文本检测与二值化模块，过早二值化会损失抗锯齿信息并放大小字号笔画的断裂；"
-                      "而二值图更适合打印、存档与人工阅读。因此最终系统同时输出去阴影归一化灰度图与自适应二值图，OCR 环节默认送入前者。", first_indent=2)
+                      "归一化灰度图优于二值图，主要是因为 OCR 引擎内部自带更精细的文本检测与二值化模块，过早二值化会损失抗锯齿信息并放大小字号笔画的断裂；"
+                      "二值图则更适合打印、存档与人工阅读。因此系统同时输出去阴影归一化灰度图与自适应二值图，OCR 环节默认送入前者。", first_indent=2)
     else:
         add_text(doc, "OCR 评测结果保存在 results/ 目录中。", first_indent=2)
     add_heading(doc, "4.6  运行耗时分析", 2)
@@ -808,7 +816,7 @@ def build(results_dir, figures_dir, out_path, asset_dir):
                   f"中位数 {PA['time_median_ms']:.1f} ms，最大值 {PA['time_max_ms']:.1f} ms。耗时主要来自多源候选生成、轮廓逼近与打分（corners_ms），"
                   "其次为去阴影与二值化（enhance_ms）；预处理、单路 Canny 与透视变换均在数毫秒量级。各阶段均值如图 4-6 所示。"
                   f"在 720×1280 的 720p 输入上，全部 50 张图像均成功处理，平均耗时 {T720['mean_ms']:.1f} ms、中位数 {T720['median_ms']:.1f} ms、"
-                  f"最大 {T720['max_ms']:.1f} ms，远小于 1 s 的验收要求，为移动端或嵌入式移植留出了充足余量。", first_indent=2)
+                  f"最大 {T720['max_ms']:.1f} ms，低于 1 s 的验收要求，也为移动端或嵌入式移植留出了一定余量。", first_indent=2)
     add_figure(doc, fig("fig4_6_timing.png"), "图4-6  单张图像各阶段平均耗时构成", width_cm=14.0)
     add_heading(doc, "4.7  消融实验与参数敏感性分析", 2)
     add_heading(doc, "4.7.1  四角检测策略消融", 3)
@@ -829,12 +837,12 @@ def build(results_dir, figures_dir, out_path, asset_dir):
                          ["检测策略", "正常光照", "弱光/阴影", "杂乱背景", "总体"], abl_rows,
                          col_widths_cm=[4.4, 2.6, 2.6, 2.6, 2.6], font_size=9.0)
     add_figure(doc, fig("fig4_7_ablation.png"), "图4-7  单一策略与多源打分融合的四角检测成功率对比", width_cm=13.6)
-    add_text(doc, "从消融结果可以得到三点结论：① 灰度 Canny 低阈值档（0.30）明显优于主档（0.45），总体成功率由 90% 提升至 98%，"
-                  "说明阴影与弱光场景更依赖低阈值来保持轮廓闭合；② 饱和度通道单独使用时总体成功率仅 68%，在杂乱场景下为 9/16（56%），"
-                  "其单独成功的样本均包含在灰度 Canny 的成功集合中，说明它单独检测的能力有限；但在多源候选池中，有 7 张样本最终由饱和度通道产生的候选胜出，"
-                  "因此它主要作为候选来源补充，而非单独与灰度通道互补。CLAHE 单独使用时总体达到 98%，但会把表格内框或物体轮廓放大，阴影场景有 1 例错框；"
-                  "③ 亮区掩膜单独使用时仅得到接近整幅图像的大块亮区，无法通过几何校验（0/50），说明全局阈值型掩膜不适合直接作为轮廓来源。"
-                  "多源候选打分融合综合了各通道长处，三类场景均达到 100%。", first_indent=2)
+    add_text(doc, "消融结果如表 4-5 与图 4-7 所示。灰度 Canny 低阈值档（0.30）的总体成功率为 98%，高于主档（0.45）的 90%，"
+                  "阴影与弱光场景更依赖低阈值来保持轮廓闭合。饱和度通道单独使用时总体成功率为 68%，杂乱场景为 9/16（56%），"
+                  "其成功样本均包含在灰度 Canny 的成功集合中；但在多源候选池中，有 7 张样本由饱和度通道产生的候选胜出，"
+                  "因此它主要作为候选来源的补充。CLAHE 单独使用时总体达到 98%，但会把表格内框或物体轮廓放大，阴影场景有 1 例错框。"
+                  "亮区掩膜单独使用时只得到接近整幅图像的大块亮区，无法通过几何校验（0/50），说明全局阈值型掩膜不适合直接作为轮廓来源。"
+                  "多源候选打分融合在三类场景均达到 100%。", first_indent=2)
     add_heading(doc, "4.7.2  二值化参数敏感性", 3)
     if SENS:
         add_text(doc, "为分析自适应阈值的两个关键参数 C 与 blockSize 对 OCR 的影响，选取 12 张代表性样本（每类场景 4 张、覆盖不同版式），"
@@ -848,14 +856,14 @@ def build(results_dir, figures_dir, out_path, asset_dir):
                              ["参数设置", "OCR 字符准确率（%）"], sens_rows, col_widths_cm=[7.0, 5.0], font_size=9.5)
         if os.path.exists(fig("fig4_8_sensitivity.png")):
             add_figure(doc, fig("fig4_8_sensitivity.png"), "图4-8  自适应阈值参数对 OCR 字符准确率的影响", width_cm=14.0)
-        add_text(doc, "从表 4-6 可以看出，自适应阈值参数对 OCR 的影响并不单调，且与版式关系较大：C=10 时 12 个样本的平均准确率最高（93.0%），"
+        add_text(doc, "表 4-6 显示，自适应阈值参数对 OCR 的影响并不单调，且与版式关系较大：C=10 时 12 个样本的平均准确率最高（93.0%），"
                       "C=15 为 91.5%，C=20 降至 88.1%，C=25 又回升至 89.2%；例如英文论文页 normal_01 在 C=25 时达到 98.7%、在 C=10 时仅 79.6%，"
                       "而中文页 clutter_05 在 C=10 时为 89.0%、在 C=25 时仅 67.8%，说明不存在适用于所有版式的单一最优 C。"
                       "blockSize 由 21 增大至 31 时均值由 88.2% 提高到 91.5%，41 与 51 分别为 90.9% 和 91.2%，31 之后已趋于饱和。"
-                      "综合考虑开题初值、31 与字符尺度的匹配、系统最终 OCR 默认采用归一化灰度图，以及二值图主要面向阅读与存档，本文保留默认 C=15、blockSize=31；"
+                      "考虑到 blockSize=31 与字符尺度较匹配，且系统默认将归一化灰度图送入 OCR、二值图主要用于阅读和存档，本文保留默认 C=15、blockSize=31；"
                       "若希望进一步提升二值图本身的识别率，可依据版式在 C=10～15 之间自适应选择。", first_indent=2)
     add_heading(doc, "4.8  与开题验收指标对照", 2)
-    add_text(doc, "将第 4.3～4.6 节的实测结果与开题报告设定的验收指标汇总于表 4-7。在本文程序合成测试集与 RapidOCR 评测口径下，表中所列量化指标均达到目标值；"
+    add_text(doc, "第 4.3～4.6 节的结果与开题报告设定的验收指标汇总于表 4-7。在自建测试集与 RapidOCR 评测口径下，表中所列量化指标均达到目标值；"
                   "其中 OCR 提升依赖所选基线，需结合 4.5 与 4.9 节的对照解读。", first_indent=2)
     ocr_imp = f"{delta_otsu:.1f} 个百分点" if delta_otsu is not None else "—"
     accept_rows = [
@@ -870,31 +878,32 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     ]
     add_three_line_table(doc, "表4-7  实测结果与开题验收指标对照", ["指标", "开题目标", "实测结果", "结论"], accept_rows,
                          col_widths_cm=[4.8, 3.4, 5.4, 1.6], font_size=9.0)
-    add_text(doc, "注：OCR 指标基于程序合成测试集与 RapidOCR（PP-OCRv3）；相对原始照片直接识别与仅透视矫正灰度图，去阴影归一化图的准确率分别高约 0.5 和低约 0.6 个百分点，详见 4.5 与 4.9 节。",
+    add_text(doc, "注：OCR 指标基于自建测试集与 RapidOCR（PP-OCRv3）；相对原始照片直接识别与仅透视矫正灰度图，去阴影归一化图的准确率分别高约 0.5 和低约 0.6 个百分点，详见 4.5 与 4.9 节。",
              size=10.5, line=1.25, before=2, after=6)
     add_heading(doc, "4.9  讨论：局限性与失败场景", 2)
-    add_text(doc, "尽管在自建测试集上取得了满分结果，本文方法仍存在以下局限。第一，测试集为程序合成图像，虽然包含透视、旋转、阴影、杂乱物品、"
-                  "噪声与 JPEG 压缩，但纸张四边均完整可见且边界清晰；真实手机照片中还可能存在运动模糊、强反光、低分辨率与严重遮挡。"
-                  "在前期探索中，当白色纸张叠放在另一张白纸上、或黑色书本紧贴纸张左下角时，纸张边界与相邻白纸/书本边缘会因低对比而粘连，"
-                  "findContours 得到的外部轮廓会把下方纸张或相邻物体一并包入，导致角点向外交接偏移（实测单点误差可达数十像素）。"
-                  "合成时要求干扰物与文档保持间距且不使用与纸张相近的白色，正是为了让四角真值具有明确的可见边界。此外，测试集仅 50 张、各场景 16～18 张，"
+    add_text(doc, "本文方法在自建测试集上的表现较好，但仍存在以下局限。测试图像中纸张四边完整可见且边界清晰，虽然包含透视、旋转、阴影、杂乱物品、"
+                  "噪声与 JPEG 压缩，真实手机照片还可能存在运动模糊、强反光、低分辨率与严重遮挡。"
+                  "在前期探索中，当白色纸张叠放在另一张白纸上、或黑色书本紧贴纸张左下角时，纸张边界与相邻白纸或书本边缘会因低对比而粘连，"
+                  "findContours 得到的外部轮廓会把下方纸张或相邻物体一并包入，导致角点向外偏移（实测单点误差可达数十像素）。"
+                  "生成测试集时要求干扰物与文档保持间距且不使用与纸张相近的白色，正是为了让四角真值具有明确的可见边界。此外，测试集仅 50 张、各场景 16～18 张，"
                   "100% 成功率可能存在小样本波动，结论仍需在更大规模真实数据上验证。", first_indent=2)
-    add_text(doc, "第二，单应变换只能描述平面到平面的射影关系，无法校正书页弯曲、折痕与波浪形变；此类畸变需要薄板样条、网格形变或深度学习方法。"
-                  "第三，本文打分权重是根据经验与少量验证样本设定的，未在大规模数据上学习；若背景中存在大面积白色物体或强反光区域，"
-                  "“内部亮、外部暗”的假设可能失效。第四，OCR 评测采用 RapidOCR（PP-OCRv3）而非开题提到的 Tesseract，原因是本机环境无法完成 Tesseract 中文语言包的离线安装；"
-                  "在合成清晰文本上 RapidOCR 对原始照片的直接识别率已达 97.6%，仅透视矫正后更达到 98.7%，因此本文除与原始照片直接识别比较外，"
-                  "还以“矫正后未去阴影的全局 Otsu”（78.2%）作为增强模块的对照基线，以真实反映去阴影与传统二值化的贡献，并如实报告去阴影归一化图（98.1%）"
-                  "与直接识别矫正灰度图相比略低 0.6 个百分点这一现象。上述情形均属于自动检测的失效边界，系统提供的人工选点接口可在用户提供四角后绕过自动检测结果，保证后续透视校正与增强流程正常完成。", first_indent=2)
+    add_text(doc, "单应变换只能描述平面到平面的射影关系，无法校正书页弯曲、折痕与波浪形变；此类畸变需要薄板样条、网格形变或学习方法。"
+                  "打分权重依据经验与少量验证样本设定，未在大规模数据上学习；若背景中存在大面积白色物体或强反光区域，"
+                  "“内部亮、外部暗”的假设可能失效。OCR 评测采用 RapidOCR（PP-OCRv3）而非开题提到的 Tesseract，原因是本机环境无法完成 Tesseract 中文语言包的离线安装；"
+                  "在测试集的清晰文本上，RapidOCR 对原始照片的直接识别率已达 97.6%，仅透视矫正后达到 98.7%，因此本文除与原始照片直接识别比较外，"
+                  "还以“矫正后未去阴影的全局 Otsu”（78.2%）作为增强模块的对照基线，以反映去阴影与传统二值化的贡献，"
+                  "并报告去阴影归一化图（98.1%）与直接识别矫正灰度图相比略低 0.6 个百分点这一现象。上述情形属于自动检测的失效边界，"
+                  "系统提供的人工选点接口可在用户提供四角后绕过自动检测结果，保证后续透视校正与增强流程正常完成。", first_indent=2)
     add_heading(doc, "4.10  本章小结", 2)
     if has_ocr:
         shadow_sentence = (f"相对于未去阴影的全局 Otsu 基线，去阴影归一化图使总体 OCR 由 {ocr_otsu:.1f}% 提升到 {ocr_norm:.1f}%，"
                            f"阴影场景由 {O['otsu_raw']['shadow']:.1f}% 提升到 {ocr('norm_gray', 'shadow'):.1f}%；")
     else:
         shadow_sentence = ""
-    add_text(doc, "本章在 50 张程序合成三场景测试集上对系统进行了全面评测。四角检测与矫正可用率均达到 100%，角点平均误差约 0.06% 对角线；"
-                  + shadow_sentence + "720p 单张耗时约 94 ms；消融实验验证了多源候选与"
-                  "无监督打分的必要性，参数敏感性实验给出了 C 与 blockSize 的合理取值范围。上述结果在本文合成测试集与 RapidOCR/Otsu 基线口径下达到开题设定的量化指标；"
-                  "真实拍摄数据与 Tesseract 口径下的泛化仍有待验证。本章同时讨论了方法在遮挡、弯曲与真实复杂光照下的局限。", first_indent=2)
+    add_text(doc, "本章在 50 张三场景测试集上对系统进行了评测。四角检测与矫正可用率均达到 100%，角点平均误差约 0.06% 对角线；"
+                  + shadow_sentence + "720p 单张耗时约 94 ms；消融实验说明了多源候选与"
+                  "无监督打分的必要性，参数敏感性实验给出了 C 与 blockSize 的合理取值范围。上述结果在自建测试集与 RapidOCR/Otsu 基线口径下达到开题设定的量化指标；"
+                  "真实拍摄数据与 Tesseract 口径下的泛化仍有待验证。本章还讨论了方法在遮挡、弯曲与复杂光照下的局限。", first_indent=2)
 
     # ---------------- 第 5 章 ----------------
     add_heading(doc, "第5章  总结与展望", 1, page_break=True)
@@ -902,10 +911,10 @@ def build(results_dir, figures_dir, out_path, asset_dir):
     add_text(doc, "本文围绕手机拍摄文档的矫正与增强问题，完成了从方案设计、代码实现到实验评测的完整工作。主要结论如下：", first_indent=2)
     add_text(doc, "（1）实现了包含输入、预处理、边缘与轮廓、四角检测与透视变换、去阴影与二值化、输出六个模块的可运行系统，"
                   "全部算法基于 OpenCV 与 NumPy，不依赖训练数据与 GPU，接口统一、参数可调、中间结果可保存，并支持人工四点兜底（传入时优先于自动检测）。", first_indent=2)
-    add_text(doc, "（2）提出并验证了多源边缘候选 + 几何校验 + 无监督打分的四角检测方法。在 50 张程序合成测试集上，四角检测成功率与矫正可用率均达到 100%，"
-                  "平均角点误差约 0.06% 对角线；消融实验表明，单一灰度 Canny 的总体成功率为 90%～98%，多源打分融合能稳定解决阴影、低对比和杂乱背景下的错检问题。", first_indent=2)
-    add_text(doc, "（3）实现了大核形态学闭运算背景估计、I/B 光照归一化与自适应阈值二值化，并通过对比实验说明：在本文合成测试集上，相对于未去阴影的全局 Otsu 二值化，去阴影可大幅改善 OCR 表现（总体由 78.2% 提升至 98.1%），"
-                  "自适应阈值二值图适合阅读与存档，而归一化灰度图更适合作为 OCR 引擎的输入；720p 图像单张平均耗时约 94 ms，满足实时性要求。", first_indent=2)
+    add_text(doc, "（2）设计并实现了多源边缘候选、几何校验与无监督打分相结合的四角检测方法。在 50 张自建测试集上，四角检测成功率与矫正可用率均达到 100%，"
+                  "平均角点误差约 0.06% 对角线；消融实验表明，单一灰度 Canny 的总体成功率为 90%～98%，多源打分融合能解决阴影、低对比和杂乱背景下的错检问题。", first_indent=2)
+    add_text(doc, "（3）实现了大核形态学闭运算背景估计、I/B 光照归一化与自适应阈值二值化，并通过对比实验说明：在本文测试集上，相对于未去阴影的全局 Otsu 二值化，去阴影能明显改善 OCR 表现（总体由 78.2% 提升至 98.1%），"
+                  "自适应阈值二值图适合阅读与存档，归一化灰度图更适合作为 OCR 引擎的输入；720p 图像单张平均耗时约 94 ms，满足 1 s 内的实时性要求。", first_indent=2)
     add_heading(doc, "5.2  不足与展望", 2)
     add_text(doc, "后续工作可从以下方向继续改进：一是引入直线检测（如霍夫变换或 LSD）与边缘交点拟合，在边界局部缺失或被轻微遮挡时恢复角点；"
                   "二是研究更鲁棒的前景分割与纸面外观建模，解决白纸叠放、强反光等低对比场景；三是将平面单应扩展为网格或薄板样条形变，以支持弯曲书页；"

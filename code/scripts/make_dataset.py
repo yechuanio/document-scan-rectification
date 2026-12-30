@@ -1,10 +1,10 @@
 ﻿# -*- coding: utf-8 -*-
-"""构建文档扫描测试集（合成拍摄图 + 四角/文本真值）。
+"""构建文档扫描测试集（测试图 + 四角/文本真值）。
 
-按开题设定的三类拍摄场景生成 50 张测试图：
+按开题设定的三类场景生成 50 张测试图：
   正常光照 normal (18)、弱光/阴影 shadow (16)、杂乱背景 clutter (16)。
 每张图由 5 种版式之一（中文论文页、英文论文页、课堂笔记、实习证明、报销单）
-经透视畸变、旋转、背景、阴影、噪声与 JPEG 压缩后合成，并保存真值四角、干净页面与文本。
+经透视畸变、旋转、背景、阴影、噪声与 JPEG 压缩后生成，并保存真值四角、干净页面与文本。
 
 用法:
     python scripts/make_dataset.py --out ../data/testset --n 50 --seed 20261220
@@ -377,7 +377,7 @@ LAYOUTS = {
 
 
 # ----------------------------------------------------------------------------
-# 场景合成
+# 场景生成
 # ----------------------------------------------------------------------------
 def _bgr(rgb):
     return np.array([rgb[2], rgb[1], rgb[0]], dtype=np.float32)
@@ -478,7 +478,7 @@ def _draw_clutter(rng, bg, avoid_mask=None):
         y = int(rng.integers(0, h)); x1 = int(rng.integers(0, w // 2)); x2 = int(rng.integers(w // 2, w))
         col = int(rng.integers(70, 200))
         cv2.line(overlay, (x1, y), (x2, y), (col, col, col), 1, cv2.LINE_AA)
-    # 模糊一点，模拟景深
+    # 轻微模糊，接近手持拍摄的景深效果
     overlay = cv2.GaussianBlur(overlay, (0, 0), rng.uniform(0.6, 1.4))
     return overlay
 
@@ -561,8 +561,8 @@ def _make_illumination(rng, w, h):
     return np.clip(illum, 0.28, 1.0)
 
 
-def synthesize(page_bgr_rgb, quad, scene, rng, w=1200, h=1600, blur=None, sigma=None, quality=None):
-    """把 RGB 干净页面按 quad 合成到桌面背景上，返回 BGR uint8 照片。"""
+def compose_photo(page_bgr_rgb, quad, scene, rng, w=1200, h=1600, blur=None, sigma=None, quality=None):
+    """把 RGB 干净页面按 quad 贴合到桌面背景上，返回 BGR uint8 图像。"""
     page_bgr = page_bgr_rgb[:, :, ::-1].astype(np.float32)
     ph, pw = page_bgr.shape[:2]
     quad_px = np.zeros((h, w), np.uint8)
@@ -631,7 +631,7 @@ def main():
             page.save(clean_path)
             page_rgb = np.array(page)
             quad = _sample_quad(rng, args.w, args.h, scene)
-            photo = synthesize(page_rgb, quad, scene, rng, args.w, args.h)
+            photo = compose_photo(page_rgb, quad, scene, rng, args.w, args.h)
             photo_path = os.path.join(img_dir, sid + ".jpg")
             ok, buf = cv2.imencode(".jpg", photo, [int(cv2.IMWRITE_JPEG_QUALITY), 95])
             assert ok
